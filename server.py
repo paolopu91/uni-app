@@ -1,4 +1,4 @@
-﻿"""Servizio locale: tiene la chiave API fuori dal sito statico."""
+"""Servizio locale: tiene la chiave API fuori dal sito statico."""
 import base64, json, os, re, urllib.error, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -31,7 +31,7 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
     def do_GET(self):
         name = self.path.split('?', 1)[0].lstrip('/') or 'index.html'
-        if name not in {'index.html','app.js','questions.js','style.css'}:
+        if name not in {'index.html','app.js','questions.js','notes.js','style.css'}:
             self.send_error(404); return
         raw = (ROOT / name).read_bytes()
         ctype = 'text/html' if name.endswith('.html') else 'text/css' if name.endswith('.css') else 'application/javascript'
