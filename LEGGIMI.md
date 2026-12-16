@@ -2,7 +2,7 @@
 
 ## Aprire l'app
 
-Apri index.html per fare i quiz già disponibili. Per elaborare i PDF è necessario eseguire il servizio locale come descritto sotto. L'app prevede 14 materie; solo Ricerca operativa contiene una banca iniziale di 90 domande e schede sintetiche, che non copre tutto il programma.
+Apri index.html per fare i quiz già disponibili. Per elaborare i PDF è necessario eseguire il servizio locale come descritto sotto. L'app prevede 14 materie; solo Ricerca operativa contiene una banca iniziale di 145 domande e schede sintetiche, che non copre tutto il programma.
 
 ## Riassunti e quiz dai PDF
 
