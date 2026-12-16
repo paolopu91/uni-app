@@ -1,8 +1,8 @@
-﻿# Simulatore di studio
+# Simulatore di studio
 
 ## Aprire l'app
 
-Apri index.html per fare i quiz già disponibili. Per elaborare i PDF è necessario eseguire il servizio locale come descritto sotto. L'app prevede 14 materie; solo Ricerca operativa contiene una prima banca di 30 domande, che non copre tutto il programma.
+Apri index.html per fare i quiz già disponibili. Per elaborare i PDF è necessario eseguire il servizio locale come descritto sotto. L'app prevede 14 materie; solo Ricerca operativa contiene una banca iniziale di 90 domande e schede sintetiche, che non copre tutto il programma.
 
 ## Riassunti e quiz dai PDF
 
@@ -20,4 +20,4 @@ I risultati, le domande generate e i riassunti sono salvati nel browser usato, n
 
 ## GitHub Pages
 
-Pubblica nella radice index.html, style.css, questions.js e app.js. Il servizio server.py deve comunque essere scaricato e avviato sul proprio computer: GitHub Pages ospita solo file statici. Nelle impostazioni del repository apri Pages, seleziona Deploy from a branch, branch main e cartella / (root), quindi salva. Non pubblicare PDF universitari, chiavi o materiali riservati.
+Pubblica nella radice index.html, style.css, questions.js, notes.js e app.js. Il servizio server.py deve comunque essere scaricato e avviato sul proprio computer: GitHub Pages ospita solo file statici. Nelle impostazioni del repository apri Pages, seleziona Deploy from a branch, branch main e cartella / (root), quindi salva. Non pubblicare PDF universitari, chiavi o materiali riservati.
