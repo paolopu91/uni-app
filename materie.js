@@ -2100,3 +2100,303 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
  BANK.push({id:'stat-approf-'+stem,subject,topic:title,question,options:[a,b,c,d],correct:0,source:file,explanation});
 }
 }
+
+{
+  const subject = 'Statistica per economia e impresa';
+  const chapters = [
+ [
+  "AnalisiSerieStoriche",
+  "Autocorrelazione e AR(1)",
+  "L’autocorrelazione confronta valori separati da k periodi dopo averli centrati. Un correlogramma aiuta a distinguere persistenza di breve periodo e picchi stagionali. Un trend può generare autocorrelazioni alte anche senza una dinamica autoregressiva stazionaria. In AR(1) il coefficiente φ determina la propagazione degli scostamenti.",
+  "xₜ = c + φxₜ₋₁ + εₜ",
+  "Con c=2, φ=0,5 e ultimo valore 8, qual è la previsione a un passo?",
+  "6",
+  "4",
+  "10",
+  "2",
+  "L’innovazione futura ha media zero e 2+0,5×8=6."
+ ],
+ [
+  "AncoraModelliPrevisione",
+  "Smorzamento esponenziale",
+  "Il livellamento semplice aggiorna una stima del livello con una media pesata fra ultima osservazione e livello precedente. Un α alto reagisce rapidamente anche al rumore. Il metodo semplice è adatto a un livello privo di trend e stagionalità sistematici. Controllare i residui permette di capire se questa ipotesi è plausibile.",
+  "ℓₜ = αxₜ + (1−α)ℓₜ₋₁",
+  "Con α=0,25, dato 20 e livello precedente 12, quanto vale il nuovo livello?",
+  "14",
+  "18",
+  "16",
+  "8",
+  "Si sommano 5 e 9."
+ ],
+ [
+  "ApprofStagion",
+  "Destagionalizzazione",
+  "Si ispeziona il grafico per individuare regolarità sullo stesso periodo del calendario. Nel modello additivo si sottrae la componente stagionale; nel moltiplicativo si divide per un fattore strettamente positivo. Stimare fattori su una fase di crescita senza isolare il trend può confondere i due effetti.",
+  "y destagionalizzato = [[frac:y osservato|fattore stagionale]]",
+  "Vendite 120 con fattore stagionale 1,20. Qual è il valore destagionalizzato?",
+  "100",
+  "144",
+  "118,8",
+  "98,8",
+  "Si divide 120 per 1,20."
+ ],
+ [
+  "AppVar",
+  "Variabilità relativa e box plot",
+  "Lo scarto quadratico medio conserva le unità della variabile. Il coefficiente di variazione confronta dispersioni rispetto a medie positive quando lo zero ha un significato fisico. È instabile con media vicina a zero. Il box plot visualizza mediana e quartili e può segnalare osservazioni oltre 1,5 intervalli interquartili.",
+  "CV = [[frac:σ|μ]]",
+  "A ha μ=40 e σ=8, B ha μ=100 e σ=15. Chi ha CV maggiore?",
+  "A",
+  "B",
+  "Uguali",
+  "Nessuno, entrambe le σ sono positive",
+  "I rapporti sono 0,20 e 0,15."
+ ],
+ [
+  "ClassFen",
+  "Scale di misura",
+  "Le categorie nominali consentono uguaglianza e confronto di frequenze. Le categorie ordinali permettono anche ordinamento e mediane di posizione. Codificare categorie ordinali come 1, 2 e 3 non prova che le distanze fra categorie siano uguali. Per una variabile discreta si contano valori separati, mentre una continua ammette valori in intervalli.",
+  " ",
+  "Quale operazione è giustificata senza assumere distanze uguali fra scarso, sufficiente e ottimo?",
+  "Trovare la categoria mediana",
+  "Calcolare una differenza di intensità in metri",
+  "Affermare che ottimo vale il triplo di scarso",
+  "Ricavare una media geometrica dei nomi",
+  "L’ordinamento consente di localizzare la posizione centrale."
+ ],
+ [
+  "Conco_disco",
+  "Covarianza e concordanza",
+  "Si associano i valori della stessa unità prima di calcolare gli scarti. Prodotti positivi indicano che entrambi gli scarti hanno lo stesso segno. La covarianza dipende dalle unità. Con peso uguale 1/n la formula abbreviata sottrae al valore medio dei prodotti il prodotto delle medie.",
+  "cov(X,Y) = E[XY] − E[X]E[Y]",
+  "Per le coppie (1,4) e (3,2) equiprobabili, qual è la covarianza?",
+  "−1",
+  "1",
+  "0",
+  "−2",
+  "La media dei prodotti è 5. Il prodotto delle medie è 6."
+ ],
+ [
+  "Conne_indi",
+  "Indipendenza in tabella",
+  "Le variabili sono indipendenti se ciascuna cella ha probabilità uguale al prodotto dei relativi margini. Equivalentemente tutte le distribuzioni condizionate a categorie con probabilità positiva coincidono con la marginale. La dipendenza perfetta di una variabile dall’altra può essere direzionale quando più categorie determinano lo stesso esito.",
+  "P(A ∩ B) = P(A) P(B)",
+  "Con P(A)=0,5, P(B)=0,4 e P(A∩B)=0,3 gli eventi sono indipendenti?",
+  "No, il prodotto vale 0,2",
+  "Sì, perché l’intersezione è non nulla",
+  "Sì, perché le probabilità sommano meno di uno",
+  "No, perché l’intersezione deve essere zero",
+  "Il prodotto atteso sotto indipendenza è diverso dall’intersezione."
+ ],
+ [
+  "DistFreq",
+  "Distribuzione di frequenza",
+  "La frequenza assoluta conta unità, quella relativa divide per la numerosità totale. Per dati raggruppati le classi devono evitare sovrapposizioni e coprire i valori da contare. Dichiarare quale estremo è incluso evita doppi conteggi quando un valore coincide con una soglia.",
+  "fᵢ = [[frac:nᵢ|n]]",
+  "Una modalità compare 15 volte su 60. Qual è la sua frequenza relativa?",
+  "0,25",
+  "0,15",
+  "4",
+  "0,60",
+  "15/60=1/4."
+ ],
+ [
+  "DivTip",
+  "Frequenze cumulate",
+  "Si sommano le frequenze fino alla modalità considerata. Questa operazione è interpretabile se le modalità sono ordinabili. Per una classe essa dà il numero di osservazioni fino al proprio estremo superiore secondo la convenzione di inclusione, senza rivelare la distribuzione interna.",
+  "Fₖ = Σ per i≤k fᵢ",
+  "Frequenze assolute 4, 7, 9. Qual è la cumulata relativa alla seconda modalità?",
+  "0,55",
+  "0,35",
+  "0,20",
+  "1",
+  "La cumulata è 11 su 20."
+ ],
+ [
+  "Infer_Statist",
+  "Inferenza e test",
+  "Uno stimatore è una regola prima di osservare il campione, una stima è il risultato dopo averlo osservato. Nel test si fissa un’ipotesi nulla e una soglia. Il p-value è la probabilità, calcolata sotto l’ipotesi nulla, di ottenere un risultato almeno altrettanto estremo secondo il test. La mancata reiezione può riflettere poca informazione.",
+  "Regola di reiezione: p ≤ α",
+  "Un test produce p=0,03 e α=0,05. Qual è la decisione?",
+  "Rifiutare H₀",
+  "Accettare H₀ come certamente vera",
+  "Aumentare p a 0,05",
+  "Attribuire il 3% di probabilità a H₀",
+  "Il p-value è sotto soglia e non è una probabilità a posteriori."
+ ],
+ [
+  "InfModRegLinMul",
+  "Significatività della regressione",
+  "Con intercetta, R² misura la frazione di variabilità spiegata nel campione. Aggiungere regressori non riduce R² ordinario. La statistica F globale confronta il modello con pendenze libere con il modello di sola intercetta. Un risultato significativo segnala evidenza contro l’ipotesi di pendenze tutte nulle e non dimostra causalità.",
+  "R² = 1 − [[frac:SSE|SST]]",
+  "Con variabilità totale 100 e somma dei quadrati residui 35, quale R² si ottiene?",
+  "0,65",
+  "0,35",
+  "0,035",
+  "1,35",
+  "La parte spiegata vale 65 su 100."
+ ],
+ [
+  "Intro_casu_bino",
+  "Coefficiente binomiale",
+  "Scegliere k posizioni fra n equivale a contare tutte le liste ordinate senza ripetizioni e poi eliminare i k! ordinamenti della stessa scelta. Nella binomiale ciascuna scelta indica le posizioni dei successi. Il coefficiente è un conteggio, da pesare con la probabilità della sequenza.",
+  "C(n,k) = [[frac:n!|k!(n−k)!]]",
+  "Quante sequenze di cinque prove hanno esattamente due successi?",
+  "10",
+  "20",
+  "5",
+  "25",
+  "Si scelgono due posizioni fra cinque trascurando l’ordine della scelta."
+ ],
+ [
+  "Intro_prob",
+  "Probabilità condizionata",
+  "Condizionare a B restringe l’insieme dei risultati ammessi a B e rinormalizza. L’intersezione deve quindi essere divisa per P(B), positiva. Cambiare l’evento condizionante può cambiare il valore anche a intersezione invariata. L’indipendenza dà P(A dato B)=P(A).",
+  "P(A dato B) = [[frac:P(A ∩ B)|P(B)]]",
+  "P(B)=0,4 e P(A∩B)=0,1. Quanto vale P(A dato B)?",
+  "0,25",
+  "0,04",
+  "0,10",
+  "0,50",
+  "Un quarto degli esiti in B appartiene anche ad A."
+ ],
+ [
+  "IntroMedie",
+  "Moda e misure di posizione",
+  "La scelta dell’indice dipende dalla scala. La moda è la modalità più frequente e ammette più valori in caso di parità al massimo. La mediana richiede ordinamento. La media aritmetica richiede una variabile numerica con operazioni significative. Con classi di ampiezza diversa il confronto grafico per individuare la classe modale usa le densità.",
+  "",
+  "Per categorie nominali con conteggi rosso 9, blu 15, verde 8 qual è la moda?",
+  "Blu",
+  "Rosso",
+  "Verde",
+  "La categoria centrale per ordine alfabetico",
+  "La moda è la categoria con frequenza maggiore."
+ ],
+ [
+  "IntroVar",
+  "Distribuzione normale",
+  "La normale è simmetrica attorno a μ. La deviazione standard σ regola l’estensione della curva. Le probabilità sono aree sotto la densità, per una variabile continua un valore puntuale ha probabilità zero. Circa il 68% della massa cade entro una deviazione standard dalla media.",
+  "P(μ−σ < X < μ+σ) ≈ 0,683",
+  "In una normale con media 70, quanto vale P(X>70)?",
+  "0,5",
+  "0",
+  "0,683",
+  "Dipende da σ",
+  "Simmetria e probabilità puntuale nulla dividono l’area in due metà."
+ ],
+ [
+  "IntVar",
+  "Misure di dispersione",
+  "Il campo di variazione usa soltanto massimo e minimo. L’intervallo interquartile misura l’ampiezza della metà centrale. La varianza pesa maggiormente gli scarti grandi al quadrato. Queste misure possono reagire in modo molto diverso allo stesso dato estremo.",
+  "IQR = Q₃ − Q₁",
+  "Un massimo passa da 20 a 100 lasciando immutati minimo e quartili. Quale misura resta invariata?",
+  "IQR",
+  "Campo di variazione",
+  "Massimo",
+  "Scarto fra massimo e mediana",
+  "L’IQR usa soltanto Q₁ e Q₃."
+ ],
+ [
+  "QuantiQuarti",
+  "Quantili e quartili",
+  "Un quantile di ordine p individua una soglia nella parte ordinata della distribuzione. Q₁, Q₂ e Q₃ corrispondono rispettivamente a 25%, 50% e 75%. Su piccoli campioni diversi criteri di interpolazione possono produrre valori diversi. In un esercizio occorre esplicitare la convenzione usata.",
+  "Q₂ = mediana",
+  "Con la mediana delle due metà, quale Q₁ si ottiene per 1, 3, 5, 7, 9, 11, 13, 15?",
+  "4",
+  "3",
+  "5",
+  "8",
+  "La metà inferiore è 1,3,5,7 e la sua mediana è 4."
+ ],
+ [
+  "Rapp_graf",
+  "Scelta del grafico",
+  "Le barre separate rappresentano categorie o valori discreti. Per categorie ordinali l’asse rispetta l’ordine logico. In un istogramma di una variabile continua le classi sono adiacenti e le aree rappresentano frequenze. Assi troncati e dimensioni decorative possono falsare il confronto visivo.",
+  "",
+  "Per mostrare risposte ordinate da molto insoddisfatto a molto soddisfatto quale scelta conserva l’informazione?",
+  "Barre nell’ordine della scala",
+  "Barre in ordine casuale",
+  "Grafico di dispersione tra valori non associati",
+  "Istogramma con intervalli metrici inventati",
+  "La successione delle categorie è parte dell’informazione."
+ ],
+ [
+  "SerieStoricheIntro",
+  "Componenti di una serie storica",
+  "Il trend descrive l’andamento di lungo periodo. La stagionalità si ripete a frequenza di calendario stabile. Il ciclo può alternare fasi di espansione e contrazione senza durata fissa. Il residuo contiene ciò che il modello di scomposizione non cattura. Distinguere le scale temporali richiede dati sufficienti.",
+  "",
+  "Un picco ricorre ogni dicembre. Quale componente descrive meglio il fenomeno?",
+  "Stagionale",
+  "Ciclo pluriennale irregolare",
+  "Rumore indipendente",
+  "Solo trend lineare",
+  "Il periodo è fisso e legato al calendario."
+ ],
+ [
+  "TavNorm",
+  "Lettura della normale standard",
+  "Se la tavola riporta Φ(z), ogni valore è l’area a sinistra. La coda destra vale 1−Φ(z). L’area tra due soglie è la differenza delle cumulative. Per soglie negative si può usare Φ(−z)=1−Φ(z). L’uso inverso cerca nella tavola la probabilità e legge il quantile.",
+  "P(a < Z < b) = Φ(b) − Φ(a)",
+  "Se Φ(1)=0,8413, qual è P(Z>1)?",
+  "0,1587",
+  "0,8413",
+  "0,3413",
+  "0,6826",
+  "La coda destra è il complemento."
+ ],
+ [
+  "Trend",
+  "Stima e previsione del trend",
+  "Un trend lineare descrive una variazione assoluta costante per periodo. La pendenza cambia unità se cambia l’unità del tempo. Estrarre il trend richiede separarlo da pattern ricorrenti. Proiettare una retta oltre i dati assume che il meccanismo continui nel nuovo intervallo.",
+  "ŷₜ = a + bt",
+  "Con a=10 e b=3 per mese, qual è la previsione al mese 6?",
+  "28",
+  "18",
+  "13",
+  "60",
+  "10+3×6=28."
+ ],
+ [
+  "TrendApprof",
+  "Trend lineare ed esponenziale",
+  "La retta produce incrementi assoluti costanti. Un modello esponenziale produce variazioni percentuali costanti e richiede livelli positivi nella formulazione logaritmica. Se si stima un modello sui logaritmi, la trasformazione inversa della previsione richiede attenzione all’errore quando si vuole stimare la media in scala originale.",
+  "yₜ = y₀ (1+g)ᵗ",
+  "Partendo da 100 con crescita del 10% per periodo, quanto vale dopo due periodi?",
+  "121",
+  "120",
+  "110",
+  "1100",
+  "La seconda crescita del 10% si applica al nuovo livello 110."
+ ],
+ [
+  "Vari_casu",
+  "Variabili discrete e continue",
+  "Una variabile discreta assegna probabilità a valori puntuali. Una densità continua assegna probabilità tramite integrali su intervalli; l’altezza della densità può superare uno purché l’area totale valga uno. La cumulata dà P(X≤x) e permette di calcolare probabilità fra soglie.",
+  "P(a < X ≤ b) = F(b) − F(a)",
+  "Per una uniforme continua su [0,2], quanto vale P(X=1)?",
+  "0",
+  "0,5",
+  "1",
+  "2",
+  "Un singolo punto ha area nulla."
+ ],
+ [
+  "VarScaQuaMed",
+  "Varianza e scarto quadratico medio",
+  "Si centra ogni osservazione sottraendo la media. La somma degli scarti firmati si annulla, perciò si usano i quadrati per misurare dispersione. Per la varianza descrittiva si divide per n, mentre la comune stima campionaria non distorta usa n−1. Lo scarto quadratico medio è la radice della varianza.",
+  "Var(aX+b) = a² Var(X)",
+  "Se Var(X)=4, che varianza ha 3X+10?",
+  "36",
+  "12",
+  "14",
+  "46",
+  "La traslazione non cambia gli scarti e il fattore 3 si eleva al quadrato."
+ ]
+];
+  for (const [stem,title,body,formula,question,a,b,c,d,explanation] of chapters) {
+    const file = stem + '_Mercatorum.pdf';
+    const text = body + (formula.trim() ? '\n\n$$' + formula + '$$' : '') + '\n\nEsempio svolto\n' + question + '\n' + a + '. ' + explanation;
+    LESSONS.push({subject,file,title,text});
+    BANK.push({id:'stat-completa-'+stem,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
