@@ -3497,3 +3497,276 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'arch-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject = 'Analisi matematica 2';
+  for (const [file,title,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "ApplicazioneDerivate.pdf",
+  "Estremi con il segno della derivata",
+  "Per cercare massimi e minimi si individuano punti stazionari, punti di non derivabilità e bordi del dominio. Un cambio da derivata negativa a positiva dà un minimo locale. Su un intervallo chiuso si confrontano i valori della funzione agli estremi e nei candidati interni.",
+  "",
+  "Per f(x)=x²−4x su [0,5], dove cade il minimo assoluto?",
+  "x=2",
+  "x=0",
+  "x=4",
+  "x=5",
+  "La derivata 2x−4 cambia segno da negativo a positivo in 2."
+ ],
+ [
+  "Applicazione_Integrali.pdf",
+  "Aree tra curve",
+  "Si trovano le intersezioni e si individua quale curva sta sopra nell’intervallo. La differenza delle ordinate è l’altezza del segmento verticale. Se le curve si scambiano ruolo, si spezza l’integrale per evitare cancellazioni.",
+  "A = ∫ (y superiore − y inferiore) dx",
+  "Quale area delimitano y=x e y=x² fra x=0 e x=1?",
+  "1/6",
+  "1/2",
+  "1/3",
+  "5/6",
+  "Si integra x−x² ottenendo 1/2−1/3."
+ ],
+ [
+  "Coniche.pdf",
+  "Classificazione di coniche canoniche",
+  "Una ellisse allineata agli assi ha due termini quadratici positivi dopo normalizzazione. L’iperbole li ha di segno opposto. La parabola ha un solo asse quadratico nella forma canonica e l’altra coordinata compare linearmente. Prima di classificare, completare i quadrati rivela il centro o il vertice.",
+  "",
+  "Quale conica rappresenta x²/9−y²/4=1?",
+  "Iperbole",
+  "Ellisse",
+  "Parabola",
+  "Circonferenza",
+  "I due quadrati hanno segni opposti."
+ ],
+ [
+  "Derivate.pdf",
+  "Regola della catena",
+  "La derivata di una composizione moltiplica la derivata esterna valutata nell’argomento per la derivata interna. Il fattore interno misura come l’argomento cambia al variare della variabile originaria. In una potenza di funzione si derivano quindi due livelli.",
+  "(f∘g)′(x) = f′(g(x))g′(x)",
+  "Qual è la derivata di (3x+1)²?",
+  "6(3x+1)",
+  "2(3x+1)",
+  "6x+1",
+  "3(3x+1)²",
+  "La derivata della potenza dà 2(3x+1) e quella interna dà 3."
+ ],
+ [
+  "Differenziali.pdf",
+  "Approssimazione differenziale",
+  "Per f differenziabile in a, l’incremento è f′(a)h più un termine piccolo rispetto a h. Il differenziale conserva solo la parte lineare. La stima si valuta nel punto di partenza e rimane locale.",
+  "df = f′(a) dx",
+  "Per stimare √4,04 intorno a 4 quale contributo lineare si aggiunge a 2?",
+  "0,01",
+  "0,04",
+  "0,02",
+  "0,16",
+  "La derivata della radice in 4 vale 1/4, moltiplicata per 0,04."
+ ],
+ [
+  "DifferenzialiII.pdf",
+  "Differenziale in più variabili",
+  "Per una funzione differenziabile di due variabili la variazione lineare combina le derivate parziali e gli spostamenti delle coordinate. Il gradiente raccoglie i coefficienti ed è normale alla curva di livello regolare. La derivata direzionale lungo un versore è il prodotto scalare con il gradiente.",
+  "df = fₓ dx + fᵧ dy",
+  "Per f(x,y)=x²+3y al punto (2,1), quanto vale df con dx=0,1 e dy=−0,1?",
+  "0,1",
+  "0,7",
+  "−0,1",
+  "0,4",
+  "4×0,1+3×(−0,1)=0,1."
+ ],
+ [
+  "EsempiDerivate.pdf",
+  "Derivata del prodotto",
+  "Due fattori variabili contribuiscono entrambi alla derivata. Derivare il prodotto di due funzioni come prodotto delle derivate perde i termini incrociati di primo ordine. Il controllo con f(x)=g(x)=x mostra il problema immediatamente.",
+  "(fg)′ = f′g + fg′",
+  "Qual è la derivata di x exp(x)?",
+  "exp(x)(1+x)",
+  "x exp(x)",
+  "exp(x)",
+  "exp(2x)",
+  "I due contributi sono exp(x) e x exp(x)."
+ ],
+ [
+  "Esercizi_Integrali.pdf",
+  "Sostituzione nell’integrale",
+  "Si riconosce una funzione interna e si cerca la sua derivata come fattore. Con la sostituzione si cambia anche il differenziale. Negli integrali definiti si trasformano entrambi gli estremi oppure si torna alla variabile originale prima di valutarli.",
+  "u = g(x), du = g′(x) dx",
+  "Qual è una primitiva di 2x cos(x²)?",
+  "sin(x²)",
+  "cos(x²)",
+  "2 sin(x)",
+  "x² sin(x²)",
+  "Con u=x² il fattore 2x dx diventa du."
+ ],
+ [
+  "EsIntegrali_Mercatorum.pdf",
+  "Integrazione per parti",
+  "Dalla regola del prodotto si ricava l’integrazione per parti. Si sceglie quale fattore derivare in modo che l’integrale rimanente sia più semplice. Spesso si deriva un polinomio e si integra l’esponenziale o il seno. Si controlla il risultato derivandolo.",
+  "∫u dv = uv − ∫v du",
+  "Qual è una primitiva di x exp(x)?",
+  "(x−1)exp(x)",
+  "x exp(x)",
+  "exp(x)(x+1)",
+  "exp(x²)",
+  "Con u=x e dv=exp(x)dx si sottrae exp(x) da x exp(x)."
+ ],
+ [
+  "Es_1.pdf",
+  "Sistemi lineari: esercizi di compatibilità",
+  "Si forma la matrice dei coefficienti e si aggiunge la colonna dei termini noti. Se il determinante della matrice quadrata è diverso da zero, il sistema ha una soluzione unica. Se è zero, si usa la riduzione per confrontare i due ranghi e contare eventuali variabili libere.",
+  "rango(A) = rango(A|b) per la compatibilità",
+  "Quale coppia risolve x+y=4 e x−y=2?",
+  "(3,1)",
+  "(2,2)",
+  "(1,3)",
+  "(4,2)",
+  "Sommando le equazioni si trova 2x=6, quindi y=1."
+ ],
+ [
+  "Es_3.pdf",
+  "Geometria analitica nel piano: coniche",
+  "Per riconoscere una conica si portano i termini quadratici e lineari in forma canonica. Completare il quadrato permette di leggere il centro di un’ellisse o di un’iperbole. Occorre dividere per il termine noto prima di leggere semiassi e orientamento.",
+  "",
+  "Quale centro ha (x−2)²/9+(y+1)²/4=1?",
+  "(2,−1)",
+  "(−2,1)",
+  "(9,4)",
+  "(0,0)",
+  "Le coordinate del centro annullano le espressioni dentro le parentesi."
+ ],
+ [
+  "Es_4.pdf",
+  "Geometria analitica nello spazio: rette e piani",
+  "Una retta nello spazio è data da un punto e una direzione non nulla. Eliminando il parametro si ottengono due equazioni cartesiane indipendenti. Una direzione è parallela a un piano se è ortogonale alla sua normale.",
+  "P(t) = P₀ + tv",
+  "Per una retta per (1,0,2) di direzione (2,1,0), quale punto si ottiene con t=2?",
+  "(5,2,2)",
+  "(3,1,2)",
+  "(2,2,4)",
+  "(5,2,0)",
+  "Si somma (4,2,0) al punto iniziale."
+ ],
+ [
+  "Funzioni.pdf",
+  "Composizione e dominio",
+  "Per comporre f con g occorre che g sia definita nell’ingresso considerato e produca un valore appartenente al dominio di f. Le restrizioni si traducono in disequazioni. Per una radice quadrata il radicando deve essere non negativo, per un logaritmo l’argomento deve essere positivo.",
+  "",
+  "Qual è il dominio reale di ln(4−x²)?",
+  "−2<x<2",
+  "−2≤x≤2",
+  "x>2",
+  "Tutti i reali",
+  "Si impone 4−x²>0."
+ ],
+ [
+  "GeoAna.pdf",
+  "Equazione della retta nel piano",
+  "Una retta non verticale si scrive tramite pendenza e intercetta. La pendenza è il rapporto fra incremento di ordinata e ascissa. L’equazione punto-pendenza evita di ricavare prima l’intercetta. Per una retta verticale si usa invece x costante.",
+  "y − y₀ = m(x − x₀)",
+  "Quale pendenza ha la retta per (1,2) e (3,8)?",
+  "3",
+  "2",
+  "6",
+  "1/3",
+  "Il rapporto è (8−2)/(3−1)."
+ ],
+ [
+  "Geo_Spazio.pdf",
+  "Piani e normali",
+  "I coefficienti dell’equazione cartesiana di un piano sono le componenti di una normale. Dato un punto e una normale, si impone l’ortogonalità fra la normale e gli spostamenti sul piano. La distanza punto-piano divide il valore assoluto dell’equazione nel punto per il modulo della normale.",
+  "",
+  "Quale vettore è normale al piano 2x−y+3z=7?",
+  "(2,−1,3)",
+  "(2,1,3)",
+  "(7,0,0)",
+  "(1,1,1)",
+  "La normale raccoglie i coefficienti delle tre coordinate."
+ ],
+ [
+  "IntegraliIndefiniti_Mercatorum.pdf",
+  "Primitive",
+  "Le primitive della stessa funzione differiscono di una costante su un intervallo connesso. Integrare una potenza aumenta l’esponente di uno e divide per il nuovo esponente, salvo l’esponente −1 che produce un logaritmo. La derivata del risultato restituisce l’integrando.",
+  "∫ xⁿ dx = [[frac:xⁿ⁺¹|n+1]] + C, n ≠ −1",
+  "Quanto vale l’integrale indefinito di x³?",
+  "x⁴/4+C",
+  "3x²+C",
+  "x⁴+C",
+  "ln(x)+C",
+  "La derivata di x⁴/4 è x³."
+ ],
+ [
+  "Intro_Matr.pdf",
+  "Prodotto di matrici",
+  "Un prodotto AB esiste se le colonne di A sono tante quante le righe di B. Ogni elemento si ottiene dal prodotto scalare di una riga di A e una colonna di B. Il prodotto generalmente non commuta e può cambiare dimensione invertendo i fattori.",
+  "",
+  "Qual è la dimensione di AB con A 2×3 e B 3×4?",
+  "2×4",
+  "3×3",
+  "4×2",
+  "2×3",
+  "Restano le righe di A e le colonne di B."
+ ],
+ [
+  "Intro_Vettori.pdf",
+  "Prodotto scalare",
+  "Il prodotto scalare è la somma dei prodotti delle coordinate in una base ortonormale. Divide l’informazione in moduli e angolo. Due vettori non nulli sono ortogonali se il prodotto scalare è nullo. Si può usare il prodotto per controllare una proiezione.",
+  "a·b = Σ aᵢbᵢ",
+  "Quanto vale (2,−1)·(1,2)?",
+  "0",
+  "4",
+  "−4",
+  "1",
+  "2×1−1×2 si annulla."
+ ],
+ [
+  "Sis_Coord.pdf",
+  "Coordinate polari",
+  "Il raggio rappresenta la distanza dall’origine e l’angolo la direzione. La conversione usa seno e coseno. Per tornare alle coordinate polari occorre scegliere un angolo nel quadrante giusto, perché il semplice rapporto y/x non distingue quadranti opposti.",
+  "x = r cos θ, y = r sin θ",
+  "Quali coordinate cartesiane corrispondono a r=2 e θ=π/2?",
+  "(0,2)",
+  "(2,0)",
+  "(−2,0)",
+  "(0,−2)",
+  "Il coseno è zero e il seno è uno."
+ ],
+ [
+  "Sp_Eucl.pdf",
+  "Norma, distanza e ortogonalità",
+  "In uno spazio euclideo la norma deriva dal prodotto scalare di un vettore con sé stesso. La distanza tra due punti è la norma della loro differenza. L’identità pitagorica permette di sommare le norme al quadrato quando le componenti sono ortogonali.",
+  "dist(A,B) = ‖B−A‖",
+  "Qual è la distanza fra (1,2) e (4,6)?",
+  "5",
+  "7",
+  "25",
+  "1",
+  "Il vettore differenza è (3,4) e la sua norma è cinque."
+ ],
+ [
+  "StudioGrafico.pdf",
+  "Procedura per studiare una funzione",
+  "Si determina dominio, intersezioni e segno, poi si valutano limiti ai bordi e all’infinito. La derivata prima controlla monotonia ed estremi. La seconda aiuta a studiare concavità e cambi di curvatura. Un asintoto orizzontale richiede limite finito all’infinito, non un valore mai raggiunto.",
+  "",
+  "Qual è l’asintoto orizzontale di (2x+1)/(x−1) a infinito?",
+  "y=2",
+  "x=1",
+  "y=1",
+  "x=2",
+  "Il rapporto dei coefficienti dei termini di grado massimo è 2."
+ ],
+ [
+  "Superfici.pdf",
+  "Parametrizzazione e piano tangente",
+  "Una superficie regolare è descritta localmente da due parametri con vettori tangenti indipendenti. Il loro prodotto vettoriale fornisce una normale. Per una superficie implicita F=0, un gradiente non nullo è normale al livello. L’equazione del piano segue dall’ortogonalità rispetto alla normale.",
+  "n = rᵤ × rᵥ",
+  "Quale vettore è normale alla sfera x²+y²+z²=4 in (2,0,0)?",
+  "(4,0,0)",
+  "(0,1,0)",
+  "(0,0,4)",
+  "(0,0,0)",
+  "Il gradiente della funzione vale (2x,2y,2z)."
+ ]
+]) {
+    LESSONS.push({subject,file,title,text:body+(formula?'\n\n$$'+formula+'$$':'')+'\n\nEsempio svolto\n'+question+'\n'+a+'. '+explanation});
+    BANK.push({id:'analisi-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
