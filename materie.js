@@ -4497,3 +4497,408 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'auto-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject = 'Diritto commerciale delle imprese digitali';
+  for (const [file,title,body,question,a,b,c,d,explanation] of [
+ [
+  "Amministr_Mercatorum.pdf",
+  "Amministrazione della s.n.c.",
+  "Nella s.n.c. occorre distinguere decisione di gestione e potere di rappresentare la società verso l’esterno. Le regole adottate nel contratto sociale determinano come gli amministratori partecipano alle decisioni. In amministrazione disgiuntiva l’opposizione anteriore all’operazione serve a evitare che la decisione sia già eseguita.",
+  "Quale atto riguarda la rappresentanza verso terzi?",
+  "Sottoscrivere un contratto in nome della società",
+  "Redigere una bozza interna di budget",
+  "Discutere una politica senza impegnare l’ente",
+  "Confrontare preventivi internamente",
+  "La rappresentanza concerne l’imputazione esterna degli effetti alla società."
+ ],
+ [
+  "Amministrazione_Mercatorum.pdf",
+  "Gestione e conflitto nella s.r.l.",
+  "La s.r.l. può adottare diversi assetti amministrativi nei limiti di legge e dell’atto costitutivo. Il conflitto richiede esaminare l’interesse dell’amministratore, l’operazione e gli effetti per la società. Le decisioni interne e i contratti conclusi verso terzi pongono problemi distinti e seguono discipline proprie.",
+  "Un amministratore negozia con una società che gli appartiene. Quale questione va esaminata per prima?",
+  "Conflitto d’interessi e condizioni dell’operazione",
+  "Nullità automatica di ogni atto",
+  "Estinzione automatica della s.r.l.",
+  "Emissione di obbligazioni obbligatoria",
+  "L’interesse personale impone di esaminare il procedimento e gli effetti dell’operazione."
+ ],
+ [
+  "Assemblea_Mercatorum.pdf",
+  "Convocazione, costituzione e decisione",
+  "L’assemblea esercita le competenze attribuite ai soci. La convocazione rende conoscibili luogo, tempo e temi. Il quorum costitutivo riguarda la possibilità di costituire l’assemblea, quello deliberativo la maggioranza richiesta per adottare la decisione valida. I due controlli vanno eseguiti separatamente.",
+  "Quale quorum misura se è presente capitale sufficiente a costituire l’assemblea?",
+  "Costitutivo",
+  "Deliberativo",
+  "Di recesso",
+  "Di liquidazione",
+  "Prima si verifica la costituzione e poi si conta il voto sulla proposta."
+ ],
+ [
+  "AuCap_Mercatorum.pdf",
+  "Aumento reale e nominale",
+  "Nell’aumento reale entrano nuove risorse a servizio della sottoscrizione. Nell’aumento nominale si imputano al capitale riserve disponibili senza aumentare il patrimonio netto complessivo. Il diritto di opzione, quando applicabile, protegge la possibilità di mantenere la percentuale di partecipazione a fronte di nuove emissioni.",
+  "Spostare una riserva disponibile a capitale senza nuovi versamenti è quale aumento?",
+  "Nominale",
+  "Reale",
+  "Perdite non coperte",
+  "Finanziamento dei soci",
+  "Cambia la composizione del netto senza ingresso di nuove risorse."
+ ],
+ [
+  "Azi_Mercatorum.pdf",
+  "Autonomia e indivisibilità delle azioni",
+  "Ogni azione rappresenta un’unità della partecipazione. Se più soggetti sono comproprietari della stessa azione, i diritti si esercitano tramite un rappresentante comune. L’uguaglianza va letta insieme alla possibilità che categorie diverse attribuiscano diritti diversi.",
+  "Due persone sono comproprietarie della stessa azione. Come esercitano i diritti relativi a quell’azione?",
+  "Tramite il rappresentante comune",
+  "Con due voti autonomi per la stessa azione",
+  "Con distribuzione obbligatoria di due azioni",
+  "Con perdita immediata di ogni diritto",
+  "L’indivisibilità richiede un esercizio unitario dei diritti."
+ ],
+ [
+  "Categorie_Mercatorum.pdf",
+  "Azioni speciali e trasferimento",
+  "Le categorie possono attribuire diritti amministrativi o patrimoniali differenti. Per leggere uno statuto occorre identificare la categoria, i relativi diritti e le regole di circolazione. Vincolo al trasferimento e diritto di voto attengono a profili distinti della partecipazione.",
+  "Due azioni possono appartenere a categorie con diritti diversi?",
+  "Sì, secondo legge e statuto",
+  "No, ogni categoria è identica necessariamente",
+  "Solo dopo liquidazione",
+  "Solo se sono obbligazioni",
+  "L’uguaglianza interna alla categoria convive con la differenziazione fra categorie."
+ ],
+ [
+  "Consiglio_Mercatorum.pdf",
+  "Consiglio e deleghe",
+  "Il consiglio decide collegialmente e può delegare funzioni nei limiti previsti. Le deleghe definiscono perimetro e modalità dell’incarico, mentre il consiglio conserva le funzioni che legge e statuto gli riservano. I flussi informativi consentono ai consiglieri di valutare l’attività delegata.",
+  "La delega elimina ogni ruolo del consiglio sulle materie delegate?",
+  "No, restano poteri e doveri del consiglio previsti dalla disciplina",
+  "Sì, il consiglio si estingue",
+  "Sì, l’assemblea assume sempre il ruolo del delegato",
+  "Sì, ogni controllo passa al revisore",
+  "La delega distribuisce la gestione senza sopprimere l’organo collegiale."
+ ],
+ [
+  "ContCont_Mercatorum.pdf",
+  "Revisione legale e vigilanza",
+  "La revisione legale esamina la contabilità e il bilancio secondo l’incarico attribuito. La vigilanza societaria riguarda, fra l’altro, il rispetto della legge, dello statuto e i principi di corretta amministrazione. I ruoli possono essere attribuiti a soggetti distinti. Occorre distinguere anche l’attività di revisione dalla redazione del bilancio.",
+  "Chi esprime un giudizio sul bilancio nell’esercizio della revisione legale?",
+  "Il revisore incaricato",
+  "Il fornitore principale",
+  "Ogni socio a titolo individuale",
+  "Il notaio che ha ricevuto lo statuto",
+  "La revisione produce un giudizio secondo le procedure applicabili."
+ ],
+ [
+  "CosSpa_Mercatorum.pdf",
+  "Costituzione della società per azioni",
+  "L’atto costitutivo esprime la decisione di costituire la società e lo statuto regola il funzionamento dell’ente. Il notaio svolge il controllo previsto e l’iscrizione nel registro delle imprese ha effetto costitutivo per la personalità giuridica. Le operazioni anteriori richiedono attenzione alla responsabilità di chi agisce.",
+  "Quale evento segna l’acquisto della personalità giuridica della s.p.a.?",
+  "Iscrizione nel registro delle imprese",
+  "Primo pagamento a un fornitore",
+  "Apertura del sito web",
+  "Stesura di una bozza non firmata",
+  "L’iscrizione perfeziona la costituzione ai fini della personalità giuridica."
+ ],
+ [
+  "DeciSociSiste_Mercatorum.pdf",
+  "Decisioni dei soci della s.r.l.",
+  "Le competenze dei soci dipendono da legge e atto costitutivo. La decisione assembleare va distinta dai procedimenti scritti ammessi per determinate materie. Anche quando il procedimento è semplificato, devono essere rispettate le regole su informazione, contenuto, partecipazione e maggioranze.",
+  "Quale documento si consulta per sapere se un procedimento scritto è previsto?",
+  "L’atto costitutivo insieme alle norme applicabili",
+  "Il solo organigramma aziendale",
+  "La tariffa bancaria",
+  "Il bilancio di un concorrente",
+  "L’atto può disciplinare il procedimento entro i limiti di legge."
+ ],
+ [
+  "Impre_agri_Mercatorum.pdf",
+  "Impresa agricola e connessione",
+  "La qualifica agricola guarda alle attività essenziali di coltivazione, selvicoltura e allevamento e alle attività connesse secondo i criteri legali. La trasformazione dei prodotti può essere connessa se collegata all’impresa agricola e prevalgono prodotti propri secondo la disciplina. Il solo luogo rurale non determina la qualifica.",
+  "Quale fatto è rilevante per la connessione nella trasformazione dei prodotti?",
+  "La provenienza prevalente dei prodotti dall’attività agricola propria",
+  "Il colore dell’edificio",
+  "La prossimità a un’autostrada",
+  "La sola apertura di un sito",
+  "Si valuta il collegamento produttivo con l’attività agricola principale."
+ ],
+ [
+  "Impre_comme_Mercatorum.pdf",
+  "Imprenditore commerciale",
+  "La disciplina considera il genere di attività svolta. Produzione industriale, intermediazione nella circolazione, trasporto e attività bancarie sono esempi tipici dell’art. 2195. Gli adempimenti si valutano in base a categoria e regime applicabile, distinguendo gli effetti della pubblicità dagli obblighi contabili.",
+  "Quale attività rientra tra gli esempi tipici dell’art. 2195?",
+  "Intermediazione nella circolazione dei beni",
+  "Vendita isolata di un bene personale",
+  "Gestione del proprio tempo libero",
+  "Coltivazione essenziale del fondo in quanto tale",
+  "L’intermediazione professionale è una delle categorie indicate."
+ ],
+ [
+  "Invalidit_Mercatorum.pdf",
+  "Invalidità delle delibere",
+  "La disciplina distingue vizi che possono condurre all’annullabilità da ipotesi tassative di nullità. Per valutare un caso si identifica il vizio, chi è legittimato a impugnare, entro quali termini e con quali effetti sui terzi. Una violazione procedurale non ha automaticamente la stessa conseguenza di un oggetto illecito.",
+  "Quale primo passaggio serve per esaminare un’impugnazione?",
+  "Qualificare il vizio e verificare regime e legittimazione",
+  "Assumere che ogni vizio sia nullità",
+  "Ignorare il verbale",
+  "Dichiarare sciolta la società in ogni caso",
+  "Dal tipo di vizio dipendono rimedi e condizioni."
+ ],
+ [
+  "Mod_Att_Cost_Mercatorum.pdf",
+  "Modifiche della s.r.l.",
+  "Modificare l’atto costitutivo incide sulle regole di funzionamento dell’ente. Occorre individuare competenza, forma della decisione e pubblicità prescritta. Un semplice atto di gestione può incidere economicamente sulla società senza cambiare l’atto costitutivo. Aumento e riduzione del capitale modificano invece una cifra statutaria.",
+  "Quale decisione incide sull’atto costitutivo?",
+  "Ridurre il capitale nominale",
+  "Pagare una fattura ordinaria",
+  "Ordinare cancelleria",
+  "Programmare una riunione interna",
+  "L’importo del capitale è elemento dell’assetto statutario."
+ ],
+ [
+  "ModStat_Mercatorum.pdf",
+  "Modifiche statutarie e recesso",
+  "Una modifica statutaria cambia le regole della partecipazione. Il recesso tutela il socio in fattispecie previste dalla legge o ammesse dallo statuto. Si tiene distinta la verifica della causa di recesso dalla successiva determinazione e liquidazione del valore della partecipazione.",
+  "Quale verifica viene prima della quantificazione del rimborso?",
+  "L’esistenza di una causa legittima di recesso",
+  "L’estinzione del debito verso tutti i fornitori",
+  "La chiusura del sito aziendale",
+  "La nomina automatica del socio ad amministratore",
+  "Il diritto alla liquidazione presuppone che il recesso possa essere esercitato."
+ ],
+ [
+  "NuoForSRL_Mercatorum.pdf",
+  "Varianti della s.r.l.",
+  "Semplificata, ordinaria con capitale ridotto e qualifiche come startup innovativa pongono domande diverse. La forma societaria riguarda il tipo e le clausole dell’atto. Le qualifiche speciali possono dipendere da requisiti e iscrizioni ulteriori, da controllare per il periodo di riferimento.",
+  "L’espressione «startup innovativa» equivale sempre a «s.r.l. semplificata»?",
+  "No, qualificazione speciale e variante societaria sono distinte",
+  "Sì, sono sinonimi",
+  "Sì, se esiste un marchio",
+  "Sì, se il capitale è interamente in denaro",
+  "I requisiti per uno status speciale non derivano automaticamente dal modello costitutivo."
+ ],
+ [
+  "Organo_Mercatorum.pdf",
+  "Nomina e funzione amministrativa",
+  "L’organo amministrativo esercita la gestione secondo il modello adottato. Occorre distinguere nomina, accettazione, pubblicità e durata dell’incarico. L’efficacia dei poteri verso terzi è una questione differente dall’assegnazione interna delle funzioni. Requisiti e cause di ineleggibilità vanno verificati in base alla disciplina applicabile.",
+  "Chi riceve un incarico di gestione diventa automaticamente socio?",
+  "No, gestione e posizione di socio sono distinte",
+  "Sì, sempre",
+  "Sì, se la società ha un consiglio",
+  "Sì, senza bisogno di sottoscrivere quote",
+  "L’incarico amministrativo non equivale a partecipazione al capitale."
+ ],
+ [
+  "Partecipazione_Mercatorum.pdf",
+  "Quote e diritti particolari",
+  "Nella s.r.l. la quota rappresenta la partecipazione. Lo statuto può attribuire diritti particolari a determinati soci nei limiti di legge. Per un trasferimento bisogna verificare se il diritto esaminato è legato alla persona o alla partecipazione, oltre alle regole pertinenti dello statuto.",
+  "Quale distinzione conta per stabilire se un diritto segue la quota venduta?",
+  "Diritto legato alla persona o alla quota",
+  "Colore del certificato",
+  "Età del software",
+  "Posizione in organigramma del cliente",
+  "La natura del diritto determina se il passaggio della partecipazione incide anche sul suo titolare."
+ ],
+ [
+  "Potere_Mercatorum.pdf",
+  "Rappresentanza e limiti interni",
+  "La rappresentanza riguarda l’efficacia degli atti della società verso l’esterno. Un limite interno può fondare conseguenze nei rapporti fra amministratore e società senza risultare automaticamente opponibile al terzo. Per risolvere il caso si esaminano tipo societario, pubblicità e condizioni di tutela del terzo.",
+  "Un limite interno violato rende sempre il contratto inefficace verso il terzo?",
+  "No, occorre applicare le regole di opponibilità",
+  "Sì, in ogni caso",
+  "Sì, se il contratto è lungo",
+  "Sì, se è coinvolto un fornitore",
+  "La disciplina separa responsabilità interna ed efficacia verso l’esterno."
+ ],
+ [
+  "Profili_Mercatorum.pdf",
+  "S.n.c. e creditori",
+  "Nella s.n.c. il patrimonio sociale e la responsabilità dei soci si coordinano secondo le regole del tipo. La mancata iscrizione incide sul regime applicabile e sui rapporti coi terzi. Per un debito si identifica prima chi è creditore e se l’obbligazione è sociale oppure personale del socio.",
+  "Una s.n.c. non iscritta è automaticamente priva di ogni rapporto giuridico?",
+  "No, si pone il tema della società irregolare",
+  "Sì, tutti i debiti si estinguono",
+  "Sì, diventa sempre una s.p.a.",
+  "Sì, le operazioni diventano donazioni",
+  "La mancata iscrizione incide sul regime, non cancella automaticamente i rapporti."
+ ],
+ [
+  "RappoParte_Mercatorum.pdf",
+  "Controllo e gruppi",
+  "Il controllo riguarda l’influenza dominante secondo i criteri di legge. Il collegamento riguarda un’influenza notevole, diversa dal controllo. Il gruppo coordina soggetti che conservano la propria identità giuridica. Controllo e direzione e coordinamento sono concetti collegati, con presupposti ed effetti da distinguere.",
+  "Società controllante e controllata diventano automaticamente un unico soggetto?",
+  "No, mantengono distinta soggettività",
+  "Sì, come effetto del solo controllo",
+  "Sì, dopo la prima fattura",
+  "Sì, se usano lo stesso marchio",
+  "Il controllo non coincide con fusione."
+ ],
+ [
+  "ReceEscluSoci_Mercatorum.pdf",
+  "Recesso ed esclusione nella s.r.l.",
+  "Il recesso è una scelta esercitata dal socio in presenza di una causa legittima. L’esclusione incide sulla permanenza del socio secondo ipotesi e procedure applicabili. Per entrambi si distinguono causa, comunicazione o decisione, ed effetti patrimoniali. L’iniziativa e il presupposto differiscono.",
+  "Quale istituto è esercitato dal socio che sceglie di uscire in presenza di una causa prevista?",
+  "Recesso",
+  "Esclusione",
+  "Aumento nominale",
+  "Revisione legale",
+  "L’iniziativa è del socio che intende interrompere il rapporto."
+ ],
+ [
+  "ResAmmCreSocTerSoc_Mercatorum.pdf",
+  "Azioni di responsabilità e natura del danno",
+  "Si individua chi subisce il danno e se è diretto o riflesso. La riduzione del patrimonio sociale può incidere sui creditori e sul valore delle partecipazioni, ma questi riflessi non coincidono con un danno direttamente subito dal singolo per un illecito a lui rivolto. Cambiano così legittimazione e presupposti dell’azione.",
+  "Quale elemento distingue l’azione individuale per danno diretto?",
+  "Il pregiudizio colpisce direttamente il patrimonio del soggetto",
+  "Ogni perdita sociale basta sempre",
+  "La sola qualità di dipendente",
+  "La sola assenza di utile",
+  "Occorre distinguere il danno proprio dal mero riflesso della perdita sociale."
+ ],
+ [
+  "ResponsabilitAmministratoriSociet_Mercatorum.pdf",
+  "Responsabilità verso la società",
+  "L’azione sociale mira alla reintegrazione del patrimonio della società. L’analisi individua il dovere violato, il danno e il collegamento causale. Un esito economico sfavorevole non dimostra da solo una violazione: è rilevante il modo in cui sono state valutate informazioni e rischi. La disciplina applicabile va letta nel testo vigente.",
+  "Quale elemento va collegato causalmente alla violazione del dovere?",
+  "Il danno sociale",
+  "Il capitale di qualunque concorrente",
+  "Il solo nome della funzione aziendale",
+  "Il numero delle assemblee storiche",
+  "La responsabilità risarcitoria richiede un pregiudizio riconducibile alla violazione."
+ ],
+ [
+  "RiduCapSoc_Mercatorum.pdf",
+  "Riduzione reale e perdite",
+  "La riduzione reale abbassa il capitale e può liberare risorse secondo procedimento e tutele dei creditori. La riduzione per perdite adegua la cifra nominale alla situazione patrimoniale, senza implicare di per sé un rimborso. Occorre leggere insieme capitale, riserve e perdite.",
+  "Quale riduzione registra una perdita già subita senza versare denaro ai soci?",
+  "Riduzione per perdite",
+  "Riduzione reale con rimborso",
+  "Aumento nominale",
+  "Emissione di debito",
+  "L’operazione adegua la cifra di capitale al patrimonio ridotto."
+ ],
+ [
+  "RuoColSin_Mercatorum.pdf",
+  "Vigilanza del collegio sindacale",
+  "Il collegio sindacale vigila sulla corretta amministrazione e sugli assetti nei limiti delle proprie competenze. La verifica non coincide con la scelta quotidiana degli affari. Quando la revisione è affidata ad altro soggetto, la separazione richiede distinguere vigilanza societaria e giudizio contabile.",
+  "Quale attività costituisce gestione commerciale ordinaria anziché vigilanza del collegio?",
+  "Scegliere il prezzo di vendita di un prodotto",
+  "Verificare il funzionamento dei controlli",
+  "Esaminare l’adeguatezza degli assetti",
+  "Segnalare irregolarità rilevate",
+  "La fissazione del prezzo è una scelta gestionale."
+ ],
+ [
+  "ScioSocie_Mercatorum.pdf",
+  "Scioglimento e gestione conservativa",
+  "Il verificarsi di una causa di scioglimento apre una fase orientata alla liquidazione, con accertamento e pubblicità secondo legge. Nella transizione la gestione assume finalità di conservazione dell’integrità e del valore del patrimonio. L’estinzione è un momento distinto, legato alla cancellazione secondo la disciplina del tipo.",
+  "Lo scioglimento coincide sempre con l’immediata estinzione?",
+  "No, può seguire la fase di liquidazione",
+  "Sì, senza ulteriori attività",
+  "Sì, salvo che vi siano soci",
+  "Sì, se esiste un amministratore",
+  "Occorre regolare i rapporti pendenti prima della chiusura."
+ ],
+ [
+  "Segni_Mercatorum (1).pdf",
+  "Libro giornale e inventari",
+  "Il libro giornale segue l’ordine cronologico delle operazioni. Il libro degli inventari rappresenta periodicamente la consistenza e la valutazione patrimoniale secondo la disciplina. Registrazione e conservazione consentono di ricostruire decisioni, flussi e responsabilità, ma hanno finalità documentali distinte.",
+  "Quale libro registra cronologicamente le operazioni?",
+  "Libro giornale",
+  "Libro degli inventari soltanto",
+  "Registro dei marchi",
+  "Libro delle sole decisioni dei soci",
+  "Il giornale documenta il succedersi delle operazioni."
+ ],
+ [
+  "Segni_Mercatorum.pdf",
+  "Ditta, insegna e marchio",
+  "La ditta distingue l’imprenditore nell’esercizio dell’impresa, l’insegna il locale e il marchio prodotti o servizi. Un segno distintivo permette al pubblico di ricondurre beni o servizi alla propria origine commerciale. Per problemi di confusione si valutano segni, mercato e regole applicabili.",
+  "Quale segno distingue tipicamente i prodotti offerti sul mercato?",
+  "Marchio",
+  "Libro giornale",
+  "Capitale nominale",
+  "Firma del revisore",
+  "Il marchio distingue i beni o i servizi provenienti dall’impresa."
+ ],
+ [
+  "SisAmmConAlt_Mercatorum.pdf",
+  "Sistemi dualistico e monistico",
+  "I sistemi di amministrazione e controllo distribuiscono diversamente le funzioni tra organi. Nel dualistico si distinguono consiglio di gestione e consiglio di sorveglianza. Nel monistico il comitato di controllo sulla gestione opera nell’ambito del consiglio di amministrazione. Il nome dell’organo indica il modello da esaminare.",
+  "Quale modello prevede il consiglio di sorveglianza?",
+  "Dualistico",
+  "Monistico",
+  "S.n.c. irregolare",
+  "Società semplice per definizione",
+  "Il dualistico distingue gestione e sorveglianza."
+ ],
+ [
+  "Soc_Prin_Gen_Mercatorum.pdf",
+  "Oggetto e scopo della società",
+  "L’oggetto sociale indica l’attività che l’ente intende svolgere. Lo scopo descrive il risultato perseguito, che può essere lucrativo o mutualistico a seconda del tipo. I conferimenti forniscono risorse destinate all’attività e la disciplina del tipo stabilisce responsabilità e organizzazione.",
+  "«Produzione di software» descritto nell’atto individua quale elemento?",
+  "L’oggetto sociale",
+  "Il capitale versato",
+  "La responsabilità del revisore",
+  "La durata della liquidazione",
+  "Descrive l’attività svolta per perseguire lo scopo."
+ ],
+ [
+  "Soc_Sem_Mercatorum.pdf",
+  "Società semplice",
+  "La società semplice è un modello di società di persone per attività non commerciale. Il contratto disciplina conferimenti e amministrazione entro le norme del tipo. I soci possono apportare risorse diverse e la responsabilità verso i creditori va ricostruita considerando chi agisce e gli accordi opponibili.",
+  "Quale attività è coerente con la società semplice per il solo profilo dell’oggetto?",
+  "Attività agricola non commerciale",
+  "Intermediazione commerciale professionale come oggetto esclusivo",
+  "Attività bancaria",
+  "Trasporto commerciale come oggetto esclusivo",
+  "La società semplice si usa per attività non commerciali."
+ ],
+ [
+  "SocAccSem_Mercatorum.pdf",
+  "Accomandatari e accomandanti",
+  "La s.a.s. distingue soci accomandatari, che possono amministrare e rispondono secondo le regole del tipo, e soci accomandanti, la cui responsabilità è normalmente limitata alla quota conferita. Gli interventi gestori dell’accomandante hanno limiti e conseguenze da valutare. Non ogni attività di controllo o collaborazione è amministrazione.",
+  "Quale categoria può assumere la qualità di amministratore della s.a.s.?",
+  "Accomandatari",
+  "Accomandanti indistintamente",
+  "Tutti i creditori",
+  "Solo il revisore",
+  "La struttura della s.a.s. riserva l’amministrazione agli accomandatari."
+ ],
+ [
+  "SocPerAzi_Mercatorum.pdf",
+  "Società per azioni e autonomia patrimoniale",
+  "Nella s.p.a. il capitale è rappresentato da azioni. In via generale la società risponde delle proprie obbligazioni con il patrimonio sociale. La struttura organizzativa varia anche in relazione al ricorso al mercato del capitale di rischio. La partecipazione azionaria non comporta automaticamente gestione quotidiana.",
+  "Quale attività è attribuita agli amministratori anziché a ogni azionista in quanto tale?",
+  "Gestione quotidiana dell’impresa",
+  "Titolarità delle proprie azioni",
+  "Esercizio dei propri diritti sociali",
+  "Sottoscrizione personale di azioni",
+  "La proprietà di azioni e il potere gestorio sono distinti."
+ ],
+ [
+  "Svolgimento_Mercatorum.pdf",
+  "Intervento, voto e conflitto",
+  "Partecipare alla riunione, votare e delegare la rappresentanza sono profili distinti. La procedura deve consentire identificazione dei partecipanti e verbalizzazione delle decisioni. In caso di conflitto si esaminano rilievo del voto e conseguenze potenzialmente pregiudizievoli secondo il regime applicabile.",
+  "A cosa serve la verbalizzazione della delibera?",
+  "Documentare procedimento, esito e contenuto della decisione",
+  "Sostituire sempre la convocazione",
+  "Cancellare il diritto di voto",
+  "Trasformare ogni socio in amministratore",
+  "Rende la decisione ricostruibile e controllabile."
+ ],
+ [
+  "Trasferimento_Mercatorum.pdf",
+  "Circolazione della quota",
+  "La quota può circolare secondo disciplina legale e clausole dell’atto costitutivo. Si distinguono accordo tra cedente e cessionario ed effetti verso la società, per i quali rilevano gli adempimenti previsti. Prelazione e gradimento vanno verificati prima di valutare l’efficacia del trasferimento.",
+  "Quale clausola obbliga a offrire la quota a determinati soggetti prima della cessione al terzo?",
+  "Prelazione",
+  "Clausola di liquidazione",
+  "Clausola di revisione",
+  "Clausola sul bilancio",
+  "La prelazione accorda priorità alle condizioni previste."
+ ]
+]) {
+    LESSONS.push({subject,file,title,text:body+'\n\nCaso applicativo\n'+question+'\n'+a+'. '+explanation});
+    BANK.push({id:'diritto-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
