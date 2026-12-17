@@ -2400,3 +2400,84 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'stat-completa-'+stem,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject = 'Fisica';
+  for (const [file,title,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "CinePunMater.pdf",
+  "Moto a accelerazione costante",
+  "La posizione si ottiene integrando la velocità. Con accelerazione costante la velocità varia linearmente e la posizione quadraticamente. La scelta del verso positivo determina i segni di velocità e accelerazione. Quando hanno segni opposti il modulo della velocità inizialmente diminuisce.",
+  "x(t) = x₀ + v₀t + ½at²",
+  "Partendo da fermo con accelerazione 2 m/s², quanti metri si percorrono in tre secondi?",
+  "9",
+  "6",
+  "18",
+  "3",
+  "Il termine quadratico vale ½×2×9."
+ ],
+ [
+  "MotiArmonici.pdf",
+  "Oscillazione armonica",
+  "Una forza di richiamo proporzionale allo spostamento e diretta verso l’equilibrio produce moto armonico. In assenza di dissipazione l’energia si scambia fra cinetica e potenziale. La velocità ha modulo massimo all’equilibrio, l’accelerazione ha modulo massimo agli estremi.",
+  "ω = √(k/m)",
+  "Se la massa quadruplica a molla invariata, come cambia il periodo?",
+  "Raddoppia",
+  "Si dimezza",
+  "Quadruplica",
+  "Resta uguale",
+  "Il periodo è inversamente proporzionale a ω, che si dimezza."
+ ],
+ [
+  "PotenzialeTerrestre.pdf",
+  "Energia potenziale gravitazionale",
+  "Nel modello a due corpi con zero all’infinito l’energia potenziale è negativa e cresce con la distanza. Vicino alla superficie terrestre una piccola variazione di quota comporta un incremento approssimativamente pari a mgh. Questa approssimazione richiede quota piccola rispetto al raggio terrestre.",
+  "U(r) = −[[frac:GMm|r]]",
+  "Se r raddoppia, come cambia U con zero all’infinito?",
+  "Diventa metà del valore iniziale",
+  "Diventa il doppio",
+  "Cambia segno",
+  "Resta uguale",
+  "La dipendenza è inversa e il segno rimane negativo."
+ ],
+ [
+  "ElettrCircuiti.pdf",
+  "Potenza elettrica",
+  "La potenza trasferita a un componente si ottiene moltiplicando la differenza di potenziale per la corrente in convenzione passiva. Per un resistore si può sostituire la legge di Ohm. A tensione fissata un resistore maggiore dissipa meno potenza perché riduce la corrente.",
+  "P = VI = [[frac:V²|R]]",
+  "Quale potenza dissipa un resistore da 6 Ω ai cui capi ci sono 12 V?",
+  "24 W",
+  "2 W",
+  "72 W",
+  "144 W",
+  "Si divide il quadrato della tensione per 6."
+ ],
+ [
+  "TransitoriElettrici.pdf",
+  "Carica di un condensatore",
+  "In un circuito RC con sorgente continua, la tensione del condensatore converge esponenzialmente al valore finale. La tensione non cambia istantaneamente in presenza di corrente finita. La corrente iniziale dipende dallo scarto iniziale e decade con costante di tempo RC.",
+  "τ = RC",
+  "Con R=2 kΩ e C=100 µF, quanto vale τ?",
+  "0,2 s",
+  "20 s",
+  "2 s",
+  "20 ms",
+  "2000 Ω per 0,0001 F vale 0,2 s."
+ ],
+ [
+  "SecondoPrincipio.pdf",
+  "Direzione dei processi termici",
+  "Il primo principio è un bilancio energetico. Il secondo restringe la direzione dei processi reali. Lo scambio spontaneo di calore fra corpi isolati dall’esterno va dal caldo al freddo e aumenta l’entropia complessiva. In una macchina ciclica parte del calore assorbito viene ceduto alla sorgente fredda.",
+  "ΔS totale ≥ 0",
+  "In un sistema isolato avviene un processo irreversibile. Come varia l’entropia totale?",
+  "Aumenta",
+  "Diminuisce",
+  "È sempre zero",
+  "Oscilla senza vincoli",
+  "In un processo isolato irreversibile si produce entropia."
+ ]
+]) {
+    LESSONS.push({subject,file,title,text:body+'\n\n$$'+formula+'$$\n\nEsempio svolto\n'+question+'\n'+a+'. '+explanation});
+    BANK.push({id:'fisica-casi-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
