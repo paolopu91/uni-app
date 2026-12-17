@@ -3770,3 +3770,277 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'analisi-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject = 'Tecniche e progettazione dei sistemi di controllo';
+  for (const [stem,title,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "AppEmpStim",
+  "Identificazione empirica",
+  "Quando la legge fisica interna è ignota si stima un modello da ingressi e uscite. L’ingresso deve stimolare la dinamica che si vuole osservare. Si confrontano predizioni e dati indipendenti, perché un modello molto flessibile può riprodurre rumore nel campione di stima.",
+  "",
+  "Perché usare misure separate per la validazione?",
+  "Per stimare la capacità di prevedere nuovi dati",
+  "Per evitare di applicare ingressi",
+  "Per fissare il rumore a zero",
+  "Per garantire che tutti i parametri siano nulli",
+  "Un risultato sul campione di stima può essere ottimistico."
+ ],
+ [
+  "AssAuto",
+  "Retroazione con stato stimato",
+  "Quando lo stato non è misurato si usa un osservatore che corregge la previsione mediante il residuo fra uscita misurata e prevista. Il principio di separazione, nelle condizioni standard di stabilizzabilità e rilevabilità, consente di progettare separatamente il guadagno del regolatore e quello dell’osservatore. In coordinate stato ed errore di stima la matrice chiusa ha struttura triangolare a blocchi.",
+  "ė = (A−LC)e",
+  "Quali poli compongono quelli del sistema chiuso con osservatore standard?",
+  "Quelli di A−BK e di A−LC",
+  "Quelli di A e B",
+  "Solo quelli di A",
+  "Solo quelli di A−BK",
+  "La struttura triangolare rende il polinomio caratteristico il prodotto dei due fattori."
+ ],
+ [
+  "DinamLineaTempo",
+  "Transizione di stato continua",
+  "Per un modello autonomo lineare la matrice esponenziale descrive il flusso dello stato. Con ingresso si sommano la risposta libera e il contributo accumulato degli ingressi, pesati dalla transizione fino all’istante finale. Nel caso scalare il segno del coefficiente determina crescita o decadimento.",
+  "x(t) = exp(At)x(0) per ingresso nullo",
+  "Con ẋ=−2x e x(0)=3 quanto vale x(1)?",
+  "3 exp(−2)",
+  "3 exp(2)",
+  "1",
+  "−6",
+  "La soluzione del modo scalare è un esponenziale."
+ ],
+ [
+  "FunTra (1)",
+  "Poli e risposta dinamica",
+  "Una funzione razionale va semplificata prima di identificare i poli visibili. Un polo reale negativo produce un modo esponenziale decrescente. Due poli complessi coniugati possono produrre oscillazioni smorzate se la loro parte reale è negativa. Cancellazioni possono nascondere modi interni.",
+  "",
+  "Quale polo continuo reale produce decadimento più rapido?",
+  "−5",
+  "−0,5",
+  "0",
+  "+1",
+  "Una parte reale più negativa riduce più rapidamente il modo."
+ ],
+ [
+  "FunTra",
+  "Trasferimento da equazione dinamica",
+  "Si trasforma l’equazione con condizioni iniziali nulle e si isola il rapporto uscita-ingresso. La funzione di trasferimento non comprende la risposta libera a condizioni iniziali non nulle. Il denominatore individua i poli dopo eventuali cancellazioni.",
+  "G(s) = Y(s)/U(s)",
+  "Se ẏ+4y=2u, quanto vale il guadagno statico?",
+  "0,5",
+  "2",
+  "4",
+  "8",
+  "G(s)=2/(s+4), quindi G(0)=1/2."
+ ],
+ [
+  "IntroStat",
+  "Media, varianza e rumore",
+  "La media identifica il centro della distribuzione e la varianza la sua dispersione. Per misure ripetute con rumore centrato indipendente, la media riduce la varianza del rumore. Un errore sistematico resta anche con moltissime osservazioni se non si calibra il sensore.",
+  "Var(media) = σ²/n",
+  "Mediando quattro misure indipendenti, come cambia la deviazione standard del rumore comune?",
+  "Si dimezza",
+  "Si divide per quattro",
+  "Raddoppia",
+  "Resta uguale",
+  "La deviazione standard è la radice della varianza."
+ ],
+ [
+  "Intro",
+  "Obiettivi di un controllo",
+  "Il riferimento descrive il valore desiderato, la misura quello osservato, il comando agisce sull’impianto. Fra gli obiettivi vi sono inseguimento, attenuazione dei disturbi e stabilità. Le prestazioni vanno valutate insieme ai vincoli dell’attuatore.",
+  "",
+  "Quale variabile confronta direttamente riferimento e misura?",
+  "Errore",
+  "Guadagno statico sempre",
+  "Disturbo per definizione",
+  "Frequenza di campionamento",
+  "Con retroazione negativa si calcola riferimento meno misura."
+ ],
+ [
+  "LemmaFond",
+  "Ottimizzazione stocastica e informazione",
+  "Con informazione completa la scelta può adattarsi allo scenario osservato. Quando la scelta precede l’osservazione, la stessa decisione serve per tutti gli scenari e si minimizza il costo atteso. Scambiare minimo e aspettativa cambia il problema poiché cambia il momento in cui l’incertezza è risolta.",
+  "E[minᵤ C(u,ξ)] ≤ minᵤ E[C(u,ξ)]",
+  "In minimizzazione quale problema può dare un costo più basso?",
+  "Quello in cui si osserva lo scenario prima di scegliere",
+  "Quello in cui si impone una decisione unica, sempre",
+  "Il problema con informazione tardiva per definizione",
+  "Sono sempre identici",
+  "Una decisione che si adatta allo scenario include il caso particolare della decisione fissa."
+ ],
+ [
+  "MetodiTaratura",
+  "Taratura e verifica del regolatore",
+  "Tarare un regolatore richiede una misura della dinamica e specifiche di progetto. Una risposta al gradino aiuta a stimare rapidità e ritardo. Dopo la taratura si verificano anche saturazione, disturbi e robustezza: ottenere un transitorio rapido su un solo caso può nascondere criticità.",
+  "",
+  "Quale controllo va fatto se il modello trascura i limiti dell’attuatore?",
+  "Verificare il comando rispetto alla saturazione",
+  "Controllare solo il colore del grafico",
+  "Aumentare sempre il guadagno",
+  "Ignorare il segnale di comando",
+  "La saturazione cambia il comportamento rispetto al modello lineare."
+ ],
+ [
+  "ModelliInfluenza",
+  "Dipendenze e segni nei modelli",
+  "Un diagramma di influenza esplicita quali variabili causano cambiamenti nelle altre secondo il modello. Il segno indica il verso locale dell’effetto, mantenendo fisse le altre cause. In un ciclo il prodotto dei segni distingue un effetto di rinforzo da uno di bilanciamento, ma non basta a predire tutta la dinamica.",
+  "",
+  "Un ciclo ha un arco negativo e due positivi. Qual è il segno complessivo?",
+  "Negativo",
+  "Positivo",
+  "Nullo",
+  "Non definito per il solo numero dispari di archi",
+  "Si moltiplicano i segni lungo il ciclo."
+ ],
+ [
+  "ModelliTrasferimento",
+  "Guadagno statico e risposta a regime",
+  "Il guadagno statico di una funzione stabile si calcola in s=0. Moltiplicato per l’ampiezza di un ingresso costante dà il valore di regime con le condizioni di stabilità appropriate. Un integratore non ha guadagno statico finito e un gradino può produrre una rampa.",
+  "",
+  "Con G(s)=6/(3s+2) stabile e gradino di ampiezza 2, qual è il valore finale?",
+  "6",
+  "3",
+  "12",
+  "2",
+  "Il guadagno statico è 3 e l’ingresso vale 2."
+ ],
+ [
+  "OttimDinam",
+  "Costo lungo una traiettoria",
+  "Un problema di ottimizzazione dinamica sceglie una sequenza di comandi tenendo conto dell’evoluzione dello stato. Il costo può includere errori e sforzo di comando a ogni passo e una penalità terminale. Le decisioni iniziali cambiano l’insieme degli stati raggiungibili più avanti.",
+  "",
+  "Perché minimizzare solo il costo del primo passo può essere subottimale?",
+  "L’azione modifica stati e costi futuri",
+  "Il futuro è sempre indipendente dallo stato",
+  "Il costo terminale coincide sempre con il primo",
+  "Ogni traiettoria ha lo stesso costo",
+  "L’ottimo riguarda l’intero orizzonte."
+ ],
+ [
+  "OttimiDinamica",
+  "Principio di ottimalità",
+  "Nella programmazione dinamica il costo da uno stato include il costo immediato e il migliore costo residuo. Si procede all’indietro a partire dalla condizione terminale. La sintesi ricava una politica che può scegliere azioni diverse in stati diversi.",
+  "Vₖ(x) = minᵤ [cₖ(x,u)+Vₖ₊₁(f(x,u))]",
+  "A costa 1 subito e 8 in futuro, B costa 4 subito e 2 in futuro. Quale azione minimizza il totale?",
+  "B",
+  "A",
+  "Entrambe",
+  "Nessuna",
+  "Il costo complessivo di B è 6 contro 9."
+ ],
+ [
+  "OttStaDet",
+  "Minimo statico non vincolato",
+  "Per una funzione differenziabile un minimo interno richiede gradiente nullo. In una dimensione la derivata seconda positiva nel punto stazionario implica minimo locale stretto. Per una quadratica con curvatura positiva il minimo è globale.",
+  "",
+  "Dove è minimo f(x)=x²−6x+10?",
+  "x=3",
+  "x=6",
+  "x=−3",
+  "x=10",
+  "Completando il quadrato si ottiene (x−3)²+1."
+ ],
+ [
+  "ProcessiStoca",
+  "Realizzazioni e correlazione temporale",
+  "Un processo stocastico assegna una variabile aleatoria a ogni istante. Una realizzazione è una singola traiettoria. La correlazione tra tempi diversi influenza la possibilità di prevedere il futuro. Nel rumore bianco centrato l’autocovarianza è nulla per ritardi non nulli.",
+  "",
+  "Quale proprietà caratterizza il rumore bianco in senso debole?",
+  "Campioni a ritardi non nulli incorrelati",
+  "Campioni sempre identici",
+  "Varianza necessariamente zero",
+  "Media che cresce linearmente",
+  "Bianco riguarda la struttura della covarianza nel tempo."
+ ],
+ [
+  "RadProb",
+  "Poli e margine di stabilità",
+  "I poli dell’anello chiuso determinano i modi visibili della risposta. Il semipiano sinistro è richiesto per il decadimento continuo dei modi. Vincoli ulteriori sulla parte reale limitano la lentezza, mentre nelle coppie complesse la parte immaginaria determina l’oscillazione.",
+  "",
+  "Per un polo −2+j3 quale parte determina direttamente il decadimento esponenziale?",
+  "−2",
+  "3",
+  "Il modulo soltanto",
+  "Zero",
+  "Il modo include un fattore exp(−2t)."
+ ],
+ [
+  "RitPian",
+  "Ritratto nel piano delle fasi",
+  "Il ritratto di fase rappresenta le traiettorie direttamente nelle coordinate di stato. Per un equilibrio non lineare si calcola il Jacobiano. Autovalori reali di segno opposto danno una sella, una coppia complessa con parte reale negativa un fuoco attrattivo. Con autovalori a parte reale nulla il modello lineare può essere inconcludente.",
+  "J = ∂f/∂x all’equilibrio",
+  "Il Jacobiano ha autovalori +1 e −2. Quale equilibrio iperbolico si ottiene?",
+  "Sella",
+  "Nodo attrattivo",
+  "Centro",
+  "Fuoco attrattivo",
+  "Una direzione è instabile e una è stabile."
+ ],
+ [
+  "SisDinInv",
+  "Sistema inverso",
+  "Un sistema inverso ideale ricostruisce l’ingresso dall’uscita. Per trasferimenti scalari razionali, invertire G scambia poli e zeri. Un inverso algebrico può essere non causale o instabile e amplificare rumore. Per applicarlo bisogna controllare che sia realizzabile.",
+  "",
+  "Uno zero nel semipiano destro di G diventa cosa nell’inverso?",
+  "Un polo instabile",
+  "Un polo stabile",
+  "Uno zero nell’origine",
+  "Una costante senza dinamica",
+  "Il reciproco porta il numeratore originario al denominatore."
+ ],
+ [
+  "SisDin",
+  "Stati e traiettorie",
+  "L’equazione di stato descrive l’evoluzione a partire da condizioni iniziali e ingressi. Un equilibrio con ingresso costante è uno stato in cui la derivata si annulla. La risposta a una variazione dipende dalla legge dinamica, anche se due sistemi hanno lo stesso equilibrio.",
+  "",
+  "Per ẋ=−3x+u con u=6 costante, qual è l’equilibrio?",
+  "2",
+  "6",
+  "−2",
+  "18",
+  "Si impone −3x+6=0."
+ ],
+ [
+  "Stima",
+  "Stima di un modello lineare",
+  "La stima dei parametri confronta uscite misurate e uscite previste. Nei minimi quadrati si minimizza la somma dei quadrati dei residui. Se le colonne dei regressori sono dipendenti, alcuni parametri possono compensarsi e la soluzione può non essere unica.",
+  "",
+  "Quale situazione impedisce di distinguere due coefficienti con minimi quadrati ordinari?",
+  "Due regressori sempre identici",
+  "Due regressori osservati su molte righe indipendenti",
+  "Un residuo positivo",
+  "Un ingresso variabile",
+  "Conta solo la somma dei coefficienti dei due regressori identici."
+ ],
+ [
+  "TecAss",
+  "Assegnazione degli autovalori",
+  "Per lo stato misurato si sceglie u=−Kx. La matrice chiusa diventa A−BK. La raggiungibilità permette di assegnare arbitrariamente i poli, con i vincoli di coniugio per sistemi reali. Un’azione feedforward può poi correggere la relazione tra riferimento ed equilibrio senza cambiare la matrice dinamica chiusa.",
+  "A chiusa = A − BK",
+  "Con A=2, B=1 quale K colloca il polo a −3?",
+  "5",
+  "−1",
+  "3",
+  "−5",
+  "Si impone 2−K=−3."
+ ],
+ [
+  "TeoriaStima",
+  "Distorsione e precisione",
+  "Il bias è la differenza tra valore atteso dello stimatore e parametro. La precisione riguarda la varianza tra campioni ripetuti. L’errore quadratico medio combina varianza e bias al quadrato. Uno stimatore distorto può risultare preferibile sotto questa metrica se riduce abbastanza la varianza.",
+  "MSE = Var(stimatore) + bias²",
+  "Con varianza 3 e bias −2, quanto vale MSE?",
+  "7",
+  "1",
+  "5",
+  "−1",
+  "Il bias al quadrato vale 4, che si somma alla varianza."
+ ]
+]) {
+    const file = stem.endsWith(' (1)') ? stem.replace(' (1)','_Mercatorum (1)')+'.pdf' : stem+'_Mercatorum.pdf';
+    LESSONS.push({subject,file,title,text:body+(formula?'\n\n$$'+formula+'$$':'')+'\n\nEsempio svolto\n'+question+'\n'+a+'. '+explanation});
+    BANK.push({id:'sdc-completa-'+file,subject,topic:title,source:file,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
