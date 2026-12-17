@@ -1,0 +1,2080 @@
+{
+  const subjects = {
+ "Fisica": [
+  {
+   "file": "PrincDin.pdf",
+   "title": "Seconda legge di Newton",
+   "body": "Su un corpo di massa costante si sommano vettorialmente tutte le forze esterne. Si proietta poi l’equazione lungo ogni asse. La forza normale può bilanciare il peso anche durante un moto orizzontale accelerato.",
+   "formula": "ΣF = ma",
+   "q": "Un carrello di 4 kg riceve 18 N verso destra e 6 N verso sinistra. Quanto accelera?",
+   "options": [
+    "3 m/s²",
+    "6 m/s²",
+    "4,5 m/s²",
+    "1,5 m/s²"
+   ],
+   "why": "La risultante è 12 N e va divisa per 4 kg.",
+   "extra": [
+    [
+     "A risultante costante, triplicare la massa fa diventare l’accelerazione",
+     "Un terzo",
+     "Tripla",
+     "Invariata",
+     "Nove volte maggiore",
+     "a=F/m."
+    ],
+    [
+     "Un corpo in moto ha forza risultante nulla. In un riferimento inerziale la velocità",
+     "Resta costante come vettore",
+     "Si annulla subito",
+     "Cresce linearmente",
+     "Cambia verso",
+     "È nulla la derivata della velocità."
+    ]
+   ]
+  },
+  {
+   "file": "LavEnerMecc.pdf",
+   "title": "Teorema dell’energia cinetica",
+   "body": "Il lavoro di una forza è l’integrale della sua componente lungo lo spostamento. Sommando i lavori di tutte le forze si ottiene la variazione di energia cinetica. Una forza sempre perpendicolare alla velocità può cambiare la direzione senza cambiare il modulo.",
+   "formula": "L totale = ½m(v finale² − v iniziale²)",
+   "q": "Una massa di 2 kg passa da 3 a 5 m/s. Quanto vale il lavoro totale?",
+   "options": [
+    "16 J",
+    "4 J",
+    "25 J",
+    "34 J"
+   ],
+   "why": "La differenza dei quadrati è 25−9 e il fattore m/2 vale 1.",
+   "extra": [
+    [
+     "Una forza sempre normale alla traiettoria compie quale lavoro?",
+     "Nullo",
+     "Positivo",
+     "Negativo",
+     "Uguale all’impulso",
+     "Il prodotto scalare forza-spostamento è nullo."
+    ],
+    [
+     "Raddoppiare la velocità a massa fissa moltiplica l’energia cinetica per",
+     "4",
+     "2",
+     "8",
+     "1/2",
+     "L’energia dipende dal quadrato della velocità."
+    ]
+   ]
+  },
+  {
+   "file": "EquiFluido.pdf",
+   "title": "Pressione idrostatica",
+   "body": "In un liquido fermo di densità uniforme la differenza di pressione fra due quote sostiene il peso della colonna intermedia. La pressione assoluta include quella applicata alla superficie. La forma del recipiente non modifica la differenza fra due punti alle stesse profondità.",
+   "formula": "Δp = ρgh",
+   "q": "Scendendo di 2 m in acqua con g circa 10 m/s² di quanto cresce la pressione?",
+   "options": [
+    "20 kPa",
+    "2 kPa",
+    "200 kPa",
+    "0,2 kPa"
+   ],
+   "why": "1000 kg/m³ per 10 m/s² per 2 m dà 20000 Pa.",
+   "extra": [
+    [
+     "Alla stessa profondità nello stesso liquido con uguale pressione superficiale la pressione in due vasi è",
+     "Uguale",
+     "Maggiore nel vaso più largo",
+     "Maggiore nel più stretto",
+     "Proporzionale al volume",
+     "Conta l’altezza della colonna."
+    ],
+    [
+     "Con pressione atmosferica 100 kPa e sovrapressione 30 kPa quanto vale la pressione assoluta?",
+     "130 kPa",
+     "70 kPa",
+     "30 kPa",
+     "3 kPa",
+     "La pressione relativa è riferita all’atmosfera."
+    ]
+   ]
+  },
+  {
+   "file": "Calorimetria.pdf",
+   "title": "Scambio di calore",
+   "body": "In assenza di cambiamenti di fase e con calore specifico costante il calore scambiato è proporzionale alla variazione di temperatura. In un recipiente isolato il calore ceduto da un corpo viene assorbito dagli altri. Occorre includere il recipiente se ha capacità termica apprezzabile.",
+   "formula": "Q = mcΔT",
+   "q": "Un blocco di 2 kg con c=500 J/(kg K) assorbe 3000 J. Di quanto si scalda?",
+   "options": [
+    "3 K",
+    "6 K",
+    "1,5 K",
+    "30 K"
+   ],
+   "why": "La capacità termica è 1000 J/K.",
+   "extra": [
+    [
+     "Due corpi uguali dello stesso materiale inizialmente a 20 e 60 °C sono isolati insieme. Temperatura finale senza transizioni?",
+     "40 °C",
+     "80 °C",
+     "30 °C",
+     "20 °C",
+     "Con uguali capacità termiche la temperatura è la media."
+    ],
+    [
+     "Durante la fusione di una sostanza pura a pressione costante il calore assorbito in equilibrio",
+     "Cambia la frazione liquida",
+     "Aumenta sempre T linearmente",
+     "Riduce la massa totale",
+     "Rende nullo il calore latente",
+     "L’energia alimenta la transizione."
+    ]
+   ]
+  },
+  {
+   "file": "PrimoPrincipio.pdf",
+   "title": "Bilancio termodinamico",
+   "body": "Si fissa prima la convenzione dei segni. Con Q positivo quando entra nel sistema e L positivo quando il sistema compie lavoro sull’esterno, il calore assorbito si ripartisce tra variazione di energia interna e lavoro ceduto. In un ciclo l’energia interna ritorna al valore iniziale.",
+   "formula": "ΔU = Q − L",
+   "q": "Un gas assorbe 150 J e compie 90 J di lavoro. Quanto varia U?",
+   "options": [
+    "+60 J",
+    "+240 J",
+    "−60 J",
+    "−240 J"
+   ],
+   "why": "Il lavoro uscente sottrae energia al sistema.",
+   "extra": [
+    [
+     "In un ciclo con lavoro totale uscente di 50 J quanto vale il calore netto entrante?",
+     "50 J",
+     "−50 J",
+     "0 J",
+     "100 J",
+     "Su un ciclo ΔU=0."
+    ],
+    [
+     "In una compressione adiabatica vengono compiuti 30 J sul gas. La sua energia interna",
+     "Aumenta di 30 J",
+     "Diminuisce di 30 J",
+     "Resta costante",
+     "Aumenta di 60 J",
+     "Q=0 e il lavoro uscente è negativo."
+    ]
+   ]
+  },
+  {
+   "file": "CampoElettrico.pdf",
+   "title": "Forza in un campo elettrico",
+   "body": "Il campo è definito usando una carica di prova positiva. Una carica negativa sente una forza opposta alla direzione del campo. Si usa il campo esterno nel punto considerato, escludendo il contributo della particella a se stessa.",
+   "formula": "F = qE",
+   "q": "Un elettrone si trova in un campo uniforme diretto verso destra. Dove punta la forza elettrica?",
+   "options": [
+    "A sinistra",
+    "A destra",
+    "Verticalmente verso l’alto",
+    "Lungo un asse casuale"
+   ],
+   "why": "Il segno negativo della carica inverte il verso del campo.",
+   "extra": [
+    [
+     "Su 3 µC agiscono 6 mN. Quanto vale il modulo del campo?",
+     "2000 N/C",
+     "2 N/C",
+     "0,5 N/C",
+     "18 N/C",
+     "Il rapporto è 0,006/0,000003."
+    ],
+    [
+     "Due cariche positive uguali si trovano simmetricamente rispetto al punto P. Nel punto medio il campo risultante è",
+     "Nullo",
+     "Doppio del campo di una",
+     "Diretto sempre verso la prima",
+     "Infinito",
+     "I due campi hanno uguale modulo e verso opposto."
+    ]
+   ]
+  },
+  {
+   "file": "LeggiCircuiti.pdf",
+   "title": "Bilancio delle correnti",
+   "body": "In un nodo ideale senza accumulo di carica la somma delle correnti entranti uguaglia quella delle uscenti. Si scelgono versi di riferimento prima di risolvere. Un risultato negativo indica che la corrente reale scorre in verso opposto a quello ipotizzato.",
+   "formula": "ΣI entranti = ΣI uscenti",
+   "q": "Entrano 2 A e 3 A. Su uno dei due rami uscenti scorre 1 A. Quanto scorre sull’altro?",
+   "options": [
+    "4 A",
+    "6 A",
+    "2 A",
+    "1 A"
+   ],
+   "why": "Cinque ampere entranti richiedono cinque ampere uscenti.",
+   "extra": [
+    [
+     "In due resistori in serie percorsi da corrente stazionaria è comune",
+     "La corrente",
+     "La tensione sempre",
+     "La potenza sempre",
+     "La resistenza",
+     "Nel ramo unico non si accumula carica."
+    ],
+    [
+     "Due resistori ideali da 6 Ω in parallelo equivalgono a",
+     "3 Ω",
+     "12 Ω",
+     "6 Ω",
+     "36 Ω",
+     "Le conduttanze si sommano."
+    ]
+   ]
+  },
+  {
+   "file": "InduzioneElettro.pdf",
+   "title": "Induzione di Faraday",
+   "body": "La fem indotta dipende dalla variazione temporale del flusso magnetico concatenato. Cambiare area, orientamento o campo può variare il flusso. Il segno di Lenz esprime l’opposizione alla variazione che ha generato la corrente.",
+   "formula": "ε = −N dΦ/dt",
+   "q": "Una bobina di 50 spire vede il flusso per spira diminuire di 0,02 Wb in 0,1 s. Qual è il modulo della fem media?",
+   "options": [
+    "10 V",
+    "1 V",
+    "0,1 V",
+    "100 V"
+   ],
+   "why": "Il rapporto 0,02/0,1 vale 0,2 V per spira e si moltiplica per 50.",
+   "extra": [
+    [
+     "Se il flusso per spira è costante nel tempo la fem di Faraday è",
+     "Zero",
+     "Proporzionale al flusso stesso",
+     "Sempre 1 V",
+     "Infinita",
+     "È la derivata temporale a contare."
+    ],
+    [
+     "A parità di flusso per spira e sua variazione, raddoppiare le spire rende la fem media",
+     "Doppia",
+     "Metà",
+     "Quattro volte maggiore",
+     "Uguale",
+     "Il flusso concatenato include N."
+    ]
+   ]
+  }
+ ],
+ "Analisi matematica 2": [
+  {
+   "file": "Deter_Matr.pdf",
+   "title": "Determinante",
+   "body": "In due dimensioni il modulo del determinante è il fattore di scala delle aree e il segno registra l’orientamento. Un determinante nullo indica che le colonne sono dipendenti e la trasformazione schiaccia il piano su uno spazio di dimensione inferiore.",
+   "formula": "det A = ad − bc",
+   "q": "Una matrice ha righe (2,1) e (3,4). Qual è il determinante?",
+   "options": [
+    "5",
+    "11",
+    "8",
+    "−5"
+   ],
+   "why": "Il prodotto diagonale 8 va diminuito di 3.",
+   "extra": [
+    [
+     "Scambiare due righe cambia il determinante in che modo?",
+     "Inverte il segno",
+     "Lo raddoppia",
+     "Lo annulla sempre",
+     "Lo lascia invariato sempre",
+     "È una proprietà alternante."
+    ],
+    [
+     "Una matrice quadrata con due colonne uguali ha determinante",
+     "0",
+     "1",
+     "−1",
+     "2",
+     "Le colonne sono linearmente dipendenti."
+    ]
+   ]
+  },
+  {
+   "file": "Sis_Lin.pdf",
+   "title": "Compatibilità dei sistemi",
+   "body": "Il rango conta le equazioni linearmente indipendenti. Il sistema ammette soluzioni se il rango dei coefficienti coincide con quello della matrice completa. Se entrambi sono inferiori al numero delle incognite, le variabili libere parametrizzano le soluzioni.",
+   "formula": "numero parametri = n − rango(A)",
+   "q": "Un sistema reale compatibile ha 5 incognite e rango 3. Quanti parametri liberi servono?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "0"
+   ],
+   "why": "Le tre colonne pivot vincolano tre variabili.",
+   "extra": [
+    [
+     "Rango A=2 e rango della completa=3. Quante soluzioni?",
+     "Nessuna",
+     "Una",
+     "Infinite con un parametro",
+     "Tre",
+     "I ranghi diversi rendono incompatibile il sistema."
+    ],
+    [
+     "Quattro incognite con entrambi i ranghi pari a 4 danno",
+     "Una soluzione",
+     "Nessuna soluzione",
+     "Quattro soluzioni",
+     "Infinite soluzioni",
+     "Non resta alcun parametro libero."
+    ]
+   ]
+  },
+  {
+   "file": "Formula_Taylor.pdf",
+   "title": "Approssimazione di Taylor",
+   "body": "Lo sviluppo locale usa le derivate nel centro. Il termine lineare descrive la pendenza, il termine quadratico la curvatura. L’approssimazione migliora vicino al centro sotto ipotesi di regolarità. Il resto quantifica quanto si trascura.",
+   "formula": "P₂(x) = f(0) + f′(0)x + ½f″(0)x²",
+   "q": "Qual è il coefficiente di x² nel polinomio di Taylor di exp(2x) centrato in zero?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "1/2"
+   ],
+   "why": "La seconda derivata in zero è 4 e si divide per 2 fattoriale.",
+   "extra": [
+    [
+     "Per sin x attorno a zero il coefficiente del termine lineare è",
+     "1",
+     "0",
+     "−1",
+     "1/2",
+     "La derivata in zero è cos(0)=1."
+    ],
+    [
+     "Se f′(a)=0 il polinomio di primo ordine centrato in a è",
+     "Costante",
+     "Quadratico",
+     "Sempre nullo",
+     "Sempre x−a",
+     "Resta il termine f(a)."
+    ]
+   ]
+  },
+  {
+   "file": "IntegraliDefiniti_Mercatorum.pdf",
+   "title": "Integrale definito",
+   "body": "Per una funzione continua si valuta la differenza di una primitiva agli estremi. L’integrale misura area con segno e cambiare l’ordine degli estremi inverte il segno. Per ottenere l’area geometrica si deve trattare separatamente il cambio di segno.",
+   "formula": "∫ₐᵇ f(x) dx = F(b) − F(a)",
+   "q": "Quanto vale l’integrale di 2x da −1 a 2?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "−3"
+   ],
+   "why": "La primitiva x² dà 4−1.",
+   "extra": [
+    [
+     "Invertire gli estremi di integrazione",
+     "Cambia il segno",
+     "Dimezza l’integrale",
+     "Lascia il segno invariato sempre",
+     "Rende nullo l’integrale",
+     "L’integrale è orientato."
+    ],
+    [
+     "L’integrale di una funzione dispari continua su [−a,a] è",
+     "0",
+     "2a",
+     "Sempre positivo",
+     "Sempre negativo",
+     "Le aree firmate si compensano."
+    ]
+   ]
+  },
+  {
+   "file": "Integrali_Multipli.pdf",
+   "title": "Integrali doppi",
+   "body": "Si descrive il dominio con disuguaglianze prima di impostare i limiti. In coordinate polari il determinante jacobiano introduce il fattore r. Dimenticarlo altera anche l’unità fisica dell’elemento di area.",
+   "formula": "dA = r dr dθ",
+   "q": "Integrando 1 sul disco di raggio 2, quanto si ottiene?",
+   "options": [
+    "4π",
+    "2π",
+    "8π",
+    "π"
+   ],
+   "why": "L’integrale radiale di r da 0 a 2 vale 2 e l’angolo varia su 2π.",
+   "extra": [
+    [
+     "In coordinate polari il dominio 1≤r≤2 e 0≤θ≤2π rappresenta",
+     "Una corona circolare",
+     "Un disco pieno",
+     "Un settore di 90°",
+     "Un rettangolo nel piano xy",
+     "Sono inclusi tutti gli angoli e viene escluso il disco interno."
+    ],
+    [
+     "L’area del triangolo 0≤y≤x≤1 si ottiene integrando 1 e vale",
+     "1/2",
+     "1",
+     "2",
+     "1/4",
+     "L’integrale interno ha ampiezza x e quello esterno vale 1/2."
+    ]
+   ]
+  },
+  {
+   "file": "Serie_Numeriche.pdf",
+   "title": "Serie geometriche",
+   "body": "La somma delle potenze di ragione r si ottiene dal limite delle somme finite. Se il modulo della ragione è minore di uno il resto tende a zero. La condizione che il termine generale tenda a zero è necessaria per ogni serie convergente e da sola è insufficiente.",
+   "formula": "S = [[frac:a|1 − r]]",
+   "q": "La serie 3 + 1,5 + 0,75 + … converge a quale valore?",
+   "options": [
+    "6",
+    "4,5",
+    "3",
+    "9"
+   ],
+   "why": "Il primo termine è 3 e la ragione è 1/2.",
+   "extra": [
+    [
+     "Quale serie diverge pur avendo termine generale tendente a zero?",
+     "Σ 1/n da n=1",
+     "Σ 2⁻ⁿ",
+     "Σ 3⁻ⁿ",
+     "Σ 4⁻ⁿ",
+     "La serie armonica diverge."
+    ],
+    [
+     "Una serie geometrica con primo termine 1 e ragione −1/2 ha somma",
+     "2/3",
+     "2",
+     "−2",
+     "1/3",
+     "Si divide 1 per 1+1/2."
+    ]
+   ]
+  },
+  {
+   "file": "Curve.pdf",
+   "title": "Lunghezza di una curva",
+   "body": "La derivata della parametrizzazione è la velocità vettoriale. Il suo modulo misura quanta lunghezza si percorre per unità di parametro. Integrarlo somma tratti infinitesimi positivi, anche se la curva torna al punto di partenza.",
+   "formula": "L = ∫ ‖γ′(t)‖ dt",
+   "q": "Per γ(t)=(3t,4t), con t fra 0 e 2, quanto vale la lunghezza?",
+   "options": [
+    "10",
+    "7",
+    "14",
+    "5"
+   ],
+   "why": "Il modulo della velocità è 5 lungo tutto l’intervallo.",
+   "extra": [
+    [
+     "Il vettore γ′(t) in un punto regolare indica",
+     "La direzione tangente orientata",
+     "La normale sempre",
+     "Il centro di curvatura",
+     "L’area percorsa",
+     "È la velocità della parametrizzazione."
+    ],
+    [
+     "Invertire il verso percorrendo una curva una volta modifica la lunghezza?",
+     "Resta uguale",
+     "Cambia segno",
+     "Raddoppia",
+     "Si annulla",
+     "La norma della velocità non dipende dal verso."
+    ]
+   ]
+  },
+  {
+   "file": "Forme_Differenziali.pdf",
+   "title": "Forme esatte",
+   "body": "Una forma è esatta quando è il differenziale di un potenziale. Il suo integrale di linea lungo un cammino dipende allora solo dagli estremi. Per P dx + Q dy con derivate continue la condizione Pᵧ=Qₓ è necessaria e, su un aperto semplicemente connesso, sufficiente.",
+   "formula": "∫ dF = F(B) − F(A)",
+   "q": "Quanto vale l’integrale di 2x dx + 2y dy da (0,0) a (1,2)?",
+   "options": [
+    "5",
+    "3",
+    "6",
+    "Dipende sempre dal cammino"
+   ],
+   "why": "La forma è il differenziale di x²+y².",
+   "extra": [
+    [
+     "L’integrale di una forma esatta su un cammino chiuso vale",
+     "0",
+     "1",
+     "La lunghezza del cammino",
+     "L’area sempre",
+     "Gli estremi coincidono."
+    ],
+    [
+     "Quale è un potenziale di y dx + x dy?",
+     "xy",
+     "x+y",
+     "x²+y²",
+     "x/y",
+     "Differenziando xy si ottiene la forma data."
+    ]
+   ]
+  }
+ ],
+ "Architetture e reti dei calcolatori": [
+  {
+   "file": "NotCompl2_Mercatorum.pdf",
+   "title": "Complemento a due",
+   "body": "Il bit più significativo pesa negativamente e gli altri bit hanno i consueti pesi binari positivi. Questa convenzione rende possibile sommare interi con segno con lo stesso sommatore binario. Il riporto finale e l’overflow con segno indicano fenomeni distinti.",
+   "formula": "minimo = −2ⁿ⁻¹",
+   "q": "Quale intero rappresenta 1101 su 4 bit in complemento a due?",
+   "options": [
+    "−3",
+    "13",
+    "−5",
+    "3"
+   ],
+   "why": "Si calcola −8+4+0+1.",
+   "extra": [
+    [
+     "Su otto bit in complemento a due il minimo è",
+     "−128",
+     "−127",
+     "−255",
+     "0",
+     "Il bit di segno pesa −128."
+    ],
+    [
+     "Il massimo positivo rappresentabile su 5 bit con segno è",
+     "15",
+     "16",
+     "31",
+     "32",
+     "Si calcola 2⁴−1."
+    ]
+   ]
+  },
+  {
+   "file": "AluOverflow_Mercatorum.pdf",
+   "title": "Overflow con segno",
+   "body": "La somma in complemento a due su n bit produce sempre un risultato modulo 2ⁿ. Per stabilire se è interpretabile come somma con segno si controlla l’intervallo rappresentabile. Due addendi concordi che producono un risultato di segno opposto segnalano overflow.",
+   "formula": "",
+   "q": "Su 4 bit con segno quale somma genera overflow?",
+   "options": [
+    "5+4",
+    "−3+2",
+    "−4+4",
+    "2+3"
+   ],
+   "why": "Nove supera il massimo positivo 7.",
+   "extra": [
+    [
+     "Con addendi di segno opposto una somma in complemento a due può superare l’intervallo?",
+     "No, il risultato è tra gli addendi",
+     "Sì, sempre",
+     "Solo se il riporto finale è uno",
+     "Solo se entrambi sono dispari",
+     "La somma è compresa fra il valore negativo e quello positivo."
+    ],
+    [
+     "Su quattro bit senza segno 15+1 dà quali bit?",
+     "0000",
+     "1000",
+     "1111",
+     "0001",
+     "Il risultato modulo 16 è zero."
+    ]
+   ]
+  },
+  {
+   "file": "Multiplexer_Mercatorum.pdf",
+   "title": "Selezione combinatoria",
+   "body": "Il multiplexer inoltra una fra più linee di dati all’uscita in funzione delle linee di selezione. Il valore d’uscita segue gli ingressi dopo il ritardo di propagazione. A differenza di un registro non conserva il dato al fronte di clock.",
+   "formula": "ingressi selezionabili = 2ˢ",
+   "q": "Quante linee di selezione servono per un multiplexer a 8 ingressi?",
+   "options": [
+    "3",
+    "8",
+    "4",
+    "2"
+   ],
+   "why": "Tre bit codificano otto scelte.",
+   "extra": [
+    [
+     "Quale blocco instrada un ingresso verso una fra molte uscite?",
+     "Demultiplexer",
+     "Multiplexer",
+     "Sommatore",
+     "Registro a scorrimento",
+     "La direzione della selezione è invertita."
+    ],
+    [
+     "Quanti ingressi può selezionare un mux con due bit di selezione?",
+     "4",
+     "2",
+     "8",
+     "16",
+     "Le combinazioni sono 2²."
+    ]
+   ]
+  },
+  {
+   "file": "FlipFlop_Mercatorum.pdf",
+   "title": "Memorizzazione sincrona",
+   "body": "Il flip-flop D campiona l’ingresso al fronte attivo. I vincoli di setup e hold impongono che D sia stabile intorno al fronte. Dopo il ritardo di propagazione l’uscita assume il valore campionato e lo conserva fino al fronte successivo.",
+   "formula": "",
+   "q": "D passa da 0 a 1 a metà ciclo dopo un fronte positivo e resta stabile. Quando cambia Q in un flip-flop ideale a fronte positivo?",
+   "options": [
+    "Al successivo fronte positivo",
+    "Nel momento in cui D cambia",
+    "Al prossimo fronte negativo",
+    "Solo dopo due fronti positivi"
+   ],
+   "why": "Il dispositivo aggiorna lo stato al fronte attivo.",
+   "extra": [
+    [
+     "Il tempo di setup riguarda la stabilità del dato",
+     "Prima del fronte attivo",
+     "Solo dopo il fronte",
+     "Tra due istruzioni assembly",
+     "Dopo lo spegnimento",
+     "Il dato deve essere disponibile in anticipo."
+    ],
+    [
+     "Il tempo di hold riguarda la stabilità del dato",
+     "Subito dopo il fronte",
+     "Solo prima del fronte",
+     "Durante il reset software",
+     "Solo durante il caricamento della cache",
+     "Serve a completare il campionamento."
+    ]
+   ]
+  },
+  {
+   "file": "IstruzioniLwSw_Mercatorum.pdf",
+   "title": "Indirizzamento base più spiazzamento",
+   "body": "In MIPS le istruzioni load e store calcolano l’indirizzo effettivo sommando al registro base un offset in byte. Load legge dalla memoria nel registro, store scrive in memoria. Un array di word da quattro byte richiede un incremento di quattro per passare all’elemento successivo.",
+   "formula": "A effettivo = base + offset",
+   "q": "Un array di word inizia a 1000. Dove inizia l’elemento con indice 3, contando da zero?",
+   "options": [
+    "1012",
+    "1003",
+    "1008",
+    "1024"
+   ],
+   "why": "L’offset è 3×4 byte.",
+   "extra": [
+    [
+     "Quale istruzione MIPS trasferisce una word dalla memoria a un registro?",
+     "lw",
+     "sw",
+     "beq",
+     "jal",
+     "Load word legge la memoria."
+    ],
+    [
+     "In sw con base 100 e offset 8 l’indirizzo scritto è",
+     "108",
+     "132",
+     "800",
+     "92",
+     "L’offset è espresso in byte."
+    ]
+   ]
+  },
+  {
+   "file": "GerarcMemorie_Mercatorum.pdf",
+   "title": "Tempo medio di accesso",
+   "body": "La cache conserva blocchi recentemente o frequentemente richiesti. La località spaziale riguarda accessi a indirizzi vicini e quella temporale riguarda il riutilizzo dello stesso dato. Se la penalità di miss è aggiuntiva, il tempo medio è il tempo di hit più la penalità pesata per la probabilità di miss.",
+   "formula": "T medio = T hit + p miss × penalità",
+   "q": "Hit in 2 ns, miss nel 5% dei casi, penalità aggiuntiva 60 ns. Qual è il tempo medio?",
+   "options": [
+    "5 ns",
+    "3 ns",
+    "62 ns",
+    "31 ns"
+   ],
+   "why": "A ogni accesso si pagano 2 ns e in media altri 0,05×60.",
+   "extra": [
+    [
+     "Se il miss rate scende e la penalità resta positiva e costante, a hit time invariato il tempo medio",
+     "Diminuisce",
+     "Aumenta",
+     "Resta uguale",
+     "Diventa sempre nullo",
+     "Si paga la penalità meno spesso."
+    ],
+    [
+     "Scorrere elementi contigui di un array sfrutta in particolare",
+     "Località spaziale",
+     "Località esclusivamente temporale",
+     "Predizione dei salti indiretti",
+     "Parallelismo geografico",
+     "La linea di cache può contenere elementi vicini."
+    ]
+   ]
+  },
+  {
+   "file": "RitCommPacchetto_Mercatorum.pdf",
+   "title": "Serializzazione e propagazione",
+   "body": "Il tempo di serializzazione cresce con la lunghezza del pacchetto e diminuisce con la velocità di linea. Il tempo di propagazione dipende invece dalla distanza e dalla velocità del segnale. Su più nodi store-and-forward ciascun nodo riceve il pacchetto intero prima di inoltrarlo.",
+   "formula": "T trasmissione = L/R",
+   "q": "Quanto richiede la serializzazione di 1000 byte a 8 Mbit/s?",
+   "options": [
+    "1 ms",
+    "0,125 ms",
+    "8 ms",
+    "1 µs"
+   ],
+   "why": "Gli 8000 bit richiedono un millesimo di secondo.",
+   "extra": [
+    [
+     "Se raddoppio la lunghezza fisica della fibra a velocità di propagazione invariata, quale ritardo raddoppia?",
+     "Propagazione",
+     "Serializzazione",
+     "Elaborazione CPU",
+     "Attesa in coda sempre",
+     "La propagazione vale distanza divisa per velocità."
+    ],
+    [
+     "Raddoppiare il bit rate a lunghezza del pacchetto invariata fa diventare il tempo di serializzazione",
+     "Metà",
+     "Doppio",
+     "Invariato",
+     "Quattro volte maggiore",
+     "T=L/R."
+    ]
+   ]
+  },
+  {
+   "file": "ThroughputRetiCal_Mercatorum.pdf",
+   "title": "Capacità del collo di bottiglia",
+   "body": "In un percorso in serie ogni bit deve attraversare ogni collegamento. A regime il collegamento più lento limita il flusso sostenibile. Il throughput effettivo può essere inferiore per contesa, overhead e protocolli di trasporto.",
+   "formula": "R massimo ≤ min(R₁,…,Rₙ)",
+   "q": "Qual è il massimo throughput ideale su collegamenti in serie da 10, 4 e 8 Mbit/s?",
+   "options": [
+    "4 Mbit/s",
+    "22 Mbit/s",
+    "8 Mbit/s",
+    "10 Mbit/s"
+   ],
+   "why": "Il tratto da 4 Mbit/s non può inoltrare un flusso più veloce.",
+   "extra": [
+    [
+     "Un flusso sul solo collegamento da 5 Mbit/s trasferisce 10 Mbit utili in condizioni ideali. Tempo minimo?",
+     "2 s",
+     "0,5 s",
+     "5 s",
+     "50 s",
+     "Il rapporto dati/capacità vale 2."
+    ],
+    [
+     "Aumentare da 8 a 16 Mbit/s una tratta mentre la più lenta resta a 4 produce quale massimo ideale?",
+     "4 Mbit/s",
+     "8 Mbit/s",
+     "16 Mbit/s",
+     "12 Mbit/s",
+     "La tratta più lenta resta il vincolo."
+    ]
+   ]
+  }
+ ],
+ "Fondamenti di automatica": [
+  {
+   "file": "RapSta_Mercatorum.pdf",
+   "title": "Rappresentazione di stato",
+   "body": "Lo stato raccoglie le informazioni sul passato necessarie a prevedere il futuro, dati gli ingressi futuri. Nei sistemi lineari la matrice A descrive la dinamica libera, B agisce sugli ingressi, C seleziona le combinazioni osservate e D rappresenta il passaggio diretto.",
+   "formula": "ẋ = Ax + Bu",
+   "q": "In y=Cx+Du, quale matrice permette a un ingresso di modificare istantaneamente l’uscita a stato fissato?",
+   "options": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "why": "Il termine Du entra direttamente nell’equazione di uscita.",
+   "extra": [
+    [
+     "In un modello con tre stati e due ingressi quante righe ha B?",
+     "3",
+     "2",
+     "6",
+     "1",
+     "B produce un contributo per ogni derivata di stato."
+    ],
+    [
+     "Per calcolare la risposta libera si pone a zero quale grandezza?",
+     "Ingresso",
+     "Stato iniziale necessariamente",
+     "Matrice A",
+     "Tempo",
+     "Sopravvive l’evoluzione dovuta allo stato iniziale."
+    ]
+   ]
+  },
+  {
+   "file": "LinSis_Mercatorum.pdf",
+   "title": "Linearizzazione locale",
+   "body": "Si sceglie un equilibrio e si studiano gli scostamenti rispetto a esso. Il primo ordine di Taylor sostituisce la legge non lineare con una dinamica lineare i cui coefficienti sono derivate nel punto operativo. La validità è locale e va riesaminata quando cambia l’equilibrio.",
+   "formula": "A = ∂f/∂x all’equilibrio",
+   "q": "Per ẋ=−x²+u intorno a x=2, u=4, quale coefficiente moltiplica δx?",
+   "options": [
+    "−4",
+    "−2",
+    "2",
+    "4"
+   ],
+   "why": "La derivata rispetto a x è −2x e si valuta in 2.",
+   "extra": [
+    [
+     "Un equilibrio continuo a ingresso costante soddisfa",
+     "f(x,u)=0",
+     "x=0 necessariamente",
+     "u=0 necessariamente",
+     "ẋ=1",
+     "Lo stato resta invariato."
+    ],
+    [
+     "Nel modello in scostamenti quale ingresso si usa?",
+     "u−u di equilibrio",
+     "u+u di equilibrio",
+     "La derivata di u sempre",
+     "u al quadrato",
+     "Si sottrae il punto operativo."
+    ]
+   ]
+  },
+  {
+   "file": "FunzioneTrasferimento_Mercatorum.pdf",
+   "title": "Funzione di trasferimento",
+   "body": "Il rapporto tra trasformate di uscita e ingresso si definisce a condizioni iniziali nulle per sistemi lineari tempo-invarianti. I poli della funzione ridotta descrivono i modi visibili nel rapporto ingresso-uscita. Una cancellazione può nascondere una dinamica interna.",
+   "formula": "G(s) = Y(s)/U(s)",
+   "q": "Per 2ẏ+y=3u con condizioni iniziali nulle, quale funzione si ottiene?",
+   "options": [
+    "3/(2s+1)",
+    "(2s+1)/3",
+    "3/(s+2)",
+    "3s/(2s+1)"
+   ],
+   "why": "La trasformata della derivata è sY, quindi (2s+1)Y=3U.",
+   "extra": [
+    [
+     "Per G=3/(2s+1) il guadagno statico vale",
+     "3",
+     "1,5",
+     "2",
+     "0",
+     "Si valuta G in zero."
+    ],
+    [
+     "Il polo di 3/(2s+1) vale",
+     "−0,5",
+     "−2",
+     "+0,5",
+     "3",
+     "Annulla il denominatore."
+    ]
+   ]
+  },
+  {
+   "file": "RisSca_Mercatorum.pdf",
+   "title": "Risposta al gradino",
+   "body": "Un sistema del primo ordine stabile senza zeri raggiunge il valore finale con un esponenziale decrescente. La costante di tempo misura la rapidità mentre il guadagno statico determina il valore finale. Dopo una costante di tempo resta circa il 37% dello scostamento iniziale.",
+   "formula": "y(t) = K(1 − exp(−t/τ))",
+   "q": "Con K=2 e τ=3 s, quanto vale circa l’uscita a 3 s dopo un gradino unitario?",
+   "options": [
+    "1,26",
+    "0,63",
+    "2",
+    "1,90"
+   ],
+   "why": "Si moltiplica 2 per 1−exp(−1).",
+   "extra": [
+    [
+     "Dopo due costanti di tempo quale frazione dello scostamento iniziale resta?",
+     "Circa 14%",
+     "Circa 37%",
+     "Circa 63%",
+     "Circa 86%",
+     "exp(−2) vale circa 0,135."
+    ],
+    [
+     "G(s)=4/(5s+1) ha costante di tempo",
+     "5 s",
+     "4 s",
+     "0,2 s",
+     "20 s",
+     "Si confronta con K/(τs+1)."
+    ]
+   ]
+  },
+  {
+   "file": "DiaBode_Mercatorum.pdf",
+   "title": "Diagrammi di Bode",
+   "body": "Il modulo in dB trasforma i prodotti in somme. In un fattore del primo ordine la pulsazione di spezzata separa due andamenti asintotici. Un polo semplice introduce oltre la spezzata una pendenza aggiuntiva di −20 dB per decade.",
+   "formula": "M dB = 20 log₁₀ M",
+   "q": "Qual è la pendenza asintotica ad alta frequenza di due poli semplici senza zeri?",
+   "options": [
+    "−40 dB/decade",
+    "−20 dB/decade",
+    "+40 dB/decade",
+    "0 dB/decade"
+   ],
+   "why": "I due contributi di −20 si sommano.",
+   "extra": [
+    [
+     "Un guadagno di ampiezza pari a 10 corrisponde a",
+     "20 dB",
+     "10 dB",
+     "40 dB",
+     "1 dB",
+     "20 log₁₀(10)=20."
+    ],
+    [
+     "Uno zero semplice del tipo 1+sτ introduce ad alta frequenza",
+     "+20 dB/decade",
+     "−20 dB/decade",
+     "−40 dB/decade",
+     "0 dB/decade",
+     "Il modulo cresce proporzionalmente a ω."
+    ]
+   ]
+  },
+  {
+   "file": "ConRet_Mercatorum.pdf",
+   "title": "Retroazione negativa",
+   "body": "L’errore è la differenza tra riferimento e misura. Con retroazione unitaria il guadagno d’anello interviene sia nel numeratore sia nel denominatore della risposta al riferimento. Un grande guadagno a bassa frequenza riduce l’errore statico purché l’anello chiuso sia stabile.",
+   "formula": "T = L/(1 + L)",
+   "q": "Un anello stabile ha L(0)=9. Per un riferimento costante unitario quanto vale l’errore a regime?",
+   "options": [
+    "0,1",
+    "0,9",
+    "1/9",
+    "9"
+   ],
+   "why": "La sensibilità è 1/(1+9).",
+   "extra": [
+    [
+     "Con L(0)=4 il guadagno chiuso statico a retroazione unitaria negativa vale",
+     "0,8",
+     "0,2",
+     "4",
+     "1,25",
+     "4/(1+4)=0,8."
+    ],
+    [
+     "Qual è la sensibilità in retroazione unitaria negativa?",
+     "1/(1+L)",
+     "L/(1+L)",
+     "1−L",
+     "1/L sempre",
+     "È il trasferimento dal riferimento all’errore."
+    ]
+   ]
+  },
+  {
+   "file": "ProRag_Mercatorum.pdf",
+   "title": "Raggiungibilità",
+   "body": "Uno stato è raggiungibile se un ingresso appropriato può portarvi il sistema dallo stato nullo in un tempo finito. Per un sistema lineare di ordine n si esamina lo spazio generato dalle colonne B, AB e successive fino ad A elevata a n−1 per B.",
+   "formula": "R = [B, AB, …, Aⁿ⁻¹B]",
+   "q": "Un sistema di ordine 3 ha matrice di raggiungibilità di rango 2. Cosa segue?",
+   "options": [
+    "Esiste una direzione di stato irraggiungibile",
+    "Tutti gli stati sono raggiungibili",
+    "Il sistema è necessariamente instabile",
+    "Il sistema ha per forza un solo polo"
+   ],
+   "why": "Lo spazio raggiungibile ha dimensione 2 in uno spazio di dimensione 3.",
+   "extra": [
+    [
+     "In un sistema con due stati e un ingresso la matrice di raggiungibilità ha colonne",
+     "B e AB",
+     "C e CA",
+     "A e C",
+     "B e D sempre",
+     "La seconda colonna considera la propagazione dinamica dell’azione dell’ingresso."
+    ],
+    [
+     "Con B nullo e stato iniziale nullo l’ingresso può produrre uno stato non nullo?",
+     "No",
+     "Solo se A è invertibile",
+     "Solo se il sistema è stabile",
+     "Sempre",
+     "Nella dinamica non compare alcuna azione dell’ingresso."
+    ]
+   ]
+  },
+  {
+   "file": "ProOss_Mercatorum.pdf",
+   "title": "Osservabilità",
+   "body": "Con ingresso noto si confrontano le uscite prodotte da stati iniziali diversi. Se due stati producono sempre lo stesso segnale misurato, la loro differenza è inosservabile. Per sistemi lineari si impilano le righe C, CA e i prodotti successivi.",
+   "formula": "O = [C ; CA ; … ; CAⁿ⁻¹]",
+   "q": "A è diagonale di ordine due e C=(1,0). Quale componente resta invisibile?",
+   "options": [
+    "La seconda",
+    "La prima",
+    "Entrambe",
+    "Nessuna"
+   ],
+   "why": "Il secondo stato non influenza né la misura diretta né l’evoluzione del primo.",
+   "extra": [
+    [
+     "Con C identità e y=x lo stato corrente è",
+     "Direttamente misurato",
+     "Sempre irraggiungibile",
+     "Sempre stabile",
+     "Nascosto all’uscita",
+     "Tutte le componenti sono disponibili."
+    ],
+    [
+     "A quale proprietà si riferisce la ricostruzione dello stato iniziale da uscite e ingressi noti?",
+     "Osservabilità",
+     "Raggiungibilità",
+     "Stabilità BIBO",
+     "Passività",
+     "Si chiede se stati iniziali diversi siano distinguibili."
+    ]
+   ]
+  }
+ ],
+ "Tecniche e progettazione dei sistemi di controllo": [
+  {
+   "file": "ModelliFisici_Mercatorum.pdf",
+   "title": "Modello da un bilancio",
+   "body": "Si fissa un volume di controllo e si scrive accumulo uguale a ingresso meno uscita. Le leggi costitutive collegano i flussi alle variabili immagazzinate. La scelta delle unità rende verificabile il modello prima di ricavare una funzione di trasferimento.",
+   "formula": "A dh/dt = q entrante − q uscente",
+   "q": "In un serbatoio di sezione 2 m² entrano 0,03 m³/s ed escono 0,01 m³/s. Di quanto cresce il livello al secondo?",
+   "options": [
+    "0,01 m",
+    "0,02 m",
+    "0,04 m",
+    "0,005 m"
+   ],
+   "why": "La portata netta 0,02 viene divisa per la sezione.",
+   "extra": [
+    [
+     "Nel serbatoio a sezione costante che condizione dà livello stazionario?",
+     "Portate uguali",
+     "Portata entrante sempre nulla",
+     "Area nulla",
+     "Livello sempre nullo",
+     "L’accumulo deve annullarsi."
+    ],
+    [
+     "Se si raddoppia la sezione a parità di portata netta, la velocità di salita",
+     "Si dimezza",
+     "Raddoppia",
+     "Resta uguale",
+     "Quadruplica",
+     "La portata netta è distribuita su area doppia."
+    ]
+   ]
+  },
+  {
+   "file": "LineaTempDiscr_Mercatorum.pdf",
+   "title": "Evoluzione discreta",
+   "body": "In un modello discreto lo stato al passo successivo dipende dallo stato corrente e dall’ingresso. Per un modo scalare libero ogni passo moltiplica l’ampiezza per il relativo autovalore. Un valore negativo alterna il segno e un modulo inferiore a uno fa decadere l’ampiezza.",
+   "formula": "x[k+1] = a x[k]",
+   "q": "Con x[0]=4 e a=−0,5 quanto vale x[2]?",
+   "options": [
+    "1",
+    "−1",
+    "2",
+    "−2"
+   ],
+   "why": "Due passi danno 4×(−0,5)².",
+   "extra": [
+    [
+     "Per un modo discreto libero quale autovalore dà decadimento?",
+     "0,8",
+     "1,2",
+     "−1,3",
+     "1",
+     "Serve modulo strettamente inferiore a uno."
+    ],
+    [
+     "Con a=−2 e x iniziale non nullo la risposta libera",
+     "Alterna segno e cresce in modulo",
+     "Decade monotonamente",
+     "Resta costante",
+     "Si annulla al secondo passo",
+     "A ogni passo il modulo raddoppia."
+    ]
+   ]
+  },
+  {
+   "file": "SchBlo_Mercatorum.pdf",
+   "title": "Riduzione degli schemi a blocchi",
+   "body": "Una cascata moltiplica le funzioni dei blocchi, mentre due cammini in parallelo si sommano con i rispettivi segni. In un anello si scrivono prima le relazioni al nodo sommatore. Il segno di retroazione determina il denominatore risultante.",
+   "formula": "G chiusa = G/(1+GH)",
+   "q": "In retroazione negativa con G=4 e H=0,5 quanto vale il guadagno chiuso?",
+   "options": [
+    "4/3",
+    "2",
+    "4",
+    "−4"
+   ],
+   "why": "Il denominatore è 1+4×0,5=3.",
+   "extra": [
+    [
+     "Due blocchi statici 3 e 2 in cascata danno guadagno",
+     "6",
+     "5",
+     "1",
+     "1,5",
+     "L’uscita del primo alimenta il secondo."
+    ],
+    [
+     "Due cammini paralleli con guadagni 3 e 2 sommati con segno positivo danno",
+     "5",
+     "6",
+     "1",
+     "1,5",
+     "Entrambi agiscono sullo stesso ingresso."
+    ]
+   ]
+  },
+  {
+   "file": "LuoRad_Mercatorum.pdf",
+   "title": "Luogo delle radici",
+   "body": "Si seguono i poli dell’anello chiuso mentre varia un guadagno reale. Per retroazione negativa l’equazione caratteristica è ottenuta ponendo il denominatore chiuso uguale a zero. Il luogo permette di valutare stabilità e velocità associate ai diversi guadagni.",
+   "formula": "1 + K G(s) = 0",
+   "q": "Con G(s)=1/(s+2) e K=3 in retroazione unitaria negativa dove si trova il polo chiuso?",
+   "options": [
+    "−5",
+    "+1",
+    "−2",
+    "−3"
+   ],
+   "why": "Moltiplicando per s+2 si ottiene s+2+3=0.",
+   "extra": [
+    [
+     "Dove iniziano i rami del luogo per K=0 nel caso standard?",
+     "Ai poli d’anello aperto",
+     "Agli zeri di trasmissione sempre",
+     "Tutti nell’origine",
+     "Tutti all’infinito",
+     "Con K nullo il polinomio caratteristico coincide con il denominatore aperto."
+    ],
+    [
+     "Un polo continuo reale passa da −1 a −4. La sua costante di tempo",
+     "Passa da 1 s a 0,25 s",
+     "Quadruplica",
+     "Resta invariata",
+     "Diventa negativa",
+     "Il modo esponenziale decade più rapidamente."
+    ]
+   ]
+  },
+  {
+   "file": "RegolaPID_Mercatorum.pdf",
+   "title": "Azioni di un PID",
+   "body": "Il termine proporzionale reagisce all’errore presente. L’integrale accumula errore e può eliminare uno scarto persistente. Il derivativo reagisce alle variazioni rapide, compreso il rumore. La saturazione dell’attuatore può far crescere l’integratore anche quando il comando effettivo è bloccato.",
+   "formula": "u = Kₚ e + Kᵢ ∫ e dt + K𝑑 de/dt",
+   "q": "Il comando resta saturo mentre l’integratore continua a crescere. Quale intervento è mirato?",
+   "options": [
+    "Anti-windup",
+    "Aumento del solo guadagno integrale",
+    "Rimozione del limite fisico nel modello",
+    "Aumento della frequenza del rumore"
+   ],
+   "why": "Si impedisce o si corregge l’accumulo incompatibile con il comando applicato.",
+   "extra": [
+    [
+     "Un errore costante non nullo alimenta un integratore ideale. La sua uscita",
+     "Varia linearmente nel tempo",
+     "Si annulla subito",
+     "Resta sempre fissa",
+     "Diventa periodica",
+     "L’integrale di una costante è una rampa."
+    ],
+    [
+     "Quale azione risente particolarmente del rumore ad alta frequenza?",
+     "Derivativa",
+     "Integrale",
+     "Solo la saturazione",
+     "Solo il riferimento costante",
+     "La derivazione amplifica le variazioni rapide."
+    ]
+   ]
+  },
+  {
+   "file": "StiBay_Mercatorum.pdf",
+   "title": "Stima bayesiana",
+   "body": "La distribuzione a priori descrive ciò che si conosce prima di misurare. La verosimiglianza pesa quanto la misura osservata è compatibile con ciascuna ipotesi. Si moltiplicano i pesi e poi si normalizzano affinché le probabilità posteriori sommino a uno.",
+   "formula": "P(H dato y) ∝ P(y dato H) P(H)",
+   "q": "Due ipotesi equiprobabili danno verosimiglianze 0,8 e 0,2. Quanto vale la probabilità posteriore della prima?",
+   "options": [
+    "0,8",
+    "0,4",
+    "0,5",
+    "0,2"
+   ],
+   "why": "I pesi sono 0,4 e 0,1 e la somma è 0,5.",
+   "extra": [
+    [
+     "Con verosimiglianze uguali per due ipotesi cosa accade alle probabilità a priori?",
+     "Restano uguali alle posteriori",
+     "Diventano entrambe 1",
+     "Si scambiano sempre",
+     "Diventano sempre 0,5",
+     "Il fattore comune scompare nella normalizzazione."
+    ],
+    [
+     "Con prior 0,9 e 0,1 e verosimiglianze rispettive 0,1 e 0,9 il posterior della prima vale",
+     "0,5",
+     "0,9",
+     "0,1",
+     "0,81",
+     "I due prodotti non normalizzati valgono entrambi 0,09."
+    ]
+   ]
+  },
+  {
+   "file": "FilKal_Mercatorum.pdf",
+   "title": "Correzione di Kalman",
+   "body": "La predizione usa la dinamica, la correzione usa la differenza fra misura osservata e prevista. In una misura scalare diretta il guadagno cresce se la predizione è più incerta e diminuisce se aumenta il rumore di misura. La stima corretta combina quindi due fonti secondo le rispettive incertezze.",
+   "formula": "x corretto = x previsto + K(y − x previsto)",
+   "q": "La stima prevista è 10, la misura diretta è 14 e K=0,25. Qual è la nuova stima?",
+   "options": [
+    "11",
+    "13",
+    "14",
+    "10,25"
+   ],
+   "why": "L’innovazione è 4 e la correzione è un quarto di 4.",
+   "extra": [
+    [
+     "Nel caso scalare diretto con K=0 quale stima si conserva?",
+     "La previsione",
+     "La misura",
+     "La differenza misura-previsione",
+     "La somma delle due",
+     "Il termine di correzione è nullo."
+    ],
+    [
+     "A previsione invariata, se aumenta l’incertezza della misura il suo peso ottimale",
+     "Diminuisce",
+     "Aumenta",
+     "Resta sempre uno",
+     "Diventa negativo per forza",
+     "Il guadagno scalare è P/(P+R)."
+    ]
+   ]
+  },
+  {
+   "file": "OttStaDetVin_Mercatorum.pdf",
+   "title": "Ottimizzazione con vincoli",
+   "body": "Un minimo vincolato può trovarsi dove il gradiente dell’obiettivo non è nullo perché alcune direzioni sono vietate. Per un vincolo regolare di uguaglianza si introduce un moltiplicatore di Lagrange oppure si elimina direttamente una variabile e si controlla la curvatura.",
+   "formula": "",
+   "q": "Quale coppia minimizza x²+y² con x+y=2?",
+   "options": [
+    "x=1, y=1",
+    "x=2, y=0",
+    "x=0, y=2",
+    "x=−1, y=3"
+   ],
+   "why": "Sostituendo y=2−x si ottiene 2(x−1)²+2, minimo in x=1.",
+   "extra": [
+    [
+     "Il gradiente del vincolo x+y=2 è",
+     "(1,1)",
+     "(x,y)",
+     "(2,2) per derivazione diretta",
+     "(0,0)",
+     "Le due derivate parziali valgono uno."
+    ],
+    [
+     "Quale spostamento conserva il vincolo x+y=2?",
+     "(+h,−h)",
+     "(+h,+h)",
+     "(+h,0)",
+     "(0,+h)",
+     "La somma delle variazioni si annulla."
+    ]
+   ]
+  }
+ ],
+ "Statistica per economia e impresa": [
+  {
+   "file": "MedAri_Mercatorum.pdf",
+   "title": "Media ponderata",
+   "body": "Le frequenze danno il peso di ciascun valore. Sommare le modalità senza pesi equivale a supporle equiprobabili. Quando si aggregano gruppi di dimensione diversa la media complessiva pesa ogni media di gruppo per la sua numerosità.",
+   "formula": "media = Σ nᵢ xᵢ / Σ nᵢ",
+   "q": "Dieci lavoratori guadagnano in media 100 e trenta in media 200. Qual è la media complessiva?",
+   "options": [
+    "175",
+    "150",
+    "125",
+    "200"
+   ],
+   "why": "Il totale è 7000 e si divide per 40.",
+   "extra": [
+    [
+     "Tutti i salari aumentano di 10. Cosa accade alla media?",
+     "Aumenta di 10",
+     "Aumenta di 10 volte",
+     "Resta uguale",
+     "Diventa 10",
+     "La traslazione si trasmette alla media."
+    ],
+    [
+     "Due gruppi con identica numerosità e medie 10 e 20 hanno media complessiva",
+     "15",
+     "30",
+     "10",
+     "20",
+     "I due gruppi hanno lo stesso peso."
+    ]
+   ]
+  },
+  {
+   "file": "Mediana_Mercatorum.pdf",
+   "title": "Mediana",
+   "body": "Ordinando le osservazioni si individua la posizione centrale. Con un numero pari di valori quantitativi si adotta usualmente la media dei due centrali. La mediana dipende dall’ordine e risente meno di un singolo valore estremo rispetto alla media.",
+   "formula": "",
+   "q": "Qual è la mediana dei valori 1, 2, 4, 101?",
+   "options": [
+    "3",
+    "27",
+    "4",
+    "2"
+   ],
+   "why": "I valori centrali sono 2 e 4.",
+   "extra": [
+    [
+     "Qual è la mediana di 3, 5, 90?",
+     "5",
+     "3",
+     "90",
+     "32,67",
+     "Cinque occupa la posizione centrale."
+    ],
+    [
+     "Se il massimo cresce da 101 a 1001 nella serie 1,2,4,101, la mediana",
+     "Resta 3",
+     "Diventa 30",
+     "Diventa 4",
+     "Aumenta di 225",
+     "Le due posizioni centrali restano invariate."
+    ]
+   ]
+  },
+  {
+   "file": "Istogramma_Mercatorum.pdf",
+   "title": "Densità di frequenza",
+   "body": "Quando le classi hanno ampiezze diverse l’area del rettangolo deve essere proporzionale alla frequenza. L’altezza si ottiene dividendo la frequenza per la larghezza della classe. Con frequenze relative la somma delle aree vale uno.",
+   "formula": "densità = frequenza relativa / ampiezza",
+   "q": "Una classe larga 5 contiene il 20% delle osservazioni. Qual è l’altezza in densità relativa?",
+   "options": [
+    "0,04",
+    "0,20",
+    "1",
+    "0,25"
+   ],
+   "why": "Il prodotto 0,04×5 restituisce 0,20.",
+   "extra": [
+    [
+     "Due classi di ampiezze 2 e 4 hanno la stessa frequenza. La seconda altezza deve essere",
+     "Metà della prima",
+     "Doppia",
+     "Identica",
+     "Quattro volte maggiore",
+     "Le aree devono rimanere uguali."
+    ],
+    [
+     "La somma delle aree in un istogramma di densità relativa con tutte le classi vale",
+     "1",
+     "Il numero delle classi",
+     "La massima frequenza",
+     "La varianza",
+     "Le probabilità delle classi sommano a uno."
+    ]
+   ]
+  },
+  {
+   "file": "VarCasBin_Mercatorum.pdf",
+   "title": "Distribuzione binomiale",
+   "body": "Una binomiale conta successi in un numero fissato di prove indipendenti con probabilità di successo costante. Il coefficiente binomiale conta i possibili ordini dei successi. Il valore atteso è np e la varianza np(1−p).",
+   "formula": "P(X=k) = C(n,k) pᵏ (1−p)ⁿ⁻ᵏ",
+   "q": "Su tre lanci indipendenti di una moneta equa, quanto vale la probabilità di esattamente due teste?",
+   "options": [
+    "3/8",
+    "1/8",
+    "1/2",
+    "3/4"
+   ],
+   "why": "Tre degli otto esiti ordinati hanno esattamente due teste.",
+   "extra": [
+    [
+     "Per X binomiale con n=10 e p=0,2 la media vale",
+     "2",
+     "8",
+     "0,2",
+     "1,6",
+     "E[X]=np."
+    ],
+    [
+     "Per quattro prove indipendenti con probabilità di successo 1/2, la probabilità di zero successi vale",
+     "1/16",
+     "1/4",
+     "1/2",
+     "0",
+     "Occorrono quattro insuccessi consecutivi."
+    ]
+   ]
+  },
+  {
+   "file": "NormStand_Mercatorum.pdf",
+   "title": "Standardizzazione",
+   "body": "Sottrarre la media centra la variabile. Dividere per la deviazione standard misura la distanza in unità di dispersione. Se X è normale il risultato ha normale standard. Per una variabile generica la trasformazione da sola non rende normale la distribuzione.",
+   "formula": "z = [[frac:x − μ|σ]]",
+   "q": "Una misura vale 76 con media 70 e deviazione standard 3. Qual è z?",
+   "options": [
+    "2",
+    "−2",
+    "6",
+    "0,5"
+   ],
+   "why": "Lo scarto di 6 equivale a due deviazioni standard.",
+   "extra": [
+    [
+     "Quale osservazione ha z=−1 con μ=30 e σ=4?",
+     "26",
+     "34",
+     "29",
+     "−4",
+     "x=μ+zσ."
+    ],
+    [
+     "Standardizzando una variabile con varianza finita positiva si ottiene varianza",
+     "1",
+     "0",
+     "σ",
+     "μ",
+     "La divisione per σ divide la varianza per σ²."
+    ]
+   ]
+  },
+  {
+   "file": "Correlazione_Mercatorum.pdf",
+   "title": "Correlazione lineare",
+   "body": "Il coefficiente di Pearson standardizza la covarianza per le deviazioni standard. Il segno indica la direzione dell’associazione lineare. Un’associazione non lineare anche esatta può avere correlazione nulla. L’interpretazione richiede inoltre variabilità positiva in entrambe le grandezze.",
+   "formula": "r = cov(X,Y)/(σₓ σᵧ)",
+   "q": "Y è esattamente 5−2X e X varia. Quanto vale la correlazione?",
+   "options": [
+    "−1",
+    "−2",
+    "0",
+    "1"
+   ],
+   "why": "La relazione è lineare perfetta con pendenza negativa.",
+   "extra": [
+    [
+     "Una correlazione zero esclude ogni dipendenza?",
+     "No, può esserci dipendenza non lineare",
+     "Sì per qualunque distribuzione",
+     "Solo se il campione supera 30 è sempre vero",
+     "Implica che entrambe le varianze siano zero",
+     "La covarianza misura un’associazione lineare."
+    ],
+    [
+     "Moltiplicando Y per una costante positiva, con varianze positive, il coefficiente r",
+     "Resta uguale",
+     "Raddoppia sempre",
+     "Inverte segno",
+     "Diventa zero",
+     "Il fattore si semplifica tra covarianza e deviazione standard."
+    ]
+   ]
+  },
+  {
+   "file": "Modello_Lin_Semplice_Mercatorum.pdf",
+   "title": "Regressione lineare semplice",
+   "body": "La retta dei minimi quadrati minimizza la somma dei quadrati dei residui verticali. Il residuo osservato è la differenza fra valore effettivo e previsto. La pendenza misura una variazione prevista per unità del regressore entro il contesto del modello.",
+   "formula": "eᵢ = yᵢ − ŷᵢ",
+   "q": "Il modello prevede ŷ=2+3x. Per x=4 si osserva y=12. Qual è il residuo?",
+   "options": [
+    "−2",
+    "2",
+    "14",
+    "−14"
+   ],
+   "why": "Il valore previsto è 14 e il residuo è 12−14.",
+   "extra": [
+    [
+     "Una pendenza −2 significa che per un aumento unitario di x la previsione",
+     "Scende di 2",
+     "Sale di 2",
+     "Si dimezza sempre",
+     "Diventa −2",
+     "La pendenza è una variazione per unità del regressore."
+    ],
+    [
+     "I minimi quadrati minimizzano",
+     "La somma dei quadrati dei residui",
+     "La somma dei residui assoluti",
+     "Il massimo residuo",
+     "La varianza di x",
+     "È il criterio che definisce la stima OLS."
+    ]
+   ]
+  },
+  {
+   "file": "QualitaPrevisione_Mercatorum.pdf",
+   "title": "Errore di previsione",
+   "body": "Per valutare una previsione si confrontano valori prodotti senza accedere al futuro con i dati poi osservati. Il MAE media i moduli degli errori. Il MSE eleva al quadrato e pesa di più gli errori grandi. La radice del MSE ripristina le unità della variabile.",
+   "formula": "MAE = Σ abs(eᵢ)/n",
+   "q": "Due errori previsivi sono +2 e −4. Quanto vale il MAE?",
+   "options": [
+    "3",
+    "−1",
+    "10",
+    "6"
+   ],
+   "why": "I moduli sono 2 e 4 e la loro media è 3.",
+   "extra": [
+    [
+     "Con errori +2 e −4 quale MSE si ottiene?",
+     "10",
+     "3",
+     "−1",
+     "6",
+     "La media di 4 e 16 vale 10."
+    ],
+    [
+     "Quale metrica è espressa nelle unità originali e penalizza quadraticamente prima di estrarre la radice?",
+     "RMSE",
+     "MSE",
+     "Varianza campionaria",
+     "R²",
+     "La radice riporta la misura alle unità originali."
+    ]
+   ]
+  }
+ ],
+ "Organizzazione e risorse umane": [
+  {
+   "file": "Matrice_Mercatorum.pdf",
+   "title": "Struttura a matrice",
+   "body": "Due criteri di raggruppamento operano simultaneamente, per esempio funzione e progetto. Lo specialista conserva una collocazione professionale e contribuisce agli obiettivi trasversali del progetto. Le priorità possono entrare in conflitto, perciò occorrono criteri espliciti per assegnare tempo e risolvere divergenze.",
+   "formula": "",
+   "q": "Un ingegnere risponde sia al responsabile tecnico sia al responsabile di prodotto. Quale struttura spiega questa doppia autorità?",
+   "options": [
+    "Matrice",
+    "Divisionale pura",
+    "Gerarchia semplice",
+    "Rete contrattuale esterna"
+   ],
+   "why": "Le due dimensioni hanno autorità simultanea sulle stesse risorse.",
+   "extra": [
+    [
+     "In una matrice due responsabili richiedono lo stesso specialista nello stesso giorno. Quale intervento affronta il problema organizzativo?",
+     "Concordare priorità e responsabilità di allocazione",
+     "Eliminare ogni piano di progetto",
+     "Duplicare gli ordini senza confronto",
+     "Valutare solo la presenza in ufficio",
+     "Il conflitto nasce dall’autorità condivisa sulla risorsa."
+    ],
+    [
+     "Quale esigenza rende sensato combinare funzione e progetto?",
+     "Conservare competenza specialistica e coordinare risultati trasversali",
+     "Evitare ogni dipendenza reciproca",
+     "Massimizzare l’isolamento dei reparti",
+     "Sopprimere il coordinamento tecnico",
+     "Le due dimensioni presidiano obiettivi differenti."
+    ]
+   ]
+  },
+  {
+   "file": "StruttOrgDiv_Mercatorum.pdf",
+   "title": "Struttura divisionale",
+   "body": "Raggruppare le attività per prodotto, area o clientela attribuisce a ogni divisione responsabilità su risultati identificabili. Le funzioni possono essere replicate per aumentare autonomia e velocità. Il costo tipico è la duplicazione di competenze che in una struttura funzionale potrebbero essere condivise.",
+   "formula": "",
+   "q": "Ogni linea di prodotto ha un proprio reparto acquisti e un proprio conto economico. Quale rischio strutturale emerge?",
+   "options": [
+    "Duplicazione delle funzioni",
+    "Assenza necessaria di autonomia",
+    "Impossibilità di misurare i risultati per prodotto",
+    "Scomparsa dei costi di coordinamento"
+   ],
+   "why": "La stessa specializzazione può essere riprodotta in più divisioni.",
+   "extra": [
+    [
+     "Quale criterio raggruppa tipicamente il lavoro in divisioni?",
+     "Prodotto o mercato servito",
+     "Un’unica specialità per tutta l’impresa",
+     "Solo anzianità del personale",
+     "Ordine alfabetico dei lavoratori",
+     "La divisione coordina attività diverse attorno a un risultato."
+    ],
+    [
+     "Quale scelta recupera economie di scala in un gruppo divisionale?",
+     "Centralizzare acquisti standard comuni",
+     "Duplicare tutti i fornitori",
+     "Eliminare i confronti sui prezzi",
+     "Affidare ogni ordine a un reparto diverso",
+     "Aggregare i volumi può migliorare condizioni e ridurre costi ripetuti."
+    ]
+   ]
+  },
+  {
+   "file": "PianificazioneRisorse_Mercatorum.pdf",
+   "title": "Pianificazione degli organici",
+   "body": "Si stima la domanda futura di lavoro partendo dai volumi attesi e dalle competenze richieste. Si proietta poi l’offerta interna tenendo conto di uscite, mobilità e formazione. Il divario può essere quantitativo oppure riguardare competenze specifiche anche con organico numericamente sufficiente.",
+   "formula": "",
+   "q": "Serviranno 18 tecnici qualificati, ma ne resteranno 14. Qual è il fabbisogno netto prima di assunzioni o riqualificazioni?",
+   "options": [
+    "4 tecnici",
+    "18 tecnici",
+    "14 tecnici",
+    "32 tecnici"
+   ],
+   "why": "La differenza tra domanda prevista e disponibilità attesa è quattro.",
+   "extra": [
+    [
+     "L’organico totale è adeguato ma mancano analisti dati. Qual è la natura principale del divario?",
+     "Qualitativa nelle competenze",
+     "Solo numerica nel totale",
+     "Solo salariale per definizione",
+     "Solo geografica",
+     "La composizione delle professionalità è inadeguata."
+    ],
+    [
+     "Quale dato aiuta a proiettare l’offerta interna al prossimo anno?",
+     "Uscite previste e mobilità interna",
+     "Solo fatturato nazionale",
+     "Solo numero dei concorrenti",
+     "Solo prezzo del prodotto",
+     "Modificano direttamente la disponibilità futura."
+    ]
+   ]
+  },
+  {
+   "file": "Reclutamento_Mercatorum.pdf",
+   "title": "Reclutamento e selezione",
+   "body": "L’analisi del ruolo individua compiti, responsabilità e requisiti osservabili. Il reclutamento costruisce un bacino di candidature. La selezione confronta i candidati con criteri pertinenti al lavoro. Una prova pratica coerente con i compiti permette di osservare direttamente una parte della competenza.",
+   "formula": "",
+   "q": "Un’impresa ha ricevuto cento candidature e usa una prova tecnica per confrontarle. In quale fase opera?",
+   "options": [
+    "Selezione",
+    "Previsione degli organici",
+    "Reclutamento iniziale",
+    "Valutazione della formazione"
+   ],
+   "why": "La prova discrimina tra candidati già disponibili.",
+   "extra": [
+    [
+     "Quale attività precede logicamente la definizione di una prova di selezione?",
+     "Analisi dei compiti del ruolo",
+     "Promozione di tutti i candidati",
+     "Calcolo del premio di fine anno",
+     "Valutazione del pensionamento",
+     "I compiti indicano quali capacità osservare."
+    ],
+    [
+     "Pubblicare un annuncio per attrarre candidature è un esempio di",
+     "Reclutamento",
+     "Valutazione del potenziale già assunto",
+     "Addestramento sul posto",
+     "Controllo di gestione",
+     "Si costruisce il bacino da cui selezionare."
+    ]
+   ]
+  },
+  {
+   "file": "ProcessoFormazione_Mercatorum.pdf",
+   "title": "Valutazione della formazione",
+   "body": "La progettazione parte dal divario tra prestazione richiesta e attuale. Occorre stabilire se dipenda da conoscenze, strumenti, vincoli o incentivi. Dopo il corso si distinguono soddisfazione, apprendimento, trasferimento sul posto di lavoro e risultati organizzativi. Ognuno richiede evidenze differenti.",
+   "formula": "",
+   "q": "Dopo un corso gli operatori ottengono buoni voti al test ma non applicano la nuova procedura. Quale passaggio è carente?",
+   "options": [
+    "Trasferimento al lavoro",
+    "Partecipazione al test",
+    "Misurazione del gradimento per definizione",
+    "Reclutamento esterno"
+   ],
+   "why": "L’apprendimento rilevato al test non si è tradotto in comportamento operativo.",
+   "extra": [
+    [
+     "Un questionario di gradimento immediato misura principalmente",
+     "La reazione dei partecipanti",
+     "La produttività futura con certezza",
+     "Il trasferimento al lavoro già verificato",
+     "La riduzione degli incidenti",
+     "Il gradimento riguarda la percezione dell’esperienza."
+    ],
+    [
+     "Quale misura valuta più direttamente il trasferimento?",
+     "Osservare l’uso della procedura sul lavoro",
+     "Contare le iscrizioni",
+     "Contare le slide",
+     "Registrare la durata della pausa",
+     "Si rileva il comportamento nel contesto operativo."
+    ]
+   ]
+  },
+  {
+   "file": "ValutazionePrestazioni_Mercatorum.pdf",
+   "title": "Valutazione della prestazione",
+   "body": "Si definiscono obiettivi e comportamenti osservabili riferiti al ruolo e al periodo valutato. Indicatori controllabili e feedback frequenti migliorano l’interpretazione del risultato. La valutazione del potenziale risponde invece alla domanda su ruoli e compiti futuri.",
+   "formula": "",
+   "q": "Il valutatore fa dipendere tutti i giudizi dall’ottima comunicazione del dipendente. Quale distorsione si manifesta?",
+   "options": [
+    "Effetto alone",
+    "Errore di campionamento casuale",
+    "Rotazione del personale",
+    "Standardizzazione delle procedure"
+   ],
+   "why": "Un singolo tratto influenza dimensioni che dovrebbero essere valutate distintamente.",
+   "extra": [
+    [
+     "Valutare la capacità di assumere in futuro un ruolo più complesso riguarda",
+     "Il potenziale",
+     "La sola prestazione passata",
+     "Il solo assenteismo",
+     "Il costo storico del corso",
+     "La domanda è prospettica."
+    ],
+    [
+     "Giudicare tutto l’anno solo dall’ultima settimana è un esempio di",
+     "Effetto recenza",
+     "Rotazione delle mansioni",
+     "Valutazione a 360 gradi",
+     "Analisi del compito",
+     "Agli eventi recenti viene attribuito peso eccessivo."
+    ]
+   ]
+  },
+  {
+   "file": "CulturaOrg_Mercatorum.pdf",
+   "title": "Cultura organizzativa",
+   "body": "Artefatti visibili, valori dichiarati e assunti impliciti offrono livelli di osservazione differenti. Per interpretare una prassi si confrontano comportamenti ricorrenti, incentivi e narrazioni interne. Una dichiarazione formale può coesistere con abitudini che producono un comportamento diverso.",
+   "formula": "",
+   "q": "Un’impresa proclama apertura agli errori ma penalizza chi li segnala. Quale evidenza spiega meglio il silenzio dei gruppi?",
+   "options": [
+    "Le conseguenze concretamente associate alla segnalazione",
+    "Il solo testo del manifesto",
+    "La superficie degli uffici",
+    "Il numero delle divisioni"
+   ],
+   "why": "I comportamenti appresi riflettono anche premi e sanzioni osservati.",
+   "extra": [
+    [
+     "Quale elemento è un artefatto osservabile?",
+     "La disposizione degli uffici",
+     "Un assunto inconscio in quanto tale",
+     "Una credenza mai espressa in quanto tale",
+     "Una motivazione non manifestata",
+     "Gli artefatti sono manifestazioni direttamente osservabili."
+    ],
+    [
+     "Per capire un rito aziendale quale fonte integra meglio l’osservazione?",
+     "Le interpretazioni dei partecipanti",
+     "Solo il costo del locale",
+     "Solo il numero delle sedie",
+     "Solo la durata dell’evento",
+     "Il significato condiviso aiuta a interpretare ciò che si osserva."
+    ]
+   ]
+  },
+  {
+   "file": "TeoriaCosti_Mercatorum.pdf",
+   "title": "Costi di transazione",
+   "body": "La scelta tra produrre internamente e acquistare coinvolge anche ricerca di partner, negoziazione, controllo e adattamento. Investimenti specifici difficili da riutilizzare possono creare dipendenza reciproca. Incertezza e frequenza degli scambi incidono sui costi delle diverse forme di coordinamento.",
+   "formula": "",
+   "q": "Un fornitore deve acquistare uno stampo utilizzabile per un solo cliente. Quale caratteristica conta nella scelta di governance?",
+   "options": [
+    "Specificità dell’investimento",
+    "Perfetta sostituibilità dello stampo",
+    "Assenza di dipendenza",
+    "Standardizzazione completa"
+   ],
+   "why": "Lo stampo perde valore fuori dalla relazione e rende costoso cambiare partner.",
+   "extra": [
+    [
+     "Quale voce è un costo di transazione?",
+     "Negoziare e monitorare il contratto",
+     "La materia fisicamente incorporata nel prodotto",
+     "L’energia necessaria alla fusione del metallo",
+     "Il tempo macchina della lavorazione",
+     "Il costo deriva dall’organizzazione dello scambio."
+    ],
+    [
+     "Se l’attrezzatura trova facilmente molti acquirenti alternativi, la specificità tende a essere",
+     "Più bassa",
+     "Più alta",
+     "Infinita",
+     "Necessariamente uguale al prezzo",
+     "Il valore si conserva anche fuori dalla relazione originaria."
+    ]
+   ]
+  }
+ ],
+ "Diritto commerciale delle imprese digitali": [
+  {
+   "file": "Imprenditore_Mercatorum.pdf",
+   "title": "Attività d’impresa",
+   "body": "L’articolo 2082 c.c. richiede esercizio professionale di attività economica organizzata diretta a produrre o scambiare beni o servizi. Professionalità riguarda la stabilità del modo di operare e può essere compatibile con la stagionalità. Nell’analisi di un caso si descrive l’attività complessiva e si individuano i fattori produttivi coordinati.",
+   "formula": "",
+   "q": "Un servizio digitale opera con organizzazione stabile ogni estate. La sola stagionalità esclude la professionalità?",
+   "options": [
+    "No, può esserci esercizio abituale stagionale",
+    "Sì, occorre operare ogni giorno",
+    "Sì, salvo quotazione in borsa",
+    "No, perché qualunque vendita isolata è sempre impresa"
+   ],
+   "why": "Si guarda alla sistematicità dell’attività nel suo contesto.",
+   "extra": [
+    [
+     "La sola vendita occasionale di un proprio bene usato dimostra professionalità?",
+     "No, da sola non basta",
+     "Sì, per ogni vendita online",
+     "Sì, se si usa una piattaforma",
+     "Solo il pagamento in contanti la dimostra",
+     "Occorre esaminare abitualità e organizzazione."
+    ],
+    [
+     "Quale elemento riguarda l’organizzazione produttiva?",
+     "Coordinare mezzi e lavoro per offrire il servizio",
+     "Scegliere solo un colore del logo",
+     "Vendere un bene personale una volta",
+     "Ricevere un pagamento isolato",
+     "L’organizzazione attiene al coordinamento dei fattori."
+    ]
+   ]
+  },
+  {
+   "file": "Azienda_Mercatorum.pdf",
+   "title": "Azienda e organizzazione dei beni",
+   "body": "L’articolo 2555 c.c. definisce l’azienda attraverso l’organizzazione dei beni destinati all’esercizio dell’impresa. Per distinguere un trasferimento aziendale dalla cessione di singoli cespiti si guarda al collegamento funzionale del complesso. Anche beni immateriali possono contribuire alla capacità produttiva.",
+   "formula": "",
+   "q": "Che cosa distingue l’azienda da una raccolta casuale di beni?",
+   "options": [
+    "Il coordinamento funzionale per esercitare l’impresa",
+    "Il solo valore totale dei beni",
+    "La presenza obbligatoria di un immobile",
+    "La sola iscrizione di un marchio"
+   ],
+   "why": "La destinazione organizzata collega i beni tra loro.",
+   "extra": [
+    [
+     "Quale coppia concettuale è corretta?",
+     "Impresa come attività e azienda come complesso organizzato",
+     "Azienda come sola persona fisica",
+     "Impresa come solo edificio",
+     "Azienda come sinonimo di azione societaria",
+     "Si distinguono attività, soggetto e strumenti."
+    ],
+    [
+     "Una piattaforma, licenze e attrezzature sono cedute insieme. Cosa esaminare per qualificare il complesso?",
+     "Il nesso funzionale fra i beni",
+     "Solo il numero delle fatture",
+     "Solo il valore del computer più caro",
+     "Solo il nome commerciale",
+     "L’organizzazione per l’esercizio dell’attività è determinante."
+    ]
+   ]
+  },
+  {
+   "file": "CapConPat_Mercatorum.pdf",
+   "title": "Capitale e patrimonio",
+   "body": "Il capitale sociale è una cifra indicata nell’atto costitutivo e soggetta alle regole previste per modificarla. Il patrimonio comprende rapporti attivi e passivi e cambia durante la gestione. Il patrimonio netto è la differenza tra attività e passività e può divergere dal capitale nominale.",
+   "formula": "Patrimonio netto = attività − passività",
+   "q": "La società ha attività 180, passività 110 e capitale nominale 50. Quanto vale il patrimonio netto?",
+   "options": [
+    "70",
+    "50",
+    "130",
+    "290"
+   ],
+   "why": "Si sottraggono le passività dalle attività.",
+   "extra": [
+    [
+     "Se una perdita riduce il patrimonio netto, il capitale nominale cambia automaticamente per ogni euro perso?",
+     "No, la cifra nominale segue le regole di modifica del capitale",
+     "Sì, a ogni registrazione contabile",
+     "Sì, solo se la perdita è in contanti",
+     "Il capitale diventa sempre zero",
+     "Le perdite incidono sul netto e possono imporre provvedimenti secondo legge."
+    ],
+    [
+     "Attività 100 e passività 115 danno patrimonio netto pari a",
+     "−15",
+     "15",
+     "215",
+     "100",
+     "La differenza è negativa."
+    ]
+   ]
+  },
+  {
+   "file": "Conferimenti_Mercatorum.pdf",
+   "title": "Conferimenti e finanziamenti",
+   "body": "Il conferimento apporta risorse a titolo di partecipazione al rischio sociale. Il finanziamento del socio a titolo di prestito genera invece un rapporto di credito, soggetto alle regole applicabili. Per qualificare il versamento occorre individuare il titolo dell’operazione e l’eventuale obbligo di restituzione.",
+   "formula": "",
+   "q": "Un socio versa denaro sottoscrivendo un aumento del capitale. Qual è la natura dell’apporto?",
+   "options": [
+    "Conferimento",
+    "Prestito obbligazionario",
+    "Credito commerciale",
+    "Distribuzione di dividendo"
+   ],
+   "why": "La sottoscrizione collega il versamento alla partecipazione.",
+   "extra": [
+    [
+     "Un apporto a titolo di prestito attribuisce al socio in primo luogo",
+     "Una posizione di creditore",
+     "Azioni aggiuntive per definizione",
+     "Un diritto automatico al dividendo",
+     "La carica di amministratore",
+     "Il titolo è un rapporto di finanziamento."
+    ],
+    [
+     "Per distinguere prestito da conferimento quale documento è più pertinente?",
+     "L’accordo che disciplina titolo e restituzione",
+     "Solo il logo dell’impresa",
+     "La targa del veicolo del socio",
+     "Il numero dei clienti",
+     "Occorre ricostruire la causa effettiva del versamento."
+    ]
+   ]
+  },
+  {
+   "file": "LeObb_Mercatorum.pdf",
+   "title": "Obbligazioni societarie",
+   "body": "L’obbligazione incorpora una posizione di credito verso la società emittente secondo le condizioni del prestito. L’azione rappresenta una partecipazione al capitale. Questa distinzione spiega la diversa posizione rispetto a rimborso, remunerazione e poteri sociali.",
+   "formula": "",
+   "q": "Il titolare di una normale obbligazione non convertibile in quale veste si presenta verso l’emittente?",
+   "options": [
+    "Creditore",
+    "Socio per il solo acquisto del titolo",
+    "Amministratore di diritto",
+    "Titolare di un voto per azione"
+   ],
+   "why": "Ha sottoscritto debito della società.",
+   "extra": [
+    [
+     "Quale strumento rappresenta partecipazione al capitale di una s.p.a.?",
+     "Azione",
+     "Obbligazione ordinaria",
+     "Credito del fornitore",
+     "Mutuo bancario",
+     "L’azione incorpora una partecipazione sociale."
+    ],
+    [
+     "In un prestito obbligazionario le scadenze di rimborso si ricavano principalmente",
+     "Dalle condizioni del prestito",
+     "Dal numero dei dipendenti",
+     "Dalla data di assunzione del presidente",
+     "Dalla sola vendita di un prodotto",
+     "Durata e rimborso sono disciplinati dal titolo e dal regolamento."
+    ]
+   ]
+  },
+  {
+   "file": "SocCoop_Mercatorum.pdf",
+   "title": "Scopo mutualistico",
+   "body": "Una cooperativa mira a fornire occasioni di lavoro, beni o servizi ai soci a condizioni mutualistiche. Si analizza dunque lo scambio fra socio e cooperativa oltre alla partecipazione al capitale. Il ristorno si collega alla quantità e qualità degli scambi mutualistici, secondo le regole applicabili.",
+   "formula": "",
+   "q": "Quale criterio è caratteristico del ristorno cooperativo?",
+   "options": [
+    "La partecipazione agli scambi mutualistici",
+    "La sola anzianità del presidente",
+    "Il solo valore nominale delle azioni",
+    "Il numero delle riunioni del consiglio"
+   ],
+   "why": "Il vantaggio mutualistico si collega agli scambi con la cooperativa.",
+   "extra": [
+    [
+     "In una cooperativa di consumo quale prestazione realizza direttamente lo scopo mutualistico?",
+     "Fornire beni ai soci alle condizioni mutualistiche previste",
+     "Vendere solo partecipazioni finanziarie",
+     "Sostituire tutti i soci con creditori",
+     "Eliminare ogni scambio con i soci",
+     "La mutualità si realizza nel rapporto di scambio."
+    ],
+    [
+     "Quale distinzione aiuta a capire il ristorno?",
+     "Scambio mutualistico e apporto di capitale",
+     "Durata del magazzino e numero di sedi",
+     "Prestito bancario e bolletta",
+     "Marchio e insegna soltanto",
+     "Il criterio del ristorno riguarda lo scambio con il socio."
+    ]
+   ]
+  },
+  {
+   "file": "Srl_Mercatorum.pdf",
+   "title": "Responsabilità nella s.r.l.",
+   "body": "La società a responsabilità limitata risponde in via generale delle obbligazioni sociali con il proprio patrimonio, ai sensi dell’articolo 2462 c.c. Occorre distinguere il debito assunto dalla società da obblighi personali assunti dal socio per un titolo autonomo, come una fideiussione.",
+   "formula": "",
+   "q": "Il socio garantisce personalmente un prestito bancario alla s.r.l. Da quale titolo nasce il suo impegno verso la banca?",
+   "options": [
+    "Dalla garanzia personalmente prestata",
+    "Dalla sola titolarità della quota",
+    "Da una trasformazione automatica in società di persone",
+    "Dalla mera approvazione del bilancio"
+   ],
+   "why": "La garanzia crea un rapporto distinto dal debito sociale.",
+   "extra": [
+    [
+     "Chi risponde in via generale delle obbligazioni di una s.r.l. pluripersonale?",
+     "La società con il suo patrimonio",
+     "Ogni cliente",
+     "Ogni socio illimitatamente per il solo possesso della quota",
+     "Ogni dipendente",
+     "È la regola di autonomia patrimoniale della forma societaria."
+    ],
+    [
+     "Un socio ha promesso un conferimento ancora dovuto. La responsabilità limitata lo libera dall’obbligo verso la società?",
+     "No, resta dovuto il conferimento",
+     "Sì, sempre",
+     "Solo cambiando il logo",
+     "Il debito passa sempre ai clienti",
+     "Il rapporto di conferimento è distinto dalla responsabilità per debiti sociali."
+    ]
+   ]
+  },
+  {
+   "file": "LiquEst_Mercatorum.pdf",
+   "title": "Liquidazione",
+   "body": "Dopo lo scioglimento la liquidazione serve a realizzare le attività, regolare i debiti e determinare il residuo distribuibile. Per capire chi può ricevere beni si distingue la posizione dei creditori dalla pretesa dei soci sul residuo. Un attivo contabile elevato può essere insufficiente se non è realizzabile al valore iscritto.",
+   "formula": "",
+   "q": "Esaurite le operazioni, entrate per 120 e debiti e costi pagati per 95. Quanto resta in questo esempio semplificato?",
+   "options": [
+    "25",
+    "95",
+    "120",
+    "215"
+   ],
+   "why": "Il residuo deriva da quanto rimane dopo aver regolato tutti i debiti e i costi.",
+   "extra": [
+    [
+     "Quale operazione appartiene alla liquidazione?",
+     "Realizzare i beni per regolare i debiti",
+     "Attribuire tutto l’attivo ai soci ignorando i debiti",
+     "Considerare estinti i debiti al solo scioglimento",
+     "Convertire sempre i debiti in dividendi",
+     "La liquidazione definisce i rapporti patrimoniali pendenti."
+    ],
+    [
+     "Ai fini del residuo finale quale valore di un bene realizzato rileva nell’esempio di cassa?",
+     "L’incasso effettivo",
+     "Il solo costo storico",
+     "Il prezzo sperato inizialmente",
+     "Il valore nominale del capitale",
+     "Il ricavato effettivo determina quanto è disponibile."
+    ]
+   ]
+  }
+ ]
+};
+  for (const [subject, lessons] of Object.entries(subjects)) {
+    for (const lesson of lessons) {
+      const {file,title,body,formula,q,options,why,extra} = lesson;
+      const questions = [[q, ...options, why], ...extra];
+      const worked = questions.map(([question, answer,,,, explanation]) => question + '\n' + answer + '. ' + explanation);
+      const text = body + (formula ? '\n\n$$' + formula + '$$' : '') + '\n\nApplicazioni ragionate\n\n' + worked.join('\n\n');
+      LESSONS.push({subject,file,title,text});
+      questions.forEach(([question,...values], index) => {
+        BANK.push({id:subject+'-'+file+'-'+index,subject,topic:title,question,options:values.slice(0,4),correct:0,explanation:values[4],source:file});
+      });
+    }
+  }
+}
