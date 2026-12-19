@@ -670,3 +670,510 @@ for (const chapter of chapters) {
     BANK.push({id:"tlc-caso-"+index,subject:telecomSubject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
   });
 }
+
+{
+  const subject='Fondamenti di telecomunicazioni';
+  for(const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "CenSulTra",
+  "Nel dominio Z, la ROC permette di distinguere sequenze con trasformata razionale identica. Una sequenza anticausale geometrica ha ROC interna al polo, mentre quella causale ha ROC esterna. Per sistemi razionali causali stabili, tutti i poli devono essere strettamente interni alla circonferenza unitaria; uno zero può modificare risposta e fase senza fissare direttamente la stabilità. Con ingresso nullo, gli autovalori determinano la parte libera della risposta.",
+  "H(z)=1/(1−az⁻¹)",
+  "Per un sistema razionale causale con polo in z=0,8, quale condizione vale?",
+  "È BIBO stabile se non ci sono altri poli instabili",
+  "È necessariamente instabile",
+  "Il polo deve essere fuori dal cerchio unitario",
+  "Ha guadagno sempre nullo",
+  "La ROC esterna include il cerchio unitario se tutti i poli sono interni."
+ ],
+ [
+  "AnaArmSegPerTemCon",
+  "I coefficienti complessi della serie si ricavano proiettando il segnale sulle armoniche ortogonali su un periodo. Il coefficiente c₀ è l’integrale medio, mentre per segnali reali c₋ₖ è il complesso coniugato di cₖ. La forma trigonometrica esplicita seno e coseno; una traslazione temporale cambia le fasi delle righe, lasciando invariati i moduli. L’identità di Parseval collega potenza media alla somma dei moduli al quadrato dei coefficienti.",
+  "cₖ = (1/T₀)∫ su un periodo x(t)e⁻ʲ²πk f₀t dt",
+  "Una sinusoide di ampiezza 4 ha quale potenza media normalizzata?",
+  "8",
+  "16",
+  "4",
+  "2",
+  "La media di cos² è un mezzo."
+ ],
+ [
+  "CalTraFou",
+  "La sinc compare come trasformata del rettangolo e viceversa. Un impulso concentrato nel tempo ha spettro largo; l’impulso di Dirac ideale ha trasformata costante. Una traslazione del rettangolo moltiplica la sua sinc per una fase lineare. La trasformata di una somma di rettangoli si calcola sommando i contributi complessi, evitando di sommare semplicemente i loro moduli.",
+  "rect(t/T) ↔ T sinc(fT)",
+  "Due impulsi identici centrati rispettivamente in t=−τ e +τ hanno spettro proporzionale a quale fattore?",
+  "2cos(2πfτ)",
+  "2sin(2πfτ)",
+  "e⁻ʲ²πfτ solo",
+  "Una costante 1",
+  "Si sommano due esponenziali complessi con fasi opposte."
+ ],
+ [
+  "CodiciLineaSpettri",
+  "Lo spettro di un codice dipende sia dall’impulso elementare sia dalla statistica dei simboli. La presenza di componente continua può ostacolare il passaggio attraverso collegamenti accoppiati in alternata. I codici bipolari bilanciano impulsi di segno opposto e possono facilitare rilevazione di violazioni. Manchester sacrifica efficienza spettrale per garantire transizioni regolari.",
+  "Tᵦ=1/Rᵦ",
+  "Per una linea accoppiata in alternata, quale proprietà del codice è particolarmente utile?",
+  "Ridotta componente continua",
+  "Livello costante per tutta la comunicazione",
+  "Assenza di transizioni",
+  "Ampiezza infinita",
+  "Il collegamento attenua o elimina la componente a frequenza zero."
+ ],
+ [
+  "ComDig",
+  "Una commutazione temporale trasferisce campioni tra posizioni della trama; la commutazione spaziale seleziona il percorso fisico. La struttura time-space-time permette di usare più livelli di commutazione per collegare diversi flussi. La contesa si verifica quando più connessioni richiedono la stessa risorsa d’uscita nello stesso istante. Il dimensionamento considera numero di porte, slot e probabilità di blocco.",
+  " ",
+  "Quale risorsa può essere riutilizzata per connessioni diverse in slot differenti?",
+  "Lo stesso collegamento fisico",
+  "Il medesimo slot sulla stessa uscita nello stesso istante",
+  "Il contenuto di un registro senza sovrascrittura",
+  "L’identità di due chiamate",
+  "Il multiplex temporale divide nel tempo la risorsa condivisa."
+ ],
+ [
+  "CondNyq",
+  "Il teorema di campionamento presuppone un segnale limitato in banda, campioni ideali e frequenza sufficientemente alta. Prima del campionatore si usa un filtro antialias per limitare contributi fuori banda. Dopo il campionamento si ricostruisce idealmente con sinc; in un convertitore reale si usa un filtro di ricostruzione e si tiene conto del mantenimento dei campioni e della quantizzazione.",
+  "fₛ>2B",
+  "Un segnale utile arriva a 3,4 kHz e si campiona a 8 kHz. Quanto margine c’è fra bordo utile e Nyquist?",
+  "0,6 kHz",
+  "4,6 kHz",
+  "3,4 kHz",
+  "8 kHz",
+  "La frequenza di Nyquist è 4 kHz; 4−3,4=0,6."
+ ],
+ [
+  "ConTerTeoSeg",
+  "Energia e potenza sono classificazioni differenti. Un segnale può avere energia finita e potenza media nulla, oppure potenza media positiva ed energia infinita. Il segnale complesso usa il modulo al quadrato. Una sequenza discreta sostituisce all’integrale una somma. Il valore medio firmato può annullarsi anche quando la potenza è positiva, come nel coseno.",
+  "P media=(1/T)∫ su un periodo abs(x(t))²dt",
+  "Un segnale costante di ampiezza 3 ha quale potenza media normalizzata?",
+  "9",
+  "3",
+  "0",
+  "Infinita",
+  "Il quadrato vale 9 in ogni istante."
+ ],
+ [
+  "DisSegRum",
+  "Nel rumore gaussiano bianco ideale la densità spettrale è costante e la distribuzione delle ampiezze è normale. Il ricevitore ha banda finita e quindi potenza di rumore finita. La distorsione non lineare genera armoniche e intermodulazioni tra toni. La misura in dB usa 10 logaritmo per rapporti di potenza e 20 per rapporti di tensione a uguale impedenza.",
+  "SNR dB=10log₁₀(Ps/Pn)",
+  "Se il rapporto di potenze passa da 100 a 10, quanti dB si perdono?",
+  "10 dB",
+  "90 dB",
+  "20 dB",
+  "1 dB",
+  "I valori sono rispettivamente 20 e 10 dB."
+ ],
+ [
+  "EffSisSeg",
+  "Una risposta senza distorsione nella banda del segnale richiede modulo costante e fase affine in frequenza con pendenza corrispondente al ritardo. Il ritardo di gruppo si ricava dalla derivata negativa della fase rispetto alla pulsazione. Un filtro con modulo non piatto distorce inoltre i rapporti tra le componenti spettrali. L’equalizzazione tenta di compensare gli effetti del canale senza amplificare eccessivamente il rumore.",
+  "τg=−dφ/dω",
+  "Se φ(ω)=−0,005ω, quale ritardo di gruppo?",
+  "5 ms",
+  "0,005 Hz",
+  "−5 ms",
+  "200 ms",
+  "Il negativo della derivata è 0,005 s."
+ ],
+ [
+  "EleAnaSpe",
+  "Per segnali di energia si usa il modulo quadro della trasformata per descrivere la distribuzione energetica. Per segnali di potenza si impiega la densità spettrale di potenza, con convenzioni coerenti fra mono e bilatera. In un sistema LTI la densità di potenza in uscita si ottiene moltiplicando per il modulo quadro della risposta. Ciò distingue un guadagno di tensione da un guadagno di potenza.",
+  "Sᵧ(f)=abs(H(f))² Sₓ(f)",
+  "Un filtro ha modulo 0,5 in una banda. A quanto riduce la densità di potenza in quella banda?",
+  "Un quarto",
+  "Metà",
+  "Doppia",
+  "Invariata",
+  "Il modulo deve essere elevato al quadrato."
+ ],
+ [
+  "FonTlc",
+  "I sistemi storici rispondono a vincoli diversi: il telegrafo trasmette messaggi discreti, il telefono rende disponibile il segnale continuo della voce, la radio elimina il collegamento fisico fra punti terminali. Numerazione, commutazione e multiplazione consentono alla rete di crescere oltre il semplice collegamento punto-punto. La trasformazione digitale distingue rappresentazione dell’informazione e mezzo fisico.",
+  " ",
+  "Quale vantaggio offre la commutazione rispetto a collegamenti permanenti fra ogni coppia di utenti?",
+  "Condividere risorse di rete tra comunicazioni diverse",
+  "Eliminare ogni necessità di trasmettere segnali",
+  "Garantire ritardo sempre nullo",
+  "Usare obbligatoriamente una fibra per utente remoto",
+  "Si costruisce una connessione usando risorse comuni in base alle richieste."
+ ],
+ [
+  "GenSegSisTel",
+  "La catena distingue codifica di sorgente, codifica di canale, modulazione, mezzo, demodulazione e ricostruzione. La codifica di sorgente riduce ridondanza, quella di canale introduce ridondanza controllata per gestire errori. La modulazione adatta il segnale alla banda disponibile. Il ricevitore deve sincronizzarsi e stimare dati in presenza di rumore e distorsione.",
+  " ",
+  "Quale processo aggiunge intenzionalmente ridondanza per correggere errori?",
+  "Codifica di canale",
+  "Compressione di sorgente pura",
+  "Attenuazione",
+  "Campionamento temporale soltanto",
+  "La ridondanza consente di rilevare o correggere errori."
+ ],
+ [
+  "InterferenzaIntersimbolica",
+  "Il diagramma a occhio sovrappone porzioni di segnale di ricezione allineate sul periodo simbolico. L’apertura verticale rappresenta il margine contro rumore e interferenza; quella orizzontale rappresenta tolleranza agli errori di temporizzazione. Un equalizzatore compensa risposta del canale, mentre una forma a coseno rialzato consente una banda controllata con zeri agli istanti simbolici.",
+  "B monolatera=(1+α)/(2T) per coseno rialzato in banda base",
+  "Con T=1 µs e roll-off 0,5, quale banda base positiva?",
+  "750 kHz",
+  "500 kHz",
+  "1,5 MHz",
+  "250 kHz",
+  "1,5/(2×10⁻⁶)=750000 Hz."
+ ],
+ [
+  "IntFenAle",
+  "Un processo stazionario in senso lato ha media costante e autocovarianza dipendente solo dal ritardo. L’ergodicità richiede che specifiche medie temporali convergano alle statistiche di insieme. Il rumore bianco ha autocovarianza nulla a ritardi non nulli nel modello discreto, ma incorrelazione non equivale in generale a indipendenza. Per processi gaussiani congiunti l’incorrelazione implica indipendenza.",
+  "Rₓ(τ)=E[X(t)X*(t+τ)] per convenzione stazionaria",
+  "Quale condizione è richiesta per stazionarietà in senso lato?",
+  "Media costante e autocorrelazione funzione del solo ritardo",
+  "Ogni realizzazione identica",
+  "Varianza sempre nulla",
+  "Autocorrelazione sempre nulla",
+  "Sono le condizioni di secondo ordine."
+ ],
+ [
+  "IntTra",
+  "Una trama contiene tributari e informazioni di servizio. L’allineamento consente al ricevitore di riconoscere i confini. In sistemi digitali sincroni gli orologi sono coordinati; in sistemi con tributari nominalmente uguali ma non perfettamente sincronizzati possono servire meccanismi di adattamento della velocità. La gerarchia di trasporto aggrega più flussi su capacità più elevate.",
+  "R utile/R lordo=efficienza",
+  "Un link lordo da 10 Mbit/s dedica 8% all’overhead. Capacità utile?",
+  "9,2 Mbit/s",
+  "10,8 Mbit/s",
+  "0,8 Mbit/s",
+  "8 Mbit/s",
+  "Il payload occupa il 92% del totale."
+ ],
+ [
+  "ModAna",
+  "Nella AM con una portante e un messaggio costante in banda base, l’inviluppo segue la modulante solo se l’indice di modulazione evita inversioni. La DSB-SC sopprime la portante ma richiede rivelazione coerente; SSB elimina una banda laterale. FM varia la frequenza istantanea e la sua banda dipende dalla deviazione e dalla frequenza massima modulante. La regola di Carson è una stima pratica, non un limite spettrale esatto.",
+  "B FM≈2(Δf+fₘ max)",
+  "Con deviazione 75 kHz e modulante massima 15 kHz, quale banda approssimata da Carson?",
+  "180 kHz",
+  "90 kHz",
+  "150 kHz",
+  "75 kHz",
+  "2×(75+15)=180 kHz."
+ ],
+ [
+  "ModDig",
+  "Il ricevitore confronta il campione con le regioni decisionali della costellazione. In rumore gaussiano la distanza tra punti influenza la probabilità di errore. Con codifica Gray i punti adiacenti differiscono tipicamente per un bit, riducendo gli errori di bit per errori simbolici vicini. Aumentare M accresce bit/simbolo ma può richiedere maggiore SNR o codifica per la stessa affidabilità.",
+  "Eᵦ=Eₛ/log₂M in simboli non codificati",
+  "Con QPSK e energia simbolo 8 unità, quale energia per bit?",
+  "4",
+  "8",
+  "2",
+  "16",
+  "QPSK porta due bit per simbolo."
+ ],
+ [
+  "ProDat",
+  "Si distinguono rilevazione d’errore (CRC), recupero tramite ritrasmissione (ARQ), e controllo di flusso. Il timeout gestisce una conferma che non arriva, mentre i numeri di sequenza distinguono copie e ordinamento. Un protocollo a finestra consente di inviare più dati prima di attendere le conferme. La finestra va confrontata col prodotto banda-ritardo.",
+  "throughput limitato dalla finestra≈W/RTT",
+  "Una finestra di 4000 bit e RTT=0,2 s limita idealmente a quanto?",
+  "20 kbit/s",
+  "800 bit/s",
+  "2 kbit/s",
+  "80 kbit/s",
+  "4000/0,2=20000 bit/s."
+ ],
+ [
+  "PropTras",
+  "Le proprietà consentono di ricavare trasformate da coppie già note. La derivazione temporale moltiplica per j2πf quando le ipotesi e le condizioni al bordo lo permettono. La modulazione con esponenziale complesso trasla lo spettro, mentre il prodotto con un coseno genera due copie traslate. La trasformata di un segnale reale presenta simmetria coniugata.",
+  "dx/dt ↔ j2πfX(f)",
+  "Moltiplicare x(t) per exp(j2πf₀t) produce quale spettro?",
+  "X(f−f₀)",
+  "X(f+f₀)",
+  "f₀X(f)",
+  "X(f)/f₀",
+  "La modulazione complessa sposta la trasformata di +f₀."
+ ],
+ [
+  "ProSerFou",
+  "Per segnali periodici a tratti regolari la serie converge al valore della funzione nei punti continui e alla media dei limiti ai salti. Aumentando il numero di armoniche si restringe la regione dell’oscillazione di Gibbs, ma la relativa sovraelongazione non scompare semplicemente aumentando l’ordine. Le simmetrie riducono il numero di coefficienti da calcolare.",
+  "x(t)≈Σ per abs(k)≤N cₖ eʲ²πkf₀t",
+  "Una funzione periodica reale dispari ha quali coefficienti trigonometrici nulli?",
+  "I cosinusoidali, compresa la continua",
+  "I sinusoidali",
+  "Tutti sempre",
+  "Nessuno",
+  "Il prodotto con coseno è dispari su intervallo simmetrico."
+ ],
+ [
+  "ProVarAle",
+  "Le variabili continue si descrivono mediante densità, le discrete mediante massa. La cumulata P(X≤x) funziona per entrambe. Il valore atteso è una media pesata e la varianza descrive dispersione. Per due variabili indipendenti la varianza della somma è la somma delle varianze; in generale si aggiunge due volte la covarianza.",
+  "Var(X+Y)=Var(X)+Var(Y)+2cov(X,Y)",
+  "Con X,Y indipendenti e varianze 4 e 9, quale varianza della somma?",
+  "13",
+  "36",
+  "5",
+  "169",
+  "La covarianza è nulla e si sommano 4+9."
+ ],
+ [
+  "PulCodMod",
+  "La quantizzazione uniforme introduce errore entro mezzo passo in assenza di saturazione. Sotto ipotesi di errore uniforme e non correlato, la varianza di quantizzazione è Δ²/12. PCM vocale può impiegare companding per distribuire la risoluzione in modo non uniforme. Aggiungere bit migliora risoluzione ma aumenta capacità trasmissiva richiesta.",
+  "σ² quantizzazione≈Δ²/12",
+  "Se si dimezza Δ, come varia la varianza del rumore uniforme ideale?",
+  "Diventa un quarto",
+  "Si dimezza",
+  "Raddoppia",
+  "Invariata",
+  "La varianza è proporzionale al quadrato del passo."
+ ],
+ [
+  "RetDig",
+  "Il ritardo end-to-end somma serializzazione, propagazione, elaborazione e attesa in coda sui nodi attraversati. Il throughput sostenibile è limitato dal collo di bottiglia. Aumentando l’utilizzazione di una risorsa condivisa possono crescere le code. In commutazione store-and-forward ciascun nodo riceve il pacchetto completo prima di iniziare a inoltrarlo.",
+  "t prop=d/v",
+  "Un pacchetto attraversa due tratte da 1 Mbit/s in serie con store-and-forward, lunghezza 1000 bit, trascurando ogni altro ritardo. Quanto impiega?",
+  "2 ms",
+  "1 ms",
+  "1 s",
+  "0,5 ms",
+  "Ogni tratta richiede 1 ms e le due serializzazioni si susseguono."
+ ],
+ [
+  "RetLANWAN",
+  "Uno switch inoltra trame in base a MAC di destinazione e tabella appresa; quando manca una voce può effettuare flooding sui porti pertinenti. Un router separa sottoreti e usa indirizzi IP. VLAN possono separare domini di livello 2, mentre il passaggio tra VLAN richiede una funzione di livello 3. La scelta di rete considera latenza, distanza, capacità e amministrazione.",
+  " ",
+  "Quale dispositivo inoltra fra sottoreti usando il prefisso IP?",
+  "Router",
+  "Hub",
+  "Semplice ripetitore",
+  "Connettore passivo",
+  "La decisione è a livello rete."
+ ],
+ [
+  "RetLocDis",
+  "La velocità del segnale nel mezzo determina propagazione; il bitrate determina il tempo di serializzazione. Per la finestra di un protocollo affidabile conta il tempo di andata e ritorno. Quando la finestra è piccola rispetto al prodotto capacità-RTT il mittente può restare inattivo in attesa di conferma. La frammentazione e gli header riducono la capacità utile.",
+  "W necessario≈R×RTT",
+  "Con R=50 Mbit/s e RTT=40 ms, quanti bit di finestra servono idealmente?",
+  "2 Mbit",
+  "20 Mbit",
+  "0,5 Mbit",
+  "50 Mbit",
+  "50 milioni×0,04=2 milioni di bit."
+ ],
+ [
+  "Segnalazione",
+  "La segnalazione separa funzioni di instaurazione, supervisione e rilascio del collegamento. In sistemi a canale comune un collegamento di controllo può gestire molti circuiti informativi. Una mancata risposta di segnalazione non equivale a una trasmissione vocale necessariamente errata, ma può impedire il completamento della chiamata. I messaggi identificano risorse e stati.",
+  " ",
+  "Quale funzione determina che il percorso può essere liberato alla fine di una chiamata?",
+  "Segnalazione di rilascio",
+  "Codifica PCM del microfono",
+  "Modulazione della portante",
+  "Misura del rumore quantistico",
+  "Il control plane aggiorna la disponibilità delle risorse."
+ ],
+ [
+  "SegPas",
+  "Il segnale passabanda reale si rappresenta con un inviluppo complesso a banda base. Le componenti ortogonali I e Q contengono l’informazione di ampiezza e fase. Traslare in frequenza facilita analisi di modulazione e ricezione coerente. Una rotazione della fase locale mescola le componenti I e Q e può spostare i punti di una costellazione.",
+  "A=√(I²+Q²)",
+  "Con I=−3 e Q=4, quale modulo dell’inviluppo?",
+  "5",
+  "−5",
+  "1",
+  "7",
+  "Il modulo si ottiene da √(9+16)."
+ ],
+ [
+  "SisLinMon",
+  "La convoluzione rappresenta l’uscita come sovrapposizione delle risposte a impulsi traslati e pesati dall’ingresso. Per causalità la risposta impulsiva è nulla prima di zero. Per stabilità BIBO nel caso LTI continuo ordinario, la risposta impulsiva deve essere assolutamente integrabile; l’analogo discreto usa una somma. Una cascata convolge le risposte impulsive e moltiplica i trasferimenti.",
+  "y=x*h; H cascata=H₁H₂",
+  "Quale condizione caratterizza un LTI continuo causale?",
+  "h(t)=0 per t<0",
+  "h(t)=0 per t>0",
+  "h è necessariamente costante",
+  "h ha sempre area zero",
+  "L’impulso non può produrre risposta prima del suo arrivo."
+ ],
+ [
+  "SisLinTem",
+  "Un filtro passa-basso attenua alte frequenze, un passa-alto attenua quelle basse, un passabanda conserva un intervallo attorno a una frequenza. Per filtri RC del primo ordine l’andamento asintotico del modulo cambia di 20 dB/decade. La frequenza di taglio standard del primo ordine corrisponde a modulo 1/√2 e potenza relativa dimezzata.",
+  "H RC passa-basso=1/(1+jωRC)",
+  "Alla frequenza di taglio di un passa-basso RC, quanto vale il modulo rispetto al valore in continua?",
+  "1/√2",
+  "1/2",
+  "2",
+  "1",
+  "Il denominatore ha modulo √2."
+ ],
+ [
+  "SisLinTem (1)",
+  "Nel FIR la risposta impulsiva dura un numero finito di campioni; l’IIR usa tipicamente retroazione e può avere una coda infinita. Un FIR con coefficienti simmetrici può avere fase lineare, mentre un IIR consente transizioni selettive con ordine ridotto ma richiede controllo della stabilità. Il guadagno in continua è la somma dei coefficienti per FIR.",
+  "H(z)=Σ bₖ z⁻ᵏ per FIR",
+  "Per un FIR con coefficienti 0,2, 0,3 e 0,5 quale guadagno in continua?",
+  "1",
+  "0,5",
+  "0,2",
+  "0",
+  "Si sommano tutti i coefficienti."
+ ],
+ [
+  "SisRadCel",
+  "Frequenze o altre risorse radio si riusano spazialmente sotto vincoli d’interferenza. Aumentare la densità di celle può aumentare capacità territoriale, ma richiede pianificazione del riuso, backhaul e mobilità. L’handover mantiene la connessione passando tra celle e va distinto dalla selezione iniziale della cella. Un collegamento in uplink e uno in downlink possono avere condizioni diverse.",
+  " ",
+  "Quale misura valuta la qualità in presenza di interferenti e rumore?",
+  "SINR",
+  "Sola frequenza della portante",
+  "Numero di SIM",
+  "Sola lunghezza del pacchetto",
+  "Il rapporto include segnale utile, interferenza e rumore."
+ ],
+ [
+  "TelDig",
+  "Il campionamento del video produce grandi flussi grezzi. La compressione sfrutta ridondanza spaziale e temporale e può essere con perdita; la codifica di canale aggiunge protezione contro errori. Il multiplex di più servizi deve rispettare il bitrate totale del canale. Un aumento del bitrate assegnato a un programma può richiedere riduzione degli altri o maggiore capacità totale.",
+  "R grezzo=larghezza×altezza×frame/s×bit/pixel",
+  "Video 100×100 pixel, 25 frame/s, 8 bit/pixel. Bitrate grezzo?",
+  "2 Mbit/s",
+  "0,25 Mbit/s",
+  "20 Mbit/s",
+  "200 kbit/s",
+  "10000×25×8=2 milioni di bit/s."
+ ],
+ [
+  "TemConTem (1)",
+  "L’entropia misura informazione media per simbolo. Per un alfabeto equiprobabile di M simboli il massimo è log₂M. La capacità di Shannon per canale AWGN in banda B usa un SNR lineare e fornisce un limite teorico di trasmissione affidabile sotto ipotesi ideali. La velocità effettiva comprende vincoli di modulazione, codifica e overhead.",
+  "H=−Σpᵢlog₂pᵢ",
+  "Una sorgente a quattro simboli equiprobabili ha quale entropia?",
+  "2 bit/simbolo",
+  "4 bit/simbolo",
+  "1 bit/simbolo",
+  "0 bit/simbolo",
+  "log₂4=2."
+ ],
+ [
+  "TemConTem",
+  "Il campionamento discretizza variabile temporale, la quantizzazione restringe l’insieme dei valori, la codifica assegna parole binarie. Una quantizzazione uniforme arrotonda al livello più vicino entro il range e genera errore limitato a mezzo passo. La saturazione supera tale garanzia. Per campionamento di un segnale passa-basso, occorre limitare banda prima della conversione.",
+  "L=2ᵇ; Δ=range/L",
+  "Con 10 bit quanti livelli si ottengono?",
+  "1024",
+  "512",
+  "1000",
+  "20",
+  "2¹⁰=1024."
+ ],
+ [
+  "TeoFonTra",
+  "La DFT ha proprietà di periodicità sia negli indici temporali sia in quelli frequenziali. La traslazione circolare introduce una fase lineare. La convoluzione circolare si ottiene mediante prodotto delle DFT e può essere usata per calcolare convoluzioni lineari con padding sufficiente. Parseval conserva energia con un fattore dipendente dalla normalizzazione scelta.",
+  "Σ abs(x[n])²=(1/N)Σ abs(X[k])² nella convenzione DFT usuale",
+  "Con N=4 e sola X[0]=8 non nulla, quale energia temporale?",
+  "16",
+  "64",
+  "8",
+  "4",
+  "Si divide 8² per 4."
+ ],
+ [
+  "TraDat",
+  "Il protocollo sincrono usa un riferimento di temporizzazione comune o recuperato. In uno schema asincrono start e stop delimitano le parole e riducono l’efficienza. In sistemi a pacchetti si usano preamboli, intestazioni e controlli d’errore che pesano sul throughput utile. Si distingue velocità di simboli da velocità dati e payload.",
+  "efficienza=bit utili/bit totali",
+  "Con 8 bit utili, 1 start, 1 stop e 1 parità, quale efficienza?",
+  "8/11",
+  "8/10",
+  "11/8",
+  "3/11",
+  "In totale si trasmettono 11 bit per carattere."
+ ],
+ [
+  "TraDatCan",
+  "Un canale analogico può trasportare dati mediante modulazione di una portante. Un canale digitale usa simboli discreti anche se fisicamente il segnale è una forma d’onda continua. Per M livelli con codifica a lunghezza fissa si associa log₂ M bit per simbolo se M è una potenza di due. L’interferenza e il rumore limitano quanti livelli siano distinguibili con affidabilità.",
+  "Rᵦ=Rₛ log₂M",
+  "Un canale usa 8 simboli a 1000 baud. Bitrate lordo ideale?",
+  "3000 bit/s",
+  "8000 bit/s",
+  "1000 bit/s",
+  "4000 bit/s",
+  "Ogni simbolo trasporta tre bit."
+ ],
+ [
+  "TraFibOtt",
+  "La fibra monomodale limita la dispersione modale rispetto alla multimodale, ma resta la dispersione cromatica e di polarizzazione. Attenuazioni distribuite e concentrate si sommano in dB lungo il collegamento. Il margine di potenza confronta il livello ricevuto con la sensibilità del ricevitore. Separatamente il bilancio temporale verifica che l’allargamento degli impulsi sia accettabile al bitrate.",
+  "P ricevuta dBm=P trasmessa dBm−perdite dB",
+  "Trasmissione +3 dBm, perdita 15 dB. Potenza ricevuta?",
+  "−12 dBm",
+  "18 dBm",
+  "−15 dBm",
+  "12 dBm",
+  "3−15=−12."
+ ],
+ [
+  "TraFou",
+  "La trasformata di Fourier continua è una rappresentazione integrale con convenzione f in hertz o ω in radianti al secondo. L’inversa integra le componenti spettrali usando segno opposto nell’esponenziale. La trasformata in f=0 misura area firmata. Per segnali di energia, Parseval collega integrale del modulo quadro in tempo e frequenza nella normalizzazione coerente.",
+  "X(f)=∫x(t)e⁻ʲ²πft dt",
+  "Un rettangolo vale 2 per 3 s. Quanto vale X(0)?",
+  "6",
+  "2",
+  "3",
+  "0",
+  "L’area è 2×3."
+ ],
+ [
+  "TraFouOpe",
+  "Convoluzione e prodotto scambiano ruolo nei domini tempo e frequenza. Una risposta impulsiva lunga può produrre memoria temporale e frequenze selettive. Moltiplicare per una finestra finita introduce convoluzione spettrale, quindi leakage. Per sistemi in cascata i guadagni complessi si moltiplicano e le fasi si sommano.",
+  "Y(f)=X(f)H(f)",
+  "Due filtri con fasi −30° e −45° in cascata hanno quale fase totale?",
+  "−75°",
+  "−15°",
+  "+75°",
+  "1350°",
+  "Il prodotto complesso somma gli argomenti."
+ ],
+ [
+  "TraRad",
+  "Il bilancio di collegamento in dB combina potenza trasmessa, guadagni d’antenna, perdite di propagazione e perdite addizionali. Nel modello di Friis in spazio libero, l’attenuazione cresce sia con la distanza sia con la frequenza, a guadagni fissati. Ostacoli e multipath richiedono margini. Il livello ricevuto va confrontato con soglia di sensibilità e interferenza.",
+  "Pᵣ dBm=Pₜ dBm+Gₜ+Gᵣ−L",
+  "Pₜ=20 dBm, guadagni 5 e 5 dB, perdita 80 dB. P ricevuta?",
+  "−50 dBm",
+  "−60 dBm",
+  "110 dBm",
+  "−70 dBm",
+  "20+5+5−80=−50."
+ ],
+ [
+  "TraSat",
+  "Un collegamento satellitare comprende uplink, transponder e downlink. Le due tratte possono usare frequenze diverse per separare i segnali. L’orbita geostazionaria offre puntamento fisso e ampia copertura con ritardi elevati; orbite basse richiedono gestione della mobilità e copertura distribuita ma riducono il tempo di volo. Il ritardo di rete comprende anche elaborazione e code.",
+  "t=d/c",
+  "Una tratta radio di 1500 km ha quale ritardo di propagazione a 300000 km/s?",
+  "5 ms",
+  "50 ms",
+  "0,5 ms",
+  "150 ms",
+  "1500/300000=0,005 s."
+ ],
+ [
+  "TraSegEle",
+  "Per una linea distribuita la tensione è somma di onda incidente e riflessa. L’impedenza caratteristica dipende dai parametri distribuiti e dalla frequenza nel caso generale. Una terminazione adattata elimina la riflessione al carico. Un corto ha coefficiente di riflessione di tensione −1 e un circuito aperto +1 nel caso ideale. Il rapporto d’onda stazionaria misura il grado di disadattamento.",
+  "ROS=(1+abs(Γ))/(1−abs(Γ))",
+  "Con coefficiente di riflessione in modulo 0,5 quale ROS?",
+  "3",
+  "2",
+  "1",
+  "0,5",
+  "1,5/0,5=3."
+ ],
+ [
+  "TrasfDisc",
+  "La DFT rappresenta N campioni su una griglia di N frequenze. La durata di osservazione determina la capacità effettiva di distinguere frequenze vicine. Lo zero padding aumenta la densità dei bin senza aggiungere informazione. Una finestra non rettangolare può ridurre i lobi laterali a costo di allargare il lobo principale. La FFT calcola la stessa DFT con algoritmo più efficiente.",
+  "Δf=fₛ/N",
+  "Con fₛ=48000 Hz e N=4800, spaziatura dei bin?",
+  "10 Hz",
+  "100 Hz",
+  "1 Hz",
+  "480 Hz",
+  "Si divide 48000 per 4800."
+ ],
+ [
+  "TrasfFour",
+  "La DTFT rappresenta una sequenza a tempo discreto con funzione periodica continua della pulsazione. Per sequenze assolutamente sommabili la serie converge uniformemente. Valutare ai punti ω=2πk/N dà i campioni DFT quando la sequenza è finita su N campioni. Un ritardo intero introduce un fattore di fase periodico senza modificare il modulo.",
+  "x[n−m] ↔ e⁻ʲωm X(ω)",
+  "Un ritardo di tre campioni introduce quale fattore?",
+  "e⁻ʲ³ω",
+  "eʲ³ω",
+  "3X(ω)",
+  "e⁻ʲω/3",
+  "La traslazione temporale di m campioni dà fase −ωm."
+ ]
+]){
+    const source=stem.replace(' (1)','')+'_Mercatorum'+(stem.endsWith(' (1)')?' (1)':'')+'.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'tlc-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
