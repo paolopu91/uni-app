@@ -8246,3 +8246,455 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'org-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Diritto commerciale delle imprese digitali';
+  for(const [stem,body,question,a,b,c,d,explanation] of [
+ [
+  "Imprenditore",
+  "L’art. 2082 distingue il soggetto che coordina fattori produttivi dall’azienda, che è il complesso organizzato dei beni. Economicità significa condotta orientata a un equilibrio tra ricavi e costi, e non coincide necessariamente con raggiungere utile. La professionalità riguarda stabilità e sistematicità e può sussistere anche in un’attività stagionale. Si verificano congiuntamente organizzazione, economicità, professionalità e finalità produttiva o di scambio.",
+  "Quale elemento riguarda la professionalità?",
+  "Sistematicità dell’attività",
+  "Presenza indispensabile di dipendenti",
+  "Guadagno certo ogni mese",
+  "Solo una partita IVA attiva",
+  "Il requisito attiene al modo abituale di svolgere l’attività."
+ ],
+ [
+  "Azienda",
+  "L’azienda è organizzata per l’esercizio dell’impresa e può comprendere beni materiali e immateriali. Il trasferimento riguarda il complesso funzionalmente idoneo all’attività, non una semplice somma di cose. Nei casi di trasferimento si esaminano successione nei contratti, crediti, debiti e divieto di concorrenza secondo le condizioni previste. Affitto e usufrutto attribuiscono godimento con regole proprie sulla conservazione della capacità produttiva.",
+  "Quale criterio è centrale per distinguere cessione aziendale da vendita di singoli beni?",
+  "Idoneità funzionale del complesso organizzato",
+  "Numero di fatture emesse",
+  "Colore del magazzino",
+  "Solo il prezzo di vendita",
+  "Il nesso organizzativo è essenziale alla qualificazione."
+ ],
+ [
+  "CapConPat",
+  "Conferimenti e capitale sono concetti diversi dal patrimonio corrente. Il capitale è una cifra statutaria e il patrimonio netto varia con risultati e distribuzioni. Per una s.p.a. i conferimenti diversi dal denaro seguono procedure di valutazione e il capitale deve risultare correttamente formato; le prestazioni accessorie sono ulteriori obblighi che non coincidono con il conferimento a capitale. La tutela riguarda soci e creditori.",
+  "Quale operazione cambia il patrimonio netto ma non necessariamente il capitale nominale?",
+  "Utile prodotto nell’esercizio",
+  "Aumento nominale del capitale tramite riserva",
+  "Modifica del solo statuto con capitale invariato",
+  "Rinomina del conto corrente",
+  "Il risultato economico modifica il netto senza cambiare automaticamente la cifra statutaria."
+ ],
+ [
+  "Conferimenti",
+  "Nella s.r.l. possono assumere rilievo apporti valutabili economicamente secondo le condizioni del tipo. Si distinguono conferimenti in denaro, natura, crediti e prestazioni d’opera o servizi con le garanzie richieste. Se il socio non adempie, la disciplina prevede procedure specifiche, che non si possono sostituire con una generica cancellazione automatica della quota. L’obbligo nasce dalla sottoscrizione.",
+  "Un socio sottoscrive una quota e non esegue il versamento dovuto. Quale questione emerge?",
+  "Inadempimento del conferimento",
+  "Automatica estinzione di tutti i debiti sociali",
+  "Aumento del capitale per utili",
+  "Revisione del marchio",
+  "La posizione del socio moroso segue il procedimento previsto dalla legge."
+ ],
+ [
+  "LeObb",
+  "Le obbligazioni rappresentano una forma di finanziamento mediante debito. Il titolare ordinario ha diritto alle prestazioni previste dal regolamento, non ai diritti amministrativi tipici del socio. Le convertibili possono conferire la possibilità di trasformare il credito in azioni secondo condizioni determinate. L’emissione è soggetta a regole di competenza e limiti che vanno verificati nel testo vigente.",
+  "Quale carattere distingue tipicamente un’obbligazione convertibile?",
+  "Possibilità di conversione in partecipazione secondo condizioni",
+  "Diritto automatico a gestire la società",
+  "Assenza di rapporto di credito iniziale",
+  "Obbligo di conversione immediata in ogni caso",
+  "Il titolo incorpora un diritto o meccanismo di conversione regolato."
+ ],
+ [
+  "SocCoop",
+  "La cooperativa realizza uno scopo mutualistico mediante scambi con i soci, ad esempio acquisto di beni, lavoro o servizi. Si distinguono mutualità e remunerazione del capitale; i ristorni si collegano agli scambi mutualistici, gli eventuali dividendi alla partecipazione secondo regole. La governance cooperativa ha caratteristiche specifiche e il regime di mutualità prevalente dipende da requisiti da verificare.",
+  "Quale elemento collega un socio lavoratore allo scopo mutualistico?",
+  "Prestazione lavorativa nell’ambito dello scambio cooperativo",
+  "Solo rendimento di azioni di altre società",
+  "Sola proprietà del logo",
+  "Sola data di iscrizione",
+  "Lo scambio caratteristico riguarda il lavoro del socio."
+ ],
+ [
+  "Srl",
+  "Nella s.r.l. la quota rappresenta partecipazione al capitale e l’atto costitutivo può modulare diritti e organizzazione entro limiti legali. La società ha autonomia patrimoniale, con specifiche eccezioni da verificare in situazioni di unipersonalità e inadempimenti rilevanti. Distinguere obbligazioni sociali da garanzie personali evita di confondere responsabilità limitata con esonero da obblighi assunti direttamente dal socio.",
+  "Un socio presta fideiussione personale alla banca per debito della s.r.l. Quale conseguenza?",
+  "Può rispondere nei limiti e alle condizioni della garanzia",
+  "La responsabilità limitata annulla sempre la garanzia",
+  "La quota si trasforma automaticamente in azione",
+  "La società è automaticamente estinta",
+  "La garanzia personale costituisce una fonte di obbligazione distinta."
+ ],
+ [
+  "LiquEst",
+  "Il liquidatore assume il compito di trasformare o gestire il patrimonio in funzione del pagamento dei debiti e riparto del residuo. Si distinguono nomina, poteri, responsabilità e conclusione della liquidazione. Il bilancio finale documenta i risultati. La cancellazione dal registro è un evento ulteriore rispetto alla semplice causa di scioglimento; i rapporti non definiti seguono regole proprie.",
+  "Quale obiettivo guida il liquidatore?",
+  "Regolazione dei rapporti pendenti e determinazione del residuo",
+  "Distribuire tutti i beni prima dei creditori",
+  "Proseguire sempre nuova attività speculativa",
+  "Aumentare automaticamente il capitale",
+  "La liquidazione è orientata alla chiusura patrimoniale."
+ ],
+ [
+  "Amministr",
+  "L’amministrazione disgiuntiva consente decisioni autonome; l’opposizione prima dell’operazione introduce un controllo tra amministratori. Nell’amministrazione congiuntiva serve il consenso previsto dal contratto o dalla legge. La rappresentanza verso terzi riguarda invece l’efficacia esterna. Sono distinti anche i rapporti di responsabilità interna e quelli dei creditori sociali.",
+  "Quale forma richiede consenso congiunto secondo la regola adottata?",
+  "Amministrazione congiuntiva",
+  "Amministrazione disgiuntiva pura",
+  "Solo revisione legale",
+  "Conferimento in denaro",
+  "Il procedimento di gestione viene coordinato tra amministratori."
+ ],
+ [
+  "Amministrazione",
+  "La s.r.l. può avere amministratore unico o più amministratori con assetti disciplinati dall’atto. Le regole sui conflitti considerano anche conoscibilità del terzo e modalità della decisione nel regime applicabile. La responsabilità richiede esaminare violazione, danno e nesso causale, e in certe condizioni possono assumere rilievo decisioni intenzionali dei soci. Non basta il semplice ruolo formale a spiegare ogni esito.",
+  "Quale elemento è indispensabile per esaminare la responsabilità risarcitoria?",
+  "Nesso causale tra violazione e danno",
+  "Solo il titolo di amministratore",
+  "Solo l’utile dell’anno precedente",
+  "Il numero delle quote emesse",
+  "Si deve ricondurre il pregiudizio al comportamento contestato."
+ ],
+ [
+  "Assemblea",
+  "La convocazione informa i legittimati sui temi e sulla data. La costituzione verifica presenza o rappresentanza del capitale richiesto. La deliberazione richiede la maggioranza pertinente e verbalizzazione. Assemblea ordinaria e straordinaria hanno competenze diverse. Nei casi di irregolarità si distingue vizio, legittimazione e tipo di rimedio previsto.",
+  "Quale elemento delimita normalmente gli argomenti da trattare nella convocazione?",
+  "Ordine del giorno",
+  "Numero di dipendenti",
+  "Capitale circolante",
+  "Marchio aziendale",
+  "Permette ai soci di prepararsi sui temi della decisione."
+ ],
+ [
+  "AuCap",
+  "L’aumento reale comporta sottoscrizione di nuove risorse secondo la procedura applicabile; quello nominale riclassifica riserve disponibili a capitale. Il diritto di opzione attiene alla possibilità di sottoscrivere nuove emissioni e limita la diluizione, con eccezioni disciplinate. Si distinguono decisione, sottoscrizione, versamento e adempimenti pubblicitari.",
+  "Se capitale cresce da 100 a 150 mediante trasferimento di 50 da riserva, quanto cresce il patrimonio netto per questa operazione?",
+  "0",
+  "50",
+  "150",
+  "100",
+  "Si tratta di riclassificazione interna al netto."
+ ],
+ [
+  "Azi",
+  "Le azioni sono unità standard della partecipazione in s.p.a. L’indivisibilità riguarda l’esercizio dei diritti in caso di comproprietà; l’autonomia permette che un socio possieda più azioni. L’uguaglianza è riferita alle azioni della stessa categoria, mentre categorie speciali possono attribuire diritti diversi. Si distinguono diritti amministrativi e patrimoniali.",
+  "Quale diritto è tipicamente amministrativo?",
+  "Partecipazione al voto secondo categoria e disciplina",
+  "Ricezione di un prezzo dal fornitore",
+  "Rimborso di un prestito bancario",
+  "Pagamento di una bolletta",
+  "Il voto concerne il governo della società."
+ ],
+ [
+  "Categorie",
+  "Le categorie di azioni possono modulare diritti di voto o patrimoniali nei limiti previsti. Un vincolo di circolazione può essere distinto dal contenuto del titolo. Le clausole di prelazione danno priorità nell’acquisto, quelle di gradimento condizionano il trasferimento secondo regole applicabili. Per sapere quali diritti spettano a un titolare occorre leggere la categoria e lo statuto.",
+  "Quale istituto limita la circolazione tramite priorità di acquisto?",
+  "Prelazione",
+  "Nomina del revisore",
+  "Aumento nominale",
+  "Liquidazione d’esercizio",
+  "Attribuisce precedenza ai soggetti indicati."
+ ],
+ [
+  "Consiglio",
+  "Il consiglio decide mediante deliberazioni collegiali. Può istituire deleghe a uno o più amministratori nei limiti legali e statutari; flussi informativi e funzioni non delegabili preservano la capacità di supervisione. I vizi delle deliberazioni del consiglio hanno disciplina distinta da quella delle assemblee. Si verifica competenza dell’organo, procedimento e interesse della società.",
+  "Quando un consiglio delega, cosa deve restare chiaramente determinato?",
+  "Ambito dei poteri e flussi informativi",
+  "Solo il logo dell’organo",
+  "L’estinzione del consiglio",
+  "La sostituzione di tutti gli azionisti",
+  "Il perimetro consente di attribuire responsabilità e controllo."
+ ],
+ [
+  "ContCont",
+  "La revisione legale valuta il bilancio e l’adeguatezza delle evidenze contabili secondo gli standard applicabili. La vigilanza societaria esamina legge, statuto e corretta amministrazione. Redigere il bilancio è un compito distinto dall’esprimere il giudizio di revisione. L’indipendenza del revisore e la documentazione delle procedure sostengono l’affidabilità del giudizio.",
+  "Chi deve essere distinto dal soggetto che esprime il giudizio indipendente di revisione?",
+  "Chi prepara il bilancio per la società",
+  "Il cliente del supermercato",
+  "Il proprietario del dominio internet",
+  "Il fornitore occasionale senza incarichi",
+  "Preparazione e verifica sono attività diverse."
+ ],
+ [
+  "CosSpa",
+  "L’atto costitutivo della s.p.a. contiene gli elementi essenziali del nuovo ente e lo statuto regola il funzionamento. Il controllo notarile e l’iscrizione nel registro delle imprese costituiscono passaggi centrali. Le operazioni compiute prima dell’iscrizione possono coinvolgere responsabilità personali secondo disciplina. La formazione del capitale e l’eventuale autorizzazione richiesta dall’attività sono condizioni da esaminare.",
+  "Prima dell’iscrizione, si può assumere automaticamente che la società abbia già personalità giuridica?",
+  "No",
+  "Sì, per qualunque bozza",
+  "Sì, dopo un annuncio web",
+  "Sì, se ha un marchio",
+  "L’effetto costitutivo segue l’iscrizione."
+ ],
+ [
+  "DeciSociSiste",
+  "Nella s.r.l. le decisioni possono assumere forme diverse secondo legge e atto costitutivo. Il procedimento scritto non equivale a decisione informale senza documentazione: devono essere identificabili proposta, partecipazione e maggioranza. Materie riservate richiedono la forma prevista. I sistemi di controllo e i rimedi contro invalidità dipendono dalle regole specifiche del tipo.",
+  "Quale controllo va fatto prima di scegliere consultazione scritta?",
+  "Se materia e atto costitutivo consentono quel procedimento",
+  "Solo disponibilità della stampante",
+  "Numero di fornitori",
+  "Colore del verbale",
+  "La scelta procedurale deve rientrare nei limiti del regime societario."
+ ],
+ [
+  "Impre_agri",
+  "Il criterio dell’imprenditore agricolo comprende attività essenziali e attività connesse secondo art. 2135. Per trasformazione e commercializzazione conta il collegamento prevalente con risorse proprie nei termini di legge; per servizi può contare l’uso prevalente delle risorse normalmente impiegate nell’attività agricola. Agriturismo segue anche discipline specifiche. Si esamina l’attività sostanziale, non la sola etichetta utilizzata.",
+  "Un’impresa vende prodotti trasformati prevalentemente provenienti dal proprio fondo. Quale nozione è rilevante?",
+  "Attività agricola connessa",
+  "Attività esclusivamente bancaria",
+  "Società per azioni obbligatoria",
+  "Revisione legale",
+  "La provenienza e la connessione funzionale sono criteri rilevanti."
+ ],
+ [
+  "Impre_comme",
+  "L’art. 2195 elenca attività industriali, intermediarie nella circolazione, trasporto, bancarie/assicurative e ausiliarie. La distinzione rileva per pubblicità legale e obblighi contabili, da coordinare con dimensione e disciplina speciale. Iscrizione e scritture assolvono finalità distinte. Per un’impresa digitale si esamina il modello concreto di attività, non soltanto l’uso di internet.",
+  "Quale attività può integrare l’intermediazione nella circolazione dei beni?",
+  "Acquisto professionale di merci per rivenderle",
+  "Vendita privata occasionale di un oggetto usato",
+  "Solo coltivazione del proprio fondo",
+  "Acquisto domestico quotidiano",
+  "La rivendita organizzata è una tipica attività di intermediazione."
+ ],
+ [
+  "Invalidit",
+  "Per una delibera contestata si distinguono vizi procedurali e sostanziali, annullabilità e nullità secondo le cause tipiche. Legittimazione, termini ed effetti verso terzi variano con la disciplina applicabile. Una delibera sostitutiva o altri rimedi possono incidere sul contenzioso nei casi previsti. Non si presume che qualunque irregolarità produca lo stesso effetto.",
+  "Quale informazione serve oltre alla descrizione del vizio?",
+  "Chi può impugnare e in quale termine",
+  "Solo la data di nascita del presidente",
+  "Solo il logo societario",
+  "Il numero dei canali commerciali",
+  "Il rimedio dipende anche da legittimazione e procedura."
+ ],
+ [
+  "Mod_Att_Cost",
+  "Le modifiche dell’atto costitutivo nella s.r.l. richiedono la decisione competente, forma e pubblicità previste. L’aumento del capitale modifica la cifra statutaria e può avere effetti sulle quote e sui diritti dei soci. La riduzione reale e quella per perdite hanno cause e tutele differenti. Si distinguono modifica statutaria e semplice atto di gestione.",
+  "Quale modifica richiede di verificare le regole sul capitale statutario?",
+  "Aumento del capitale nominale",
+  "Acquisto di toner",
+  "Pagamento della bolletta",
+  "Rinnovo ordinario di licenza software",
+  "Il capitale indicato nell’atto viene modificato."
+ ],
+ [
+  "ModStat",
+  "Per le modifiche dello statuto si individuano competenza dell’organo, verbalizzazione, iscrizione e decorrenza dell’efficacia. Il diritto di recesso tutela il socio in fattispecie previste e può portare alla liquidazione della partecipazione. Si distingue recesso dalla cessione volontaria a un terzo: nel primo caso rilevano causa e procedimento propri.",
+  "Quale evento è oggetto di liquidazione nel recesso?",
+  "Valore della partecipazione del socio che recede",
+  "Solo il costo del notaio per ogni socio",
+  "Il valore totale dei debiti verso fornitori",
+  "Il capitale di qualunque concorrente",
+  "La posizione partecipativa del recedente deve essere definita."
+ ],
+ [
+  "NuoForSRL",
+  "La s.r.l. semplificata ha caratteristiche costitutive previste dalla disciplina speciale, distinta dalla s.r.l. ordinaria con capitale inferiore alla soglia ordinaria. Startup innovativa e PMI innovative sono qualifiche con requisiti e iscrizioni ulteriori, soggette a evoluzioni normative. In un caso si identifica prima il tipo, poi eventuale qualifica e benefici pertinenti al periodo.",
+  "Una s.r.l. è automaticamente startup innovativa perché ha un sito web?",
+  "No, servono i requisiti della qualifica",
+  "Sì sempre",
+  "Sì, se ha un solo socio",
+  "Sì, se usa un dominio .it",
+  "La qualificazione richiede presupposti specifici."
+ ],
+ [
+  "Organo",
+  "Nomina, accettazione, cessazione e pubblicità dell’incarico devono essere distinti. L’organo amministrativo gestisce secondo il modello adottato e le competenze attribuite. L’amministratore può essere soggetto non socio quando consentito. Ineleggibilità, incompatibilità e requisiti dipendono dalla disciplina e dalle clausole applicabili. Rappresentanza esterna e deleghe interne costituiscono ulteriori verifiche.",
+  "Quale elemento distingue un incarico amministrativo da una quota?",
+  "La funzione di gestione rispetto alla partecipazione al capitale",
+  "Il colore dello statuto",
+  "La sede del fornitore",
+  "Il numero delle fatture",
+  "Sono posizioni giuridiche differenti."
+ ],
+ [
+  "Partecipazione",
+  "Nella s.r.l. quota e diritti particolari possono avere caratteristiche modellate dall’atto costitutivo. Si distinguono diritti patrimoniali, amministrativi e diritti attribuiti personalmente a specifici soci. In caso di comunione, l’esercizio dei diritti richiede le forme previste. Prima di trasferire una quota si valuta se i diritti particolari sono trasferibili o legati alla persona.",
+  "Quale diritto è tipicamente patrimoniale?",
+  "Partecipazione agli utili secondo regole applicabili",
+  "Nomina del presidente dell’assemblea",
+  "Voto sulla modifica statutaria",
+  "Richiesta di convocazione in ogni caso",
+  "Riguarda il risultato economico spettante al socio."
+ ],
+ [
+  "Potere",
+  "La rappresentanza attribuisce effetto giuridico esterno agli atti compiuti in nome della società. La competenza gestoria indica chi può decidere internamente. Violazioni di limiti interni possono fondare responsabilità anche quando il terzo è protetto dalla disciplina di opponibilità. Per risolvere un caso si distinguono tipo sociale, limiti, pubblicità e condotta del terzo.",
+  "Quale domanda riguarda l’efficacia esterna?",
+  "Se il contratto concluso dal rappresentante vincola la società",
+  "Chi ha redatto il budget interno",
+  "Quanti prodotti sono in magazzino",
+  "Quale colore ha il logo",
+  "La rappresentanza riguarda effetti verso terzi."
+ ],
+ [
+  "Profili",
+  "La s.n.c. presenta autonomia patrimoniale con responsabilità dei soci secondo il regime del tipo. La regolarità dell’iscrizione può incidere sulle tutele di creditori sociali e particolari. Si distinguono patrimonio della società, patrimonio personale dei soci, debito sociale e debito particolare. Un creditore personale del socio non coincide necessariamente con un creditore dell’ente.",
+  "Quale distinzione è preliminare nell’esame di una pretesa del creditore?",
+  "Debito della società o debito personale del socio",
+  "Fattura cartacea o elettronica",
+  "Sede in città o periferia",
+  "Numero di prodotti",
+  "Il regime cambia a seconda di chi ha assunto l’obbligazione."
+ ],
+ [
+  "RappoParte",
+  "Il controllo societario può fondarsi sui voti o sull’influenza dominante secondo art. 2359. Il collegamento indica influenza notevole. Direzione e coordinamento riguardano il fenomeno di governo del gruppo e producono specifici obblighi e responsabilità. Ogni società conserva un proprio patrimonio e rapporti giuridici, e la tutela valuta l’interesse e il danno secondo il regime applicabile.",
+  "Quale evento unifica soggetti giuridici secondo propria disciplina, diversamente dal semplice controllo?",
+  "Fusione",
+  "Collegamento",
+  "Partecipazione minoritaria isolata",
+  "Nomina di un consulente",
+  "La fusione è l’operazione societaria che unifica nei termini previsti."
+ ],
+ [
+  "ReceEscluSoci",
+  "Recesso e esclusione interrompono il rapporto partecipativo mediante presupposti e procedimenti specifici. Nel recesso il socio esercita un diritto nelle cause previste; nell’esclusione rilevano clausole e giusta causa secondo il regime del tipo. Si distingue momento di efficacia dal procedimento di rimborso. La valutazione economica non si riduce necessariamente al valore nominale della quota.",
+  "Perché valore nominale e valore di liquidazione della quota possono differire?",
+  "Il valore economico dipende dalla situazione patrimoniale e dai criteri applicabili",
+  "Coincidono sempre per legge",
+  "Il valore nominale rappresenta sempre il mercato",
+  "La quota non ha mai valore",
+  "Il capitale nominale non misura automaticamente il valore economico corrente."
+ ],
+ [
+  "ResAmmCreSocTerSoc",
+  "La responsabilità verso creditori sociali riguarda presupposti specifici connessi alla conservazione dell’integrità patrimoniale. L’azione individuale del socio o terzo richiede un danno diretto, diverso dal solo riflesso della perdita sociale. In ogni azione si individuano soggetto leso, dovere pertinente, danno, causalità e legittimazione. I regimi vanno controllati alla data rilevante.",
+  "Una frode causa solo una perdita della società e riduce indirettamente il valore di tutte le quote. Quale distinzione conta?",
+  "Danno sociale rispetto a danno diretto del singolo socio",
+  "Solo il numero delle quote",
+  "Solo il nome del dirigente",
+  "Solo il prezzo della quota iniziale",
+  "Il riflesso economico della perdita non coincide automaticamente con danno diretto."
+ ],
+ [
+  "ResponsabilitAmministratoriSociet",
+  "Gli amministratori devono adempiere ai doveri imposti dalla legge e dall’atto con diligenza appropriata alla funzione. Il giudizio su una scelta gestionale considera le informazioni, i rischi e il procedimento, non soltanto il risultato a posteriori. L’azione sociale mira alla reintegrazione del patrimonio della società. Le condizioni di azioni promosse da soci e minoranze si valutano secondo testo vigente.",
+  "Un investimento perde valore nonostante istruttoria diligente. Il solo risultato negativo prova responsabilità?",
+  "No, occorre valutare violazione e causalità",
+  "Sì sempre",
+  "Sì, se l’impresa usa software",
+  "Sì, perché ogni rischio è vietato",
+  "Il danno economico non dimostra da solo inadempimento dei doveri."
+ ],
+ [
+  "RiduCapSoc",
+  "La riduzione reale può comportare rimborso o liberazione da versamenti, con tutele creditorie. La riduzione per perdite adegua capitale al netto ridotto e non genera nuovo denaro. Gli utili distribuibili vanno distinti da riserve indisponibili e perdite pregresse. Prima di distribuire risorse si verifica la situazione patrimoniale e la procedura applicabile.",
+  "Un capitale di 100 è ridotto a 80 per una perdita già contabilizzata. Quale incasso porta ai soci questa riduzione da sola?",
+  "0",
+  "20",
+  "80",
+  "100",
+  "Non è un rimborso reale, è adeguamento contabile."
+ ],
+ [
+  "RuoColSin",
+  "Il collegio sindacale vigila sul rispetto delle regole, sulla corretta amministrazione e sugli assetti organizzativi nei limiti previsti. Non sostituisce ordinariamente gli amministratori nelle scelte di gestione. La revisione legale, quando separata, riguarda contabilità e bilancio. I doveri di segnalazione e intervento si valutano secondo le norme applicabili.",
+  "Quale attività è più coerente con la vigilanza?",
+  "Controllare l’adeguatezza degli assetti organizzativi",
+  "Fissare quotidianamente prezzi e listini",
+  "Sostituire tutti i responsabili commerciali",
+  "Sottoscrivere ogni ordine di acquisto",
+  "Il collegio verifica organizzazione e correttezza, non prende tutte le scelte operative."
+ ],
+ [
+  "ScioSocie",
+  "Una causa di scioglimento deve essere accertata e pubblicizzata secondo disciplina. Segue la fase di liquidazione, nella quale assumono rilevanza conservazione del patrimonio e regolazione dei rapporti. La cancellazione è distinta da scioglimento e liquidazione. L’eventuale prosecuzione di attività deve servire alle finalità della fase e rispettare poteri e responsabilità applicabili.",
+  "Quale obiettivo prevale dopo lo scioglimento nella gestione conservativa?",
+  "Preservare integrità e valore del patrimonio",
+  "Espandere senza limiti l’attività",
+  "Distribuire subito tutto l’attivo",
+  "Sopprimere il registro delle imprese",
+  "La finalità muta verso conservazione e liquidazione."
+ ],
+ [
+  "Segni (1)",
+  "Il libro giornale documenta cronologicamente le operazioni, il libro degli inventari rappresenta periodicamente patrimonio e valutazioni. Scritture ordinate permettono ricostruzione dei rapporti e controllo della gestione. Obblighi e modalità di conservazione dipendono dalla disciplina applicabile al soggetto e agli strumenti digitali. Giornale e inventario rispondono a domande diverse: successione degli eventi e consistenza patrimoniale.",
+  "Quale documento mira principalmente a rappresentare consistenza e valutazione del patrimonio?",
+  "Libro degli inventari",
+  "Sola lista cronologica delle email",
+  "Marchio registrato",
+  "Verbale di assunzione",
+  "L’inventario descrive elementi patrimoniali e valutazioni."
+ ],
+ [
+  "Segni",
+  "La ditta è il nome commerciale dell’imprenditore, l’insegna distingue l’esercizio e il marchio distingue prodotti/servizi. Il rischio di confusione presuppone valutazione dei segni e dei beni o servizi pertinenti. La registrazione attribuisce tutele secondo requisiti e territorio, mentre uso e circolazione seguono norme specifiche. Il marchio di forma richiede attenzione ai requisiti distintivi e alle esclusioni.",
+  "Quale segno identifica tipicamente il locale in cui si esercita l’attività?",
+  "Insegna",
+  "Libro giornale",
+  "Capitale sociale",
+  "Obbligazione",
+  "L’insegna distingue il luogo di esercizio."
+ ],
+ [
+  "SisAmmConAlt",
+  "Nel modello dualistico il consiglio di gestione e quello di sorveglianza svolgono compiti distinti; nel monistico il comitato per il controllo sulla gestione opera all’interno del consiglio. Il modello tradizionale distingue organo amministrativo e collegio sindacale. Per ciascun modello si identificano nomine, competenze, flussi e responsabilità secondo legge e statuto.",
+  "In quale modello il comitato di controllo opera nell’ambito del consiglio di amministrazione?",
+  "Monistico",
+  "Dualistico",
+  "Società semplice",
+  "S.n.c. con amministrazione disgiuntiva",
+  "È il tratto organizzativo del sistema monistico."
+ ],
+ [
+  "Soc_Prin_Gen",
+  "Il tipo societario definisce organizzazione, partecipazione e responsabilità. Scopo e oggetto sono distinti: l’oggetto descrive l’attività, lo scopo il fine perseguito. Il patrimonio deriva da conferimenti e successive operazioni, mentre il capitale è cifra prevista. Un confronto tra società di persone e capitali deve includere autonomia patrimoniale e ruolo delle persone nella gestione.",
+  "Quale elemento distingue tipi con diversa disciplina della responsabilità?",
+  "Il regime delle obbligazioni e dei patrimoni",
+  "Il solo numero di siti web",
+  "La sola sede fisica",
+  "Il solo codice di magazzino",
+  "La scelta del tipo determina anche come rispondono ente e soci."
+ ],
+ [
+  "Soc_Sem",
+  "La società semplice si presta a attività non commerciali e rimane un modello di riferimento per varie regole delle società di persone. Il contratto disciplina conferimenti e amministrazione. La responsabilità dei soci verso terzi va letta considerando chi ha agito e condizioni di opponibilità delle limitazioni. La divisione di utili e perdite dipende da accordi e regole suppletive.",
+  "Quale elemento è essenziale per ricostruire il rapporto fra soci?",
+  "Contratto sociale e regole applicabili al tipo",
+  "Solo l’elenco dei clienti",
+  "Solo la targa del veicolo",
+  "Il colore dell’insegna",
+  "Il contratto definisce apporti, gestione e rapporti reciproci."
+ ],
+ [
+  "SocAccSem",
+  "La s.a.s. distingue accomandatari e accomandanti. L’amministrazione compete agli accomandatari, che rispondono secondo la disciplina delle società di persone, mentre gli accomandanti hanno responsabilità normalmente circoscritta al conferimento. L’ingerenza gestoria può produrre conseguenze previste dalla legge; occorre distinguere attività ammesse di controllo e atti di amministrazione.",
+  "Quale categoria svolge gestione tipica e assume responsabilità secondo il regime dell’accomandatario?",
+  "Accomandatari",
+  "Accomandanti indistintamente",
+  "Fornitori",
+  "Clienti",
+  "La distinzione tra categorie è strutturale."
+ ],
+ [
+  "SocPerAzi",
+  "La s.p.a. articola partecipazione in azioni e separa patrimonio sociale da quello dei soci secondo la disciplina. Può adottare modelli di gestione e controllo diversi. Nelle società che ricorrono al mercato del capitale di rischio operano anche regole speciali a tutela del mercato e investitori. L’azionista esercita diritti della categoria ma non ha per ciò solo potere gestorio.",
+  "Quale elemento rappresenta la partecipazione nella s.p.a.?",
+  "Azione",
+  "Obbligazione ordinaria",
+  "Fattura di vendita",
+  "Registro IVA",
+  "L’azione è unità della partecipazione al capitale."
+ ],
+ [
+  "Svolgimento",
+  "Il procedimento assembleare richiede verifica della legittimazione, regolare svolgimento e verbalizzazione. Intervento e voto non sono identici e si esaminano anche rappresentanza e delega. Per conflitto d’interessi si valutano il voto rilevante e il potenziale pregiudizio secondo la disciplina. Un verbale deve consentire la ricostruzione dei passaggi e risultati significativi.",
+  "Quale funzione svolge una delega assembleare?",
+  "Consentire rappresentanza nei termini previsti",
+  "Trasferire automaticamente proprietà delle azioni",
+  "Attribuire gestione quotidiana della società",
+  "Estinguere il diritto di voto per tutti",
+  "Riguarda la partecipazione tramite un rappresentante."
+ ],
+ [
+  "Trasferimento",
+  "Il trasferimento di quota passa attraverso accordo, forma ed effetti societari secondo la disciplina. Clausole statutarie possono porre limiti, come prelazione e gradimento. Si distinguono efficacia fra parti e opponibilità alla società o ai terzi. Eventuali obblighi di conferimento non ancora eseguiti richiedono verifica di responsabilità specifiche dell’alienante e dell’acquirente.",
+  "Quale clausola richiede approvazione del trasferimento secondo condizioni previste?",
+  "Gradimento",
+  "Ristorno mutualistico",
+  "Revisione legale",
+  "Aumento nominale",
+  "Il gradimento riguarda l’accettazione dell’acquirente o dell’operazione."
+ ]
+]){
+    const source=stem.replace(' (1)','')+'_Mercatorum'+(stem.endsWith(' (1)')?' (1)':'')+'.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+'\n\nCaso ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'law-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
