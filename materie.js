@@ -7427,3 +7427,510 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'sdc-deep-'+stem,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Fondamenti di automatica';
+  for(const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "RapSta",
+  "Per un modello LTI si distinguono x stato, u ingresso e y uscita. A è n×n, B n×m, C p×n, D p×m. Le condizioni iniziali determinano la parte libera, l’ingresso quella forzata; il modello può avere più stati di quanti siano necessari per rappresentare il trasferimento. Le dimensioni delle matrici sono un controllo immediato per evitare prodotti impossibili.",
+  "ẋ=Ax+Bu; y=Cx+Du",
+  "Con 4 stati e 2 uscite, quale dimensione ha C?",
+  "2×4",
+  "4×2",
+  "4×4",
+  "2×2",
+  "C mappa lo spazio degli stati nelle uscite."
+ ],
+ [
+  "LinSis",
+  "Per un sistema non lineare si identifica prima una coppia di equilibrio (xₑ,uₑ) soddisfacendo f=0. Si introducono scostamenti e si approssima con i Jacobiani di f e h rispetto a stato e ingresso. Il modello lineare descrive variazioni locali e può essere inadeguato lontano dal punto operativo. La stabilità locale si deduce dal Jacobiano nei casi iperbolici.",
+  "A=∂f/∂x; B=∂f/∂u all’equilibrio",
+  "Per ẋ=−x³+2u intorno a x=1,u=0,5 quale A?",
+  "−3",
+  "3",
+  "−1",
+  "2",
+  "La derivata −3x² vale −3."
+ ],
+ [
+  "FunzioneTrasferimento",
+  "Il trasferimento G(s) è il rapporto uscita-ingresso con condizioni iniziali nulle. Per modelli LTI di stato è C(sI−A)⁻¹B+D. Il grado relativo indica quanta attenuazione asintotica si introduce; poli e zeri vanno ricavati dopo riduzioni algebriche, ma cancellazioni possono nascondere instabilità interne. Il valore in s=0 descrive guadagno statico se finito e applicabile.",
+  "G(s)=C(sI−A)⁻¹B+D",
+  "Con A=−4,B=2,C=3,D=0, quale trasferimento?",
+  "6/(s+4)",
+  "6/(s−4)",
+  "2/(s+3)",
+  "3s/(s+4)",
+  "Il denominatore è s−A e il numeratore BC."
+ ],
+ [
+  "RisSca",
+  "Per un primo ordine stabile K/(τs+1) il gradino unitario porta l’uscita a K. Il tempo di assestamento al 2% è circa 4τ; per un secondo ordine standard lo smorzamento modifica la sovraelongazione e la parte reale dei poli controlla il decadimento. Zeri e ritardi possono invalidare stime basate sul solo modello di ordine basso.",
+  "y(t)=K(1−e^(−t/τ))",
+  "Con K=3, τ=2 s quale valore finale per gradino unitario?",
+  "3",
+  "2",
+  "0",
+  "6",
+  "L’esponenziale si annulla nel limite."
+ ],
+ [
+  "DiaBode",
+  "Per costruire la curva asintotica si fattorizza il trasferimento e si individua il guadagno iniziale. Poli e zeri semplici cambiano pendenza di ±20 dB/dec oltre la rispettiva spezzata. Una coppia complessa contribuisce ±40 dB/dec e può avere risonanza. Il modulo in dB è 20 log del modulo, non 10, perché si tratta di rapporto di ampiezze.",
+  "M dB=20log₁₀abs(G)",
+  "Un modulo di 0,1 equivale a?",
+  "−20 dB",
+  "−10 dB",
+  "+20 dB",
+  "0 dB",
+  "log₁₀(0,1)=−1."
+ ],
+ [
+  "ConRet",
+  "La funzione d’anello L=GH determina il denominatore 1+L nella retroazione negativa. T e S descrivono percorsi differenti; S è piccola a basso ω con elevato guadagno, mentre T tende a uno. La robustezza dipende da margini, ritardi e incertezze. Un segno errato nel nodo somma può cambiare completamente stabilità.",
+  "S=1/(1+L)",
+  "Per L(0)=3, quale sensibilità statica?",
+  "0,25",
+  "0,75",
+  "3",
+  "4",
+  "1/(1+3)=0,25."
+ ],
+ [
+  "ProRag",
+  "La matrice di Kalman raccoglie B, AB e potenze successive fino a n−1. Il rango dà la dimensione dello spazio raggiungibile. La forma canonica di raggiungibilità isola i modi che l’ingresso può eccitare; un modo non raggiungibile instabile impedisce la stabilizzazione completa attraverso la sola retroazione. Per sistemi multi-ingresso la concatenazione contiene blocchi, non solo singole colonne.",
+  "R=[B,AB,…,Aⁿ⁻¹B]",
+  "Per A=diag(1,2), B=(1,0)ᵀ, quale rango di R?",
+  "1",
+  "2",
+  "0",
+  "3",
+  "Entrambe le colonne sono multiple della prima direzione."
+ ],
+ [
+  "ProOss",
+  "L’osservabilità richiede poter distinguere stati iniziali mediante uscita nota nel tempo e ingresso noto. Si costruisce la matrice con C, CA e potenze successive. Il rango pieno rende identificabile l’intero stato nel modello ideale. Rilevabilità è una condizione più debole: i modi inosservabili devono risultare stabili per consentire osservazione asintotica.",
+  "O=[C;CA;…;CAⁿ⁻¹]",
+  "A=diag(−1,2), C=(1,0). Il modo 2 è quale?",
+  "Inosservabile e instabile",
+  "Osservabile e stabile",
+  "Raggiungibile certamente",
+  "Nullo",
+  "La seconda componente non influenza l’uscita e cresce."
+ ],
+ [
+  "Antitrasformata",
+  "Si scompone il trasferimento razionale in fratti semplici, trattando separatamente poli semplici e ripetuti. Per un polo di ordine k compare un fattore t^(k−1)/(k−1)! moltiplicato per l’esponenziale. Coppie coniugate producono combinazioni di seno e coseno reali. Termini polinomiali in s corrispondono a distribuzioni impulsive, da trattare quando necessario.",
+  "ℒ⁻¹{1/(s+a)²}=t e^(−at)u(t)",
+  "Quale antitrasformata ha 2/(s+3)²?",
+  "2t e^(−3t)u(t)",
+  "2e^(−3t)u(t)",
+  "t²e^(−3t)",
+  "2e^(3t)u(t)",
+  "Il polo doppio introduce un fattore t."
+ ],
+ [
+  "ArcComSisCon",
+  "La struttura in anello aperto non usa misura per correggere errori; quella chiusa confronta l’uscita prevista con il riferimento. Il feedforward anticipa un effetto sulla base del modello o di disturbi misurati, mentre il feedback reagisce a scostamenti. Combinare entrambi può migliorare prestazioni. Sensori e attuatori introducono rumore, limiti e dinamiche.",
+  " ",
+  "Quale azione usa un disturbo misurato prima che alteri l’uscita?",
+  "Feedforward",
+  "Solo feedback dell’errore dopo l’effetto",
+  "Solo logging",
+  "Saturazione",
+  "Compensa anticipatamente attraverso il modello."
+ ],
+ [
+  "AssAuto",
+  "Con piena raggiungibilità si possono collocare i poli del modello lineare mediante K. L’assegnazione riguarda A−BK e non i poli del sistema aperto. In un sistema reale i poli complessi devono comparire in coppie coniugate. Una scelta molto rapida può richiedere grande sforzo, sensibilità al rumore e tensioni oltre i limiti dell’attuatore.",
+  "A chiusa=A−BK",
+  "A=4,B=2, K=3. Quale autovalore chiuso?",
+  "−2",
+  "2",
+  "10",
+  "−6",
+  "4−2×3=−2."
+ ],
+ [
+  "ConAneApeChi",
+  "Il controllo aperto dipende dall’accuratezza del modello e non corregge variazioni non misurate. Il feedback può ridurre sensibilità a disturbi e variazioni dell’impianto ma introduce rischi di instabilità se il guadagno e la fase sono sfavorevoli. Si confrontano trasferimenti dal riferimento e dai disturbi, non soltanto l’uscita in una condizione nominale.",
+  "T=G/(1+GH)",
+  "Quale prezzo può introdurre il feedback mal progettato?",
+  "Instabilità dell’anello chiuso",
+  "Eliminazione garantita di ogni disturbo",
+  "Scomparsa dell’attuatore",
+  "Rumore sempre esattamente nullo",
+  "Il denominatore del ciclo può avere poli instabili."
+ ],
+ [
+  "CriBodMarg",
+  "Nel caso di anello aperto stabile e attraversamenti semplici, margine di fase e guadagno misurano distanza da condizioni critiche. Occorre controllare tutti gli attraversamenti e la validità dei criteri. Il margine di guadagno in dB è il negativo del modulo in dB alla fase −180° per il caso usuale. Un ritardo puro riduce la fase senza alterare il modulo.",
+  "MG dB=−20log₁₀abs(L(jω a −180°))",
+  "Alla fase −180° il modulo è 0,5. Quale margine di guadagno lineare?",
+  "2",
+  "0,5",
+  "−2",
+  "1",
+  "Il reciproco di 0,5 è 2."
+ ],
+ [
+  "CriNyq",
+  "Il criterio conta gli avvolgimenti del punto critico in relazione a numero di poli instabili aperti e zeri del denominatore chiuso. L’orientazione scelta per il contorno definisce il segno da usare. Se L non ha poli nel semipiano destro e non ha singolarità sul contorno, assenza di avvolgimenti del punto −1 implica zero poli chiusi instabili, purché non si attraversi il punto critico.",
+  " ",
+  "Con L stabile e curva Nyquist che non avvolge né attraversa −1, quale conclusione standard?",
+  "Anello chiuso stabile",
+  "Anello chiuso sempre instabile",
+  "Un polo chiuso necessariamente a zero",
+  "Il guadagno è nullo",
+  "Non vi sono poli instabili aperti da compensare mediante avvolgimenti."
+ ],
+ [
+  "CriteStabi",
+  "Un polinomio caratteristico di ordine due monico è Hurwitz se entrambi i coefficienti restanti sono positivi. Per ordini superiori tale condizione è necessaria ma non sufficiente; la tabella di Routh conta i cambi di segno nella prima colonna evitando la soluzione esplicita di tutte le radici. I casi speciali di zeri in colonna o righe nulle richiedono trattamento separato.",
+  "s³+a₁s²+a₂s+a₃ Hurwitz se aᵢ>0 e a₁a₂>a₃",
+  "Quale cubico è Hurwitz?",
+  "s³+3s²+2s+1",
+  "s³+s²+s+2",
+  "s³−s²+2s+1",
+  "s³+s²+1",
+  "3×2>1 e tutti i coefficienti sono positivi."
+ ],
+ [
+  "DiaPol",
+  "Si calcola G(jω) separando parte reale e immaginaria o usando contributi polari. Per un primo ordine con K>0, la traiettoria positiva parte da K sull’asse reale e tende all’origine nel quadrante inferiore. Le frequenze negative hanno simmetria coniugata nei sistemi reali. Il diagramma polare non è automaticamente il contorno completo di Nyquist se ci sono poli sull’asse.",
+  " ",
+  "Per G=2/(1+jω), quale punto a ω=1?",
+  "1−j",
+  "1+j",
+  "2−j",
+  "2+j",
+  "2/(1+j)=1−j."
+ ],
+ [
+  "EseDia",
+  "Per diagrammi di Bode si separano guadagno, poli e zeri all’origine e fattori con frequenze di spezzata. Il punto di attraversamento in ampiezza dipende dalla somma dei moduli in dB. Le approssimazioni asintotiche sono meno accurate vicino alle spezzate; nella verifica dei margini conviene usare il valore esatto.",
+  " ",
+  "Alla frequenza di spezzata di un polo semplice, quanto vale il suo contributo in dB rispetto a quello in continua?",
+  "Circa −3 dB",
+  "−20 dB",
+  "0 dB",
+  "+3 dB",
+  "Il modulo è 1/√2, pari a circa −3,01 dB."
+ ],
+ [
+  "EseEspMat",
+  "L’esponenziale di matrice è definito mediante serie di potenze. Se A è diagonalizzabile, e^(At)=V diag(e^(λᵢt))V⁻¹. Per un blocco di Jordan λI+N con N nilpotente, l’esponenziale combina e^(λt) e un polinomio finito in tN. La matrice fondamentale soddisfa e^(A0)=I ed è soluzione di Ẋ=AX.",
+  "e^(A0)=I",
+  "Se A²=0, quale esponenziale e^(At)?",
+  "I+At",
+  "At",
+  "I+A²t²",
+  "0",
+  "Le potenze di ordine due e superiori si annullano."
+ ],
+ [
+  "EserSulCal",
+  "Il trasferimento può essere ricavato da un’equazione, da uno schema a blocchi o da una rappresentazione di stato. Si controlla il grado relativo, il guadagno in continua e la posizione dei poli. La riduzione algebrica non deve cancellare termini senza considerare condizioni iniziali o dinamica interna. Per un ingresso impulsivo, la risposta è l’antitrasformata di G.",
+  " ",
+  "Per 3ẏ+6y=9u, quale G?",
+  "3/(s+2)",
+  "9/(s+6)",
+  "3s/(s+2)",
+  "2/(s+3)",
+  "Dividendo numeratore e denominatore per 3 si ottiene 3/(s+2)."
+ ],
+ [
+  "EvoEqu",
+  "Un equilibrio può dipendere dal riferimento o ingresso costante. Nei sistemi lineari x* si ricava da Ax*+Bu*=0. Se A è invertibile, x*=−A⁻¹Bu*. Nei sistemi non lineari possono esistere equilibri multipli, con stabilità differenti. La natura del moto vicino a ciascuno si analizza localmente e non si assume uguale per tutti.",
+  "Ax*+Bu*=0",
+  "Con ẋ=−2x+6u, u=1, quale equilibrio?",
+  "3",
+  "6",
+  "−3",
+  "2",
+  "−2x+6=0."
+ ],
+ [
+  "IntSisCon",
+  "Il progetto di controllo definisce variabili di interesse, misura, attuatore e requisiti quantitativi. L’attuatore ha limiti di ampiezza e velocità; il sensore introduce rumore e ritardo. I disturbi sul processo sono diversi dal rumore introdotto nella misura. La modellazione delle interfacce permette di valutare il comando oltre all’uscita.",
+  " ",
+  "Quale elemento riceve tipicamente il comando e lo converte in azione sull’impianto?",
+  "Attuatore",
+  "Riferimento",
+  "Sensore",
+  "Errore",
+  "È il blocco che applica l’intervento fisico."
+ ],
+ [
+  "IntSisDin",
+  "I sistemi statici mappano l’ingresso corrente in uscita, mentre quelli dinamici dipendono da una memoria interna. Stato, ingresso e legge evolutiva permettono di predire il futuro. Una variabile misurata non deve coincidere con tutto lo stato. Modelli continui usano derivate, discreti usano transizioni per campioni.",
+  " ",
+  "Quale esempio richiede un modello dinamico?",
+  "Temperatura di un forno che evolve nel tempo dopo variazione di potenza",
+  "Somma istantanea ideale di due numeri",
+  "Conversione statica esatta da euro a centesimi",
+  "Una moltiplicazione ideale senza memoria",
+  "La temperatura accumula energia e dipende dallo stato precedente."
+ ],
+ [
+  "MarStaEs",
+  "Il margine di fase rappresenta una riserva rispetto alla fase critica. Un ritardo τ aggiunge −ωτ radianti e può consumare questa riserva all’attraversamento. Margine localmente elevato non sostituisce la verifica completa di Nyquist nei casi con più attraversamenti o poli instabili aperti. Il progetto deve considerare anche incertezza sul guadagno e dinamiche non modellate.",
+  "τ≈MF rad/ωc per caso standard",
+  "Con MF=0,6 rad e ωc=3 rad/s, quale ritardo consuma il margine?",
+  "0,2 s",
+  "1,8 s",
+  "5 s",
+  "0,6 s",
+  "0,6/3=0,2."
+ ],
+ [
+  "OssStato",
+  "L’osservatore combina simulazione interna e correzione tramite residuo. Con modello perfetto ed ingresso noto, sottraendo le equazioni si elimina Bu e l’errore evolve con A−LC. La scelta dei poli può accelerare la stima ma amplificare rumore. Quando alcuni modi non sono osservabili, la rilevabilità consente comunque stima convergente se quei modi sono stabili.",
+  "ė=(A−LC)e",
+  "Con A=3,C=1, quale L produce polo −2?",
+  "5",
+  "1",
+  "−5",
+  "3",
+  "3−L=−2."
+ ],
+ [
+  "PreDinSis",
+  "Le specifiche dinamiche distinguono tempo di salita, tempo di picco, sovraelongazione e tempo di assestamento. Per sistemi di secondo ordine standard, la posizione dei poli definisce rapidità e smorzamento. Zeri possono introdurre sovraelongazioni o iniziali risposte inverse anche a poli invariati. Una verifica completa valuta sia risposta nominale sia disturbi.",
+  " ",
+  "In una risposta che entra nella fascia del 2% a 1 s, esce a 2 s e resta dentro dopo 5 s, quale assestamento?",
+  "5 s",
+  "1 s",
+  "2 s",
+  "0 s",
+  "Conta l’ultimo ingresso nella fascia stabile."
+ ],
+ [
+  "PreSisRet",
+  "In retroazione unitaria negativa S=1/(1+L) descrive errore al riferimento e alcuni percorsi di disturbo, mentre T=L/(1+L) descrive l’inseguimento e il passaggio del rumore di misura con segno appropriato. La somma S+T=1 impone un compromesso fra attenuazione e amplificazione. Si cerca alto guadagno in bassa frequenza e attenuazione in alta frequenza secondo il problema.",
+  "S+T=1",
+  "Se T=0,9 in continua, quale S in continua?",
+  "0,1",
+  "0,9",
+  "1,9",
+  "−0,9",
+  "Si sottrae T da 1."
+ ],
+ [
+  "PreStaSis",
+  "Il tipo del sistema dipende dal numero di integratori nella funzione d’anello. Nel modello standard con retroazione unitaria stabile, un sistema di tipo zero ha errore finito al gradino, tipo uno può annullarlo. Per una rampa serve una proprietà di tipo superiore o opportuno modello interno. Il teorema del valore finale va usato soltanto quando il limite è garantito.",
+  "e∞=lim per s→0 sE(s)",
+  "Con L(0)=99, errore statico per gradino unitario stabile?",
+  "0,01",
+  "0,99",
+  "99",
+  "0,1",
+  "1/(1+99)=0,01."
+ ],
+ [
+  "ProCon",
+  "La controllabilità a zero riguarda la possibilità di portare uno stato iniziale a zero in tempo finito. Per LTI continui a dimensione finita coincide con raggiungibilità completa. Il test di Kalman usa il rango. La stabilizzabilità richiede soltanto che i modi non controllabili siano stabili. Un modo instabile non controllabile non può essere stabilizzato via feedback dello stato.",
+  " ",
+  "Un modo instabile non raggiungibile può essere stabilizzato tramite u=−Kx?",
+  "No, quel modo non è modificabile dall’ingresso",
+  "Sì, per qualunque K",
+  "Solo ponendo K=0",
+  "Sempre mediante feedforward costante",
+  "La retroazione non influenza la dinamica in quella direzione."
+ ],
+ [
+  "RegolaPIDEsempi",
+  "Per studiare il comportamento di un PID si variano separatamente i guadagni e si osservano comando e uscita. Un incremento di Kp può ridurre l’errore ma peggiorare margini. Ki può annullare errore statico ma introdurre windup. Kd può migliorare smorzamento ma reagisce al rumore. Quando cambia il riferimento, una derivata della misura anziché dell’errore può evitare picchi dovuti al gradino di riferimento.",
+  " ",
+  "Quale modifica riduce il derivative kick causato da un gradino di riferimento?",
+  "Derivare la misura invece dell’errore nella componente D",
+  "Aumentare Kd senza filtro",
+  "Misurare meno accuratamente sempre",
+  "Aumentare contemporaneamente tutti i guadagni",
+  "Il riferimento discontinuo non entra direttamente nella derivata."
+ ],
+ [
+  "RegPID",
+  "Il PID ideale può essere espresso in forma parallela o parametrizzato mediante Kp, Ti e Td. Nel secondo caso Ki=Kp/Ti e Kd=KpTd. Il derivativo reale usa spesso un polo di filtro per limitarne il guadagno ad alta frequenza. L’implementazione digitale discretizza integrale e derivata con un periodo di campionamento appropriato.",
+  "Ki=Kp/Ti, Kd=KpTd",
+  "Con Kp=4, Ti=2 s, quale Ki nella forma parallela?",
+  "2",
+  "8",
+  "4",
+  "0,5",
+  "4/2=2."
+ ],
+ [
+  "RetiBiochimicheESempi",
+  "Per una reazione del primo ordine A→B, la concentrazione A decresce esponenzialmente se volume costante e tasso proporzionale ad A. B aumenta dello stesso ammontare nel sistema chiuso con stechiometria unitaria. Reazioni reversibili possono tendere a equilibrio non nullo delle concentrazioni. I parametri cinetici e le condizioni del sistema determinano la rapidità.",
+  "A(t)=A₀e^(−kt)",
+  "Con A₀=8 e kt=ln2, quanto resta di A?",
+  "4",
+  "8",
+  "2",
+  "0",
+  "exp(−ln2)=1/2."
+ ],
+ [
+  "RetiBiochimiche",
+  "La matrice stechiometrica S ha una colonna per reazione e una riga per specie. Il vettore v raccoglie le velocità cinetiche, spesso funzioni non lineari delle concentrazioni. I vincoli di conservazione sono combinazioni dei filari di S che annullano tutti i flussi. Il modello va controllato per non negatività e coerenza delle unità.",
+  "ẋ=S v(x)",
+  "Per reazione A+B→C, quale colonna per [A,B,C]?",
+  " (−1,−1,+1)",
+  "(+1,+1,−1)",
+  "(−1,+1,+1)",
+  "(0,0,1)",
+  "Si consumano A e B e si produce C."
+ ],
+ [
+  "RisFre",
+  "L’uscita sinusoidale a regime di un LTI stabile conserva la pulsazione e modifica ampiezza e fase. Per G(jω) complesso, il modulo è la norma e la fase l’argomento. Per più sinusoidi si applica sovrapposizione. La risposta in frequenza descrive il regime, mentre il transitorio è legato ai modi interni stabili.",
+  "y(t)=A abs(G(jω)) cos(ωt+arg G)",
+  "Ingresso di ampiezza 2, G(jω)=3∠−45°. Ampiezza uscita?",
+  "6",
+  "3",
+  "2",
+  "−6",
+  "Il modulo moltiplica l’ampiezza per 3."
+ ],
+ [
+  "SchemiBlocchi",
+  "Per una rete con retroazione si scrivono le equazioni al nodo e si risolve l’uscita in funzione dell’ingresso. In retroazione positiva il denominatore è 1−GH, salvo la convenzione di segno del disegno. I punti di somma e prelievo possono essere spostati solo compensando il cambiamento del percorso. Lo schema permette di distinguere ingresso, disturbi e segnali interni.",
+  "T=G/(1−GH) per retroazione positiva",
+  "G=2,H=0,2 in retroazione positiva. Valore algebrico T?",
+  "10/3",
+  "10/7",
+  "2",
+  "0,4",
+  "2/(1−0,4)=2/0,6."
+ ],
+ [
+  "ScoKal",
+  "Una realizzazione può contenere quattro sottospazi, a seconda di raggiungibilità e osservabilità. La parte minima è raggiungibile e osservabile. Eliminare modi invisibili non è sufficiente per giudicare stabilità interna del sistema fisico. La dimensione minima del trasferimento coincide con grado di McMillan nel caso razionale, ma non sempre con l’ordine della descrizione originaria.",
+  " ",
+  "Quale modo non può comparire nel trasferimento a stato iniziale nullo?",
+  "Un modo inosservabile",
+  "Ogni modo raggiungibile e osservabile",
+  "Ogni polo stabile",
+  "Qualsiasi zero",
+  "L’uscita non è sensibile al modo inosservabile."
+ ],
+ [
+  "ScoRag",
+  "Lo spazio raggiungibile è invariato sotto A e contiene l’immagine di B. Una base adattata porta la matrice in forma triangolare e B in forma con componenti nulle nella parte non raggiungibile. L’ingresso modifica soltanto la parte raggiungibile da stato nullo. La stabilità dei modi irraggiungibili è condizione rilevante per stabilizzabilità.",
+  " ",
+  "Quale condizione serve per poter stabilizzare un sistema con modi irraggiungibili?",
+  "Che i modi irraggiungibili siano già stabili",
+  "Che siano tutti instabili",
+  "Che B sia necessariamente quadrata",
+  "Che C=0",
+  "La retroazione non può spostare quei poli."
+ ],
+ [
+  "SerieTrasfo",
+  "La serie di Fourier scompone segnali periodici in armoniche discrete; la trasformata di Fourier tratta segnali aperiodici con frequenza continua. Laplace introduce s=σ+jω ed estende la rappresentazione a transitori che richiedono convergenza con smorzamento. La trasformata di Laplace unilaterale fa comparire le condizioni iniziali nella derivazione.",
+  " ",
+  "Quale trasformata è particolarmente adatta a gestire condizioni iniziali di un’equazione differenziale causale?",
+  "Laplace unilaterale",
+  "Sola media temporale",
+  "Serie Fourier di qualunque transitorio",
+  "Solo DFT di un campione",
+  "La trasformata della derivata include il valore iniziale."
+ ],
+ [
+  "SinTenEse",
+  "La sintesi per tentativi traduce prestazioni statiche e margini in vincoli sul diagramma d’anello. Si sceglie un regolatore, si calcola il nuovo attraversamento e poi si verifica con diagrammi e risposta temporale. L’anticipo di fase può spostare l’attraversamento, quindi il calcolo deve essere iterato. La verifica deve includere segnale di comando e rumore.",
+  " ",
+  "Dopo una modifica del guadagno, perché ricalcolare il margine di fase?",
+  "La pulsazione di attraversamento può cambiare",
+  "La fase diventa sempre zero",
+  "I poli aperti si annullano necessariamente",
+  "La frequenza di campionamento raddoppia sempre",
+  "Si legge la fase nel nuovo punto in cui il modulo vale uno."
+ ],
+ [
+  "SinTenReg",
+  "La rete anticipatrice usa uno zero a frequenza inferiore rispetto al polo e fornisce fase positiva in una zona di frequenze. Una rete ritardatrice usa la disposizione opposta e può migliorare guadagno relativo a bassa frequenza. Il progetto combina effetti di modulo e fase, controllando l’attraversamento finale. Il compensatore non va valutato isolatamente.",
+  "C lead=(1+sT)/(1+sαT), 0<α<1",
+  "In una lead con α=0,1, quale frequenza è maggiore?",
+  "Quella del polo",
+  "Quella dello zero",
+  "Sono uguali",
+  "Entrambe nulle",
+  "Il polo è a 1/(αT), lo zero a 1/T."
+ ],
+ [
+  "StaEqu",
+  "Per sistemi non lineari si studia stabilità locale mediante funzione di Lyapunov oppure linearizzazione dove conclusiva. Stabilità significa rimanere vicini, stabilità asintotica aggiunge convergenza. Una funzione positiva definita con derivata negativa definita lungo traiettorie fornisce un criterio sufficiente locale. I casi con derivata semidefinita richiedono ulteriori argomenti.",
+  "V>0, V̇<0 ⇒ stabilità asintotica locale con condizioni standard",
+  "Per ẋ=−x e V=x² quale V̇?",
+  "−2x²",
+  "+2x²",
+  "−x",
+  "0",
+  "2x×(−x)=−2x²."
+ ],
+ [
+  "StaSisInt",
+  "La stabilità interna richiede che tutti i modi di stato soddisfino la condizione appropriata. Nel continuo LTI, A deve avere autovalori a parte reale negativa per asintotica. Un trasferimento ridotto può essere stabile pur con modi instabili cancellati o non raggiungibili/inosservabili. La verifica va svolta sulla realizzazione quando conta il comportamento da stato non nullo.",
+  " ",
+  "A ha autovalori −1 e +1, ma il secondo modo non è osservabile. Stabilità interna asintotica?",
+  "No",
+  "Sì, perché trasferimento può essere stabile",
+  "Sì, sempre se ingresso è zero",
+  "Solo con C=1",
+  "Il modo +1 può crescere da condizioni iniziali."
+ ],
+ [
+  "StaSis",
+  "Nel continuo un LTI razionale proprio è BIBO stabile se i poli del trasferimento ridotto sono tutti nel semipiano sinistro. Per un discreto razionale causale i poli devono essere interni al cerchio unitario. Un polo sull’asse immaginario o sul cerchio produce risposta che può non essere assolutamente integrabile/sommabile. L’ingresso limitato è la condizione da controllare.",
+  " ",
+  "Quale polo discreto è compatibile con BIBO stabilità causale se è l’unico?",
+  "0,9",
+  "1",
+  "−1",
+  "1,2",
+  "Il modulo deve essere strettamente minore di uno."
+ ],
+ [
+  "TaraturaRegola",
+  "La taratura si basa su misure dell’impianto o su un modello. Si definiscono obiettivi e vincoli, si prova il regolatore e si corregge in base a errori statici, transitori e robustezza. Metodi empirici possono fornire valori iniziali ma richiedono verifica con disturbi e saturazioni. Una derivata filtrata evita guadagni eccessivi ad alta frequenza.",
+  " ",
+  "Quale verifica riguarda direttamente il limite fisico dell’attuatore?",
+  "Il massimo valore del comando nel transitorio",
+  "Solo il valore finale del riferimento",
+  "Solo il guadagno del sensore",
+  "Solo la risoluzione del grafico",
+  "Il comando deve restare entro le capacità disponibili."
+ ],
+ [
+  "TecConOtt",
+  "Nel controllo quadratico lineare si minimizza un costo integrato o sommato di deviazione dello stato e comando. Q pesata sullo stato e R positiva sul comando definiscono il compromesso; la sintesi richiede condizioni di stabilizzabilità e rilevabilità pertinenti. Una soluzione Riccati conduce a guadagno di stato. Vincoli espliciti richiedono formulazioni diverse, ad esempio controllo predittivo.",
+  "J=∫(xᵀQx+uᵀRu)dt",
+  "Aumentando la penalità sul comando a parità di modello, quale tendenza si cerca?",
+  "Ridurre lo sforzo del comando",
+  "Eliminare ogni errore in tempo zero",
+  "Far divergere sempre il sistema",
+  "Aumentare obbligatoriamente il rumore",
+  "Usare comandi grandi diventa più costoso."
+ ],
+ [
+  "TrasfLaplace",
+  "Con convenzione unilaterale, ℒ{f}=∫ da 0 a ∞ f(t)e⁻ˢᵗ dt in regione di convergenza. Derivare produce sF−f(0), una seconda derivata s²F−sf(0)−f′(0). Il teorema del valore iniziale e quello finale richiedono ipotesi distinte; il valore finale non può essere applicato a un’oscillazione persistente o crescita.",
+  "ℒ{f″}=s²F−sf(0)−f′(0)",
+  "Se f(0)=2 e f′(0)=3, quale trasformata di f″?",
+  "s²F−2s−3",
+  "s²F+2s+3",
+  "sF−2",
+  "s²F−3s−2",
+  "I valori iniziali compaiono con esponenti decrescenti e segno negativo."
+ ]
+]){
+    const source=stem+'_Mercatorum.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a.trim()+'. '+explanation;
+    BANK.push({id:'auto-deep-'+stem,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
+  }
+}
