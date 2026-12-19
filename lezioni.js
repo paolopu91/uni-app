@@ -45,3 +45,509 @@ const LESSONS = [
 ['ProbEdgeCover_Mercatorum.pdf','Edge cover e matching',`Una edge cover seleziona archi in modo che ogni nodo sia incidente ad almeno uno degli archi scelti; un nodo isolato impedisce una copertura di tutti i nodi. Un matching è un insieme di archi senza estremi comuni. Un matching massimo ha massima cardinalità; massimale significa soltanto che non è possibile aggiungere altri archi mantenendo la proprietà. Un matching perfetto copre tutti i nodi.\nFormula matching: Σₑ incidente a v xₑ≤1 per ogni v, xₑ∈{0,1}.\nEsempio: nel percorso A—B—C, i due archi condividono B e non possono appartenere entrambi allo stesso matching.`],
 ['OttimizazzioneGrafi_Mercatorum.pdf','Mappa dell’ottimizzazione su grafi',`La dispensa ripercorre definizioni, alberi, visite, ordinamento, flussi, cammini, CPM, TSP, node cover, stable set, edge cover e matching. Il primo passo in un esercizio è identificare l’oggetto da scegliere e l’obiettivo: collegare tutti i nodi, andare da s a t, trasferire flusso, visitare città o selezionare nodi/archi. Un albero ricoprente minimo non coincide necessariamente con un albero dei cammini minimi da una sorgente.\nFormula di richiamo: costo cammino Σcₑ; capacità del taglio orientato Σuₑ sugli archi dal lato sorgente all’altro lato.\nEsempio: una rete che deve collegare tutti i nodi al minor costo richiama un albero ricoprente minimo, non un massimo flusso.`]
 ].map(([file,title,text])=>({file,title,text,subject:'Ricerca Operativa per ICT'}));
+
+{
+  const subject='Ricerca Operativa per ICT';
+  for(const [source,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "Intro_Mercatorum.pdf",
+  "Il processo di ricerca operativa parte dalla decisione concreta e identifica variabili, dati, obiettivo e vincoli. Il modello è una rappresentazione semplificata e la soluzione matematica va controllata rispetto alla realtà. Si distingue ottimo del modello dalla validità delle ipotesi. La validazione usa dati, limiti fisici e scenari alternativi; la sensitività verifica quanto l’esito dipenda dalle stime iniziali.",
+  " ",
+  "Una soluzione ottima prevede produzione superiore alla capacità fisica reale non modellata. Quale fase va rivista?",
+  "Formulazione e validazione del modello",
+  "Solo il colore del grafico",
+  "Solo la stampa del risultato",
+  "L’ordine alfabetico delle variabili",
+  "Un vincolo reale mancante rende la soluzione inapplicabile."
+ ],
+ [
+  "Prog_Mercatorum.pdf",
+  "Un problema di programmazione matematica contiene un insieme ammissibile definito da vincoli, una funzione obiettivo e variabili decisionali. I parametri sono dati fissati; le variabili sono determinate dalla soluzione. I vincoli possono essere uguaglianze o disuguaglianze. Il dominio, continuo o intero, modifica l’insieme ammissibile anche con stessa espressione analitica.",
+  "max f(x) soggetto a x∈X",
+  "Quale elemento distingue variabile decisionale da parametro?",
+  "Il suo valore viene scelto dall’ottimizzazione",
+  "Il parametro viene sempre ottimizzato",
+  "Entrambi sono sempre interi",
+  "Nessuna differenza",
+  "Le variabili codificano le decisioni, i parametri descrivono i dati."
+ ],
+ [
+  "PrbProg_Mercatorum.pdf",
+  "L’ammissibilità concerne il soddisfacimento dei vincoli, l’ottimalità il confronto della funzione obiettivo con tutti i punti ammissibili. Un problema può essere inammissibile, avere ottimo finito oppure essere illimitato nel verso dell’obiettivo. Una regione ammissibile illimitata non implica necessariamente obiettivo illimitato. Prima di scegliere l’algoritmo si identifica la struttura dei vincoli e del dominio.",
+  " ",
+  "min x con x≥0: che situazione ha?",
+  "Ottimo finito x=0, regione illimitata",
+  "Inammissibile",
+  "Obiettivo illimitato verso −∞",
+  "Nessun ottimo perché X è illimitato",
+  "L’obiettivo raggiunge il minimo al bordo."
+ ],
+ [
+  "OttimizzazioneEquivalenza_Mercatorum.pdf",
+  "Una trasformazione equivalente conserva il problema decisionale nel senso appropriato, permettendo di recuperare le soluzioni originarie. Massimizzare f equivale a minimizzare −f, ma il valore ottimo cambia segno. Variabili senza vincolo di segno possono essere sostituite da differenza di due non negative. Vincoli di tipo ≤ possono diventare uguaglianze introducendo slack non negative.",
+  "x=x⁺−x⁻, x⁺,x⁻≥0",
+  "Come si trasforma il vincolo 2x≤5 in uguaglianza con slack s≥0?",
+  "2x+s=5",
+  "2x−s=5",
+  "2x=5+s senza vincolo",
+  "x+s=2",
+  "La slack misura risorsa inutilizzata."
+ ],
+ [
+  "OttimizzazionePuntiOttimo_Mercatorum.pdf",
+  "Un ottimo locale confronta soluzioni in un intorno, uno globale confronta tutto l’insieme ammissibile. Nei problemi convessi di minimizzazione ogni minimo locale è globale. Nei problemi discreti la nozione di intorno dipende dalla struttura, per esempio cambiamento di una singola scelta. Un rilassamento continuo estende l’insieme e può fornire un limite del valore ottimo intero.",
+  " ",
+  "Minimizzare una funzione convessa su insieme convesso: un minimo locale è cosa?",
+  "Globale",
+  "Necessariamente non ammissibile",
+  "Sempre unico anche senza stretta convessità",
+  "Sempre al bordo",
+  "La convessità impedisce minimi locali con valori peggiori del globale."
+ ],
+ [
+  "IntroProgramma_Mercatorum.pdf",
+  "Nella PL obiettivo e vincoli sono affini. Le combinazioni convesse di punti ammissibili restano ammissibili. In presenza di un ottimo finito e di vertici appropriati si può trovare una soluzione ottima in un vertice. Un’intera faccia può essere ottima, ma resta possibile selezionare un suo punto estremo. Le variabili possono essere non negative o libere, con trasformazioni verso forme standard.",
+  "max cᵀx, Ax≤b, x≥0",
+  "Se due punti ammissibili sono x e y, il loro punto medio è ammissibile in PL?",
+  "Sì",
+  "No sempre",
+  "Solo se interi",
+  "Solo se obiettivo uguale",
+  "L’insieme definito da vincoli lineari è convesso."
+ ],
+ [
+  "ModAll_Mercatorum.pdf",
+  "Un modello di allocazione assegna livelli produttivi a risorse con capacità. Ogni colonna dei coefficienti descrive consumo per unità di attività, il vettore dei limiti descrive disponibilità e l’obiettivo somma contributi. Il prezzo ombra di una risorsa misura variazione marginale del valore ottimo in un intervallo valido. Una risorsa inutilizzata può avere valore marginale nullo.",
+  "max Σpⱼxⱼ con Σaᵢⱼxⱼ≤bᵢ",
+  "Due prodotti consumano rispettivamente 2 e 3 ore, disponibilità 12. Quale vincolo?",
+  "2x+3y≤12",
+  "2x+3y≥12",
+  "x+y≤5",
+  "3x+2y=12 sempre",
+  "Il consumo non deve eccedere la capacità."
+ ],
+ [
+  "ModTrasp_Mercatorum.pdf",
+  "Nel modello di trasporto xᵢⱼ è la quantità spedita dalla sorgente i al destinatario j. Si bilanciano offerte e domande con vincoli di riga e colonna e si minimizzano costi unitari per quantità. Se totale domanda e offerta differiscono, si può introdurre un nodo fittizio con costi coerenti con mancata utilizzazione o mancata soddisfazione. Con dati interi e struttura standard si ha proprietà di integrità.",
+  "min Σcᵢⱼxᵢⱼ",
+  "Offerta 40+60 e domanda 90: quantità necessaria a destinazione fittizia per bilanciare?",
+  "10",
+  "90",
+  "100",
+  "0",
+  "L’offerta eccede la domanda di dieci."
+ ],
+ [
+  "ModMis_Mercatorum.pdf",
+  "Una miscela si descrive con le quantità delle componenti e proprietà specifiche. Se si impone una qualità media minima q, il vincolo può diventare Σ(aᵢ−q)xᵢ≥0 per quantità totale positiva. Si distinguono vincoli di percentuale da quantità assolute. Il costo totale è la somma dei costi unitari e quantità impiegate.",
+  "Σaᵢxᵢ≥qΣxᵢ",
+  "Una miscela contiene x con qualità 0,7 e y con 0,3. Quale vincolo per media almeno 0,5?",
+  "0,2x−0,2y≥0",
+  "0,7x+0,3y≤0,5",
+  "x+y≥0,5",
+  "0,2x+0,2y≤0",
+  "Si sottrae 0,5(x+y) da entrambi i lati."
+ ],
+ [
+  "EsePro_Mercatorum.pdf",
+  "Per formulare un esercizio si definisce con precisione unità delle variabili. I vincoli derivano da bilanci o capacità e l’obiettivo dai contributi economici. Si controllano risultati identificando risorse sature e inutilizzate. Nei modelli di trasporto si verificano totali di riga e colonna; nei problemi produttivi si verificano coefficienti e limiti. Un caso numerico piccolo permette di controllare manualmente i risultati.",
+  " ",
+  "x=3,y=2 consumano 2x+4y ore. Con capacità 15, risorsa residua?",
+  "1",
+  "14",
+  "7",
+  "0",
+  "Consumo 6+8=14, residuo 1."
+ ],
+ [
+  "MetodoGrafico_mercatorum.pdf",
+  "Nel grafico a due variabili ogni disuguaglianza identifica un semipiano. Si determina l’intersezione ammissibile e si calcolano i vertici tramite intersezioni delle rette attive. L’obiettivo lineare ha rette di livello parallele; scorrendole nel verso di miglioramento si identifica l’ottimo. Controllare anche non negatività e direzioni di illimitatezza.",
+  " ",
+  "max 3x+2y con x+y≤4, x,y≥0. Ottimo?",
+  "x=4,y=0",
+  "x=0,y=4",
+  "x=2,y=2",
+  "x=4,y=4",
+  "Ai vertici i valori sono 0,12,8; 12 è il massimo."
+ ],
+ [
+  "TeoriaProgrLineare_mercatorum.pdf",
+  "Un poliedro è intersezione di semispazi lineari. Un vertice è un punto estremo non rappresentabile come combinazione convessa non banale di altri punti dello stesso insieme. In forma standard le soluzioni di base sono associate a colonne indipendenti; una soluzione di base ammissibile ha componenti non negative. La degenerazione implica almeno una variabile di base nulla e può associare più basi al medesimo vertice.",
+  " ",
+  "Quale condizione caratterizza una soluzione di base ammissibile degenere?",
+  "Almeno una variabile di base è zero",
+  "Tutte le variabili non di base sono positive",
+  "Il problema è sempre inammissibile",
+  "Ogni costo ridotto è negativo",
+  "La degenerazione riguarda variabili di base al bordo."
+ ],
+ [
+  "IntroMetSimplesso_mercatorum.pdf",
+  "Il simplesso parte da una base ammissibile e si sposta verso basi adiacenti migliorando l’obiettivo. I costi ridotti misurano il cambiamento marginale dell’obiettivo quando una variabile non di base entra. Il test dei rapporti determina quale variabile di base si annulla prima. Se una direzione migliorante non incontra limiti, il problema risulta illimitato.",
+  " ",
+  "Quale test sceglie la variabile uscente nel simplesso primale?",
+  "Rapporto minimo non negativo sulle componenti con coefficiente positivo nella direzione appropriata",
+  "Massimo costo assoluto",
+  "Numero di variabili intere",
+  "Ordine alfabetico dei vincoli",
+  "Il test conserva la fattibilità lungo il passo."
+ ],
+ [
+  "Fase1MetSimplesso_mercatorum.pdf",
+  "Se non è immediata una base ammissibile, la fase I introduce variabili artificiali e minimizza la loro somma. Un valore ottimo positivo prova che non si possono azzerare tutte le artificiali e il problema originale è inammissibile. Se il valore è zero, si rimuovono artificiali e si passa alla fase II; artificiali di base nulle richiedono pivot o eliminazione di vincoli ridondanti.",
+  "min Σ artificiali",
+  "Quale valore ottimo di fase I indica inammissibilità originale?",
+  "Strettamente positivo",
+  "Zero",
+  "Qualunque valore negativo",
+  "Sempre uno",
+  "Non si riesce ad annullare tutte le artificiali."
+ ],
+ [
+  "Fas2MetSimplesso_mercatorum.pdf",
+  "La fase II ripristina la funzione obiettivo originale e usa una base ammissibile. In massimizzazione con convenzione cⱼ−c_BᵀB⁻¹Aⱼ, un costo ridotto positivo consente miglioramento; se tutti i non base sono ≤0 la base è ottima. Il pivot aggiorna la rappresentazione delle equazioni e l’obiettivo. Un costo ridotto nullo può indicare ottimi alternativi con condizioni opportune.",
+  "c ridotto=cⱼ−c_BᵀB⁻¹Aⱼ",
+  "In max, con questa convenzione, tutti i costi ridotti non base sono negativi. Quale conclusione?",
+  "La base ammissibile è ottima",
+  "Il problema è inammissibile",
+  "La fase I deve ricominciare sempre",
+  "La funzione è illimitata",
+  "Nessuna variabile non base può migliorare l’obiettivo."
+ ],
+ [
+  "TeoDuaFor_Mercatorum.pdf",
+  "Per il primale max cᵀx con Ax≤b,x≥0, il duale standard è min bᵀy con Aᵀy≥c,y≥0. Ogni vincolo primale corrisponde a una variabile duale e ogni variabile primale a un vincolo duale. Vincoli di uguaglianza e variabili libere comportano segni specifici. La costruzione si controlla contando righe e colonne e verificando verso dell’obiettivo.",
+  "max cᵀx; duale min bᵀy",
+  "Primale con 4 vincoli e 3 variabili. Quante variabili duali standard?",
+  "4",
+  "3",
+  "7",
+  "12",
+  "Ogni vincolo primale genera una variabile duale."
+ ],
+ [
+  "TeoDuaRel_Mercatorum.pdf",
+  "La dualità debole garantisce che ogni soluzione duale ammissibile fornisca limite superiore per un max primale. La dualità forte in PL, se esistono ottimi finiti, uguaglia i due valori. Se il max primale è illimitato, il duale non può essere ammissibile. Se uno dei problemi è inammissibile, l’altro può essere illimitato oppure anch’esso inammissibile.",
+  "cᵀx≤bᵀy per coppia ammissibile",
+  "Max primale ammissibile 30 e duale ammissibile 35. Cosa segue?",
+  "L’ottimo primale è tra 30 e 35",
+  "L’ottimo è necessariamente 30",
+  "L’ottimo è almeno 35",
+  "Il duale è inammissibile",
+  "Il primale fornisce lower bound, il duale upper bound."
+ ],
+ [
+  "TeoDuaCon_Mercatorum.pdf",
+  "La complementarità afferma che ogni variabile duale moltiplicata per lo slack primale corrispondente è zero, e analogamente per variabili primali e slack duali. Una soluzione ammissibile primale-duale che rispetta queste condizioni ha gap nullo e certifica ottimalità. Un vincolo attivo può comunque avere moltiplicatore nullo, per esempio in presenza di ridondanza. Non si può dedurre positività dal solo fatto che lo slack sia zero.",
+  "yᵢ(bᵢ−aᵢᵀx)=0",
+  "Se lo slack primale è 5, quale valore ha yᵢ all’ottimo complementare?",
+  "0",
+  "5",
+  "Qualunque positivo",
+  "−5",
+  "Il prodotto 5yᵢ deve essere nullo."
+ ],
+ [
+  "IntEcoDua_Mercatorum.pdf",
+  "Il prezzo ombra misura la variazione marginale del valore ottimale al cambiare del termine noto finché la base resta valida. Per una risorsa di un max standard, y≥0 indica il beneficio marginale di aumentare capacità. Cambiamenti grandi possono alterare la base e rendere non valido l’intervallo di sensitività. Il costo ridotto misura quanto dovrebbe cambiare il contributo di una attività non scelta prima di renderla conveniente.",
+  "Δz≈yᵢΔbᵢ entro intervallo valido",
+  "Prezzo ombra 3 e incremento capacità 2 nell’intervallo valido: variazione ottimo?",
+  "6",
+  "3",
+  "2",
+  "0",
+  "Il prodotto è 3×2."
+ ],
+ [
+  "ProLinInt_Mercatorum.pdf",
+  "In PL intera alcune o tutte le variabili assumono valori interi. Binarie modellano scelte sì/no. La rilassazione LP può produrre punti frazionari e fornisce un upper bound per massimizzazione e lower bound per minimizzazione. Arrotondare una soluzione può violare vincoli o perdere ottimalità; si usano branch-and-bound, tagli o algoritmi specifici.",
+  " ",
+  "In max, il rilassamento LP ha ottimo 15,4 e l’obiettivo intero assume valori interi. Quale upper bound intero?",
+  "15",
+  "16",
+  "14",
+  "15,4 è valore intero",
+  "Il valore intero non può superare 15,4 e quindi al più 15."
+ ],
+ [
+  "ModProPro_Mercatorum.pdf",
+  "I modelli di zaino usano variabili binarie per scegliere oggetti con capacità. Assegnamento impone una scelta per agente e per attività. Nella pianificazione dei turni le variabili possono contare operatori e i vincoli garantiscono copertura della domanda. Le implicazioni logiche usano vincoli coerenti con la semantica, evitando costanti big-M eccessive.",
+  " ",
+  "Per imporre che scegliere A richieda scegliere B con variabili binarie, quale vincolo?",
+  "xA≤xB",
+  "xA≥xB",
+  "xA+xB=1",
+  "xA=xB sempre",
+  "Se xA=1, il vincolo obbliga xB=1; se xA=0 non impone B."
+ ],
+ [
+  "TeoEseAlg_Mercatorum.pdf",
+  "Nel branch-and-bound di massimizzazione, il rilassamento a un nodo fornisce upper bound. Una soluzione intera ammissibile aggiorna incumbent e lower bound globale. Si pota un nodo se inammissibile, se soluzione ottima del rilassamento è intera, o se il suo bound non supera l’incumbent. Si divide su una variabile frazionaria mediante due rami x≤floor(x*) e x≥ceil(x*).",
+  " ",
+  "Incumbent max 40, bound di un nodo 38: cosa si può fare?",
+  "Potare il nodo",
+  "Aggiornare incumbent a 38",
+  "Rendere il nodo obbligatoriamente padre",
+  "Cambiare obiettivo",
+  "Il nodo non può produrre un valore migliore di 40."
+ ],
+ [
+  "AppEseBra_Mercatorum.pdf",
+  "Nei modelli misti solo alcune decisioni sono intere; le variabili continue non devono essere ramificate soltanto perché frazionarie. Il branch crea sottoinsiemi disgiunti delle soluzioni intere. La scelta del nodo e della variabile influenza efficienza, ma i criteri di bound garantiscono correttezza se applicati adeguatamente. Una buona soluzione iniziale può aumentare potature.",
+  " ",
+  "Una variabile binaria nel rilassamento vale 0,7. Quali rami standard?",
+  "x=0 oppure x=1",
+  "x=0,7 oppure x=0,3",
+  "x≥2 oppure x≤−1",
+  "x=0,5 soltanto",
+  "Le due scelte coprono tutti i valori binari."
+ ],
+ [
+  "RisProZai_Mercatorum.pdf",
+  "Il rilassamento frazionario dello zaino 0-1 si risolve ordinando gli oggetti per rapporto valore/peso e riempiendo la capacità. Il valore rilassato è un upper bound, non necessariamente realizzabile in 0-1. Gli oggetti con miglior rapporto non sempre danno la soluzione intera migliore. Un algoritmo esatto può usare programmazione dinamica quando pesi e capacità sono interi moderati oppure branch-and-bound.",
+  " ",
+  "Oggetto A valore 9 peso 3; B valore 10 peso 5. Quale rapporto maggiore?",
+  "A",
+  "B",
+  "Uguali",
+  "Dipende dalla capacità per calcolare i rapporti",
+  "A=3, B=2."
+ ],
+ [
+  "StrOttSolv_Mercatorum.pdf",
+  "In Excel Solver la cella obiettivo deve dipendere dalle celle decisionali e le formule dei vincoli devono riferire le quantità modellate. Simplex LP si usa per modelli lineari; GRG o altri metodi hanno ipotesi differenti. Vincoli interi devono essere espliciti. Si verifica il risultato con fattibilità, valore obiettivo, tolleranze e stato di terminazione, non soltanto un messaggio di arresto.",
+  " ",
+  "Quale impostazione è necessaria per una variabile binaria in Solver?",
+  "Vincolo binario esplicito",
+  "Formattazione della cella senza decimali",
+  "Colore verde della cella",
+  "Sola etichetta sì/no",
+  "La formattazione non limita i valori del modello."
+ ],
+ [
+  "AIMMS_Mercatorum.pdf",
+  "AIMMS consente di descrivere insiemi, parametri, variabili, vincoli e problema matematico. Gli indici evitano di ripetere manualmente equazioni per tutte le combinazioni. Separare dati da struttura permette riutilizzo con istanze diverse. Prima di risolvere si controllano domini, unità e inizializzazione; dopo si verifica lo stato del solver e la fattibilità.",
+  " ",
+  "Quale oggetto contiene normalmente un costo unitario già noto nel modello?",
+  "Parametro",
+  "Variabile decisionale necessariamente",
+  "Vincolo artificiale",
+  "Solver stesso",
+  "Il parametro è un dato d’ingresso."
+ ],
+ [
+  "SviAnaMod_Mercatorum.pdf",
+  "Lo sviluppo di un modello richiede separare modello, scenari e dati. Si verifica con istanze piccole controllabili manualmente e poi si scala. Le procedure possono caricare dati, chiamare il solver e salvare risultati. Nell’analisi di sensibilità si cambia un parametro mantenendo tracciati gli altri, evitando confronti con più variazioni non documentate. Stati ottimo, fattibile o inammissibile hanno conseguenze diverse.",
+  " ",
+  "Quale confronto isola effetto di una variazione del costo di trasporto?",
+  "Due scenari identici salvo quel costo",
+  "Due modelli con costi, capacità e obiettivi differenti senza registrazione",
+  "Solo confronto dei nomi dei file",
+  "Solo il numero di iterazioni",
+  "Cambiare un fattore facilita attribuire l’effetto."
+ ],
+ [
+  "CPLEX_Mercatorum.pdf",
+  "OPL permette di definire insiemi, array di parametri e variabili decisionali con domini espliciti. Un blocco obiettivo precede o accompagna i vincoli espressi mediante quantificazioni. I file dati separano istanza e modello. CPLEX può risolvere PL e MIP secondo impostazioni; la soluzione deve essere letta insieme allo stato, al gap e ai limiti temporali.",
+  " ",
+  "Quale risultato indica che non è stata dimostrata l’ottimalità globale anche se esiste soluzione fattibile?",
+  "Arresto per limite di tempo con gap positivo",
+  "Ottimo certificato",
+  "Gap zero con certificazione",
+  "Modello triviale risolto esattamente",
+  "Il miglior bound non coincide ancora con l’incumbent."
+ ],
+ [
+  "EseModCPLEX_Mercatorum.pdf",
+  "Negli esempi OPL bisogna controllare che ogni indice di variabile sia associato ai dati appropriati. Un vincolo forall genera istanze per gli elementi del suo dominio. Errori di filtro possono omettere combinazioni o duplicare vincoli. Per assegnamento si usano somme per riga e colonna; per trasporto, quantità non negative e bilanci. Il test su istanze piccole aiuta a validare la modellazione.",
+  " ",
+  "Quale condizione garantisce esattamente una scelta tra n binarie per riga?",
+  "Σⱼxᵢⱼ=1",
+  "Σⱼxᵢⱼ≥0",
+  "Σⱼxᵢⱼ≤n",
+  "Tutte xᵢⱼ=1",
+  "La somma unitaria seleziona un solo elemento."
+ ],
+ [
+  "PytOrToo_Mercatorum.pdf",
+  "OR-Tools offre strumenti per PL/MIP, CP-SAT e routing, con interfacce e rappresentazioni diverse. CP-SAT usa variabili intere e richiede coefficienti interi nei vincoli pertinenti. Si definiscono variabili, vincoli, obiettivo e si legge lo stato della risoluzione. Un risultato fattibile non è automaticamente ottimo; limiti temporali e gap devono essere interpretati.",
+  " ",
+  "Quale stato permette di affermare che il solver ha provato l’ottimalità, secondo la sua semantica?",
+  "OPTIMAL",
+  "FEASIBLE sempre",
+  "UNKNOWN",
+  "INFEASIBLE",
+  "OPTIMAL indica soluzione ottima dimostrata nei limiti del solver."
+ ],
+ [
+  "TeoriaGrafi_Mercatorum.pdf",
+  "Un grafo ha nodi e archi o spigoli. In un grafo orientato si distinguono grado entrante e uscente; in un non orientato la somma dei gradi vale due volte il numero di spigoli. Cammino semplice evita ripetere nodi, ciclo torna al nodo iniziale. La rappresentazione con liste di adiacenza è efficiente per grafi sparsi, quella matriciale facilita test diretti di connessione.",
+  "Σ gradi=2m per grafo non orientato, m numero spigoli",
+  "Un grafo non orientato ha 7 spigoli. Somma dei gradi?",
+  "14",
+  "7",
+  "21",
+  "49",
+  "Ogni spigolo contribuisce due estremi."
+ ],
+ [
+  "Grafi_connessi,_foreste_e_alberi_Mercatorum.pdf",
+  "Una foresta è un grafo non orientato senza cicli; ogni componente è un albero. Un albero con n nodi ha n−1 spigoli e un unico cammino semplice tra due nodi. Aggiungere uno spigolo a un albero crea un ciclo unico; rimuoverne uno lo disconnette. Una foresta con k componenti ha n−k spigoli.",
+  "m=n−k per foresta",
+  "Foresta con 12 nodi e 3 componenti. Quanti spigoli?",
+  "9",
+  "11",
+  "15",
+  "36",
+  "12−3=9."
+ ],
+ [
+  "Algoritmi_di_visita_e_ordinamento_Mercatorum.pdf",
+  "BFS esplora per livelli con coda e fornisce distanze minime in numero di archi su grafo non pesato. DFS usa pila o ricorsione e approfondisce rami prima di tornare indietro. L’ordinamento topologico esiste solo per DAG e deve rispettare tutti gli archi orientati. Un ciclo diretto impedisce qualunque ordine in cui ogni predecessore sia prima del successore.",
+  " ",
+  "Quale tecnica calcola cammini minimi in numero di archi su grafo non pesato?",
+  "BFS",
+  "DFS generico sempre",
+  "Kruskal",
+  "Prim",
+  "La visita a livelli raggiunge per primi i nodi alla distanza minore."
+ ],
+ [
+  "Alberi_ricoprenti_ottimi_Mercatorum.pdf",
+  "Kruskal ordina spigoli per peso e aggiunge quelli che non creano cicli, usando tipicamente una struttura union-find. Prim cresce un solo albero scegliendo lo spigolo più leggero che attraversa il taglio tra raggiunti e non raggiunti. In un grafo connesso producono un MST; con pesi uguali possono scegliere alberi diversi dello stesso costo.",
+  " ",
+  "Quale dato struttura consente a Kruskal di verificare efficientemente se estremi appartengono alla stessa componente?",
+  "Union-find",
+  "Heap di solo testo",
+  "Matrice identità",
+  "Stack obbligatorio per ogni arco",
+  "Le unioni rappresentano le componenti costruite."
+ ],
+ [
+  "Alberi_ottimi_Criteri_di_ottimalit_Mercatorum.pdf",
+  "La proprietà del taglio afferma che uno spigolo minimo attraverso un taglio, compatibile con gli spigoli già scelti, può entrare in un MST. La proprietà del ciclo consente escludere uno spigolo strettamente più pesante di tutti gli altri in un ciclo. Per verificare un candidato si confrontano possibili scambi lungo i cicli prodotti aggiungendo spigoli esterni.",
+  " ",
+  "In un ciclo con pesi 1,2,7, quale spigolo non appartiene ad alcun MST del grafo?",
+  "Quello di peso 7",
+  "Quello di peso 1",
+  "Quello di peso 2",
+  "Tutti",
+  "Il massimo strettamente unico del ciclo è escludibile."
+ ],
+ [
+  "Problemi_di_flusso_intero_Mercatorum.pdf",
+  "Nei modelli di flusso su rete, conservazione impone equilibrio tra entrate e uscite ai nodi intermedi. Capacità e bilanci sono vincoli strutturati dalla matrice di incidenza, che ha proprietà di totale unimodularità. Con capacità e bilanci interi, il modello standard ammette soluzioni estreme intere quando fattibile. Non tutti i vincoli aggiuntivi arbitrari preservano questa proprietà.",
+  "Σ entrante−Σ uscente=b nodo",
+  "Nodo di transito con flusso entrante 8 e uscita nota 3. Quanto deve uscire sull’altro arco?",
+  "5",
+  "11",
+  "8",
+  "3",
+  "Con bilancio nullo le uscite totali sono 8."
+ ],
+ [
+  "Problema_del_massimo_flusso_Mercatorum.pdf",
+  "Il massimo flusso massimizza il valore che passa da sorgente a pozzo rispettando capacità e conservazione. Il taglio separa sorgente e pozzo e somma capacità degli archi che attraversano nel verso uscente. Ogni taglio fornisce upper bound. Il teorema max-flow min-cut certifica ottimalità quando il valore del flusso coincide con capacità del taglio.",
+  "valore flusso ≤ capacità di ogni taglio",
+  "Flusso ammissibile 12 e taglio capacità 12. Quale conclusione?",
+  "Il flusso è massimo",
+  "Il flusso è necessariamente minimo",
+  "Il taglio non è valido",
+  "Il flusso è inammissibile",
+  "Lower e upper bound coincidono."
+ ],
+ [
+  "Algoritmo_di_Ford-Fulkerson_Mercatorum.pdf",
+  "Ford-Fulkerson cerca cammini aumentanti nella rete residua. La capacità residua diretta è capacità meno flusso; l’arco inverso permette di ridurre flusso precedentemente assegnato. Il collo di bottiglia del cammino determina l’aumento. Con capacità intere, ogni aumento positivo intero porta alla terminazione finita; Edmonds-Karp sceglie cammini mediante BFS.",
+  "Δ=min capacità residue del cammino",
+  "Un cammino residuo ha capacità 5,2,4. Di quanto si aumenta il flusso?",
+  "2",
+  "4",
+  "5",
+  "11",
+  "Il collo di bottiglia è la capacità minore."
+ ],
+ [
+  "Problema_del_cammino_minimo_Mercatorum.pdf",
+  "Il costo di un cammino è la somma dei costi degli archi attraversati. Se un ciclo negativo è raggiungibile dalla sorgente e può influenzare la destinazione, il costo di un percorso ammesso con ripetizioni può non avere minimo finito. I potenziali sono utili per caratterizzare disuguaglianze di distanza e ridurre costi. Si distingue percorso minimo da albero ricoprente minimo.",
+  "d(v)≤d(u)+c(u,v)",
+  "Se d(u)=3 e arco u→v costa 4, quale upper bound candidato per d(v)?",
+  "7",
+  "1",
+  "12",
+  "4",
+  "Si somma la distanza nota al costo dell’arco."
+ ],
+ [
+  "Algoritmi_per_il_problema_del_cammino_minimo_Mercatorum.pdf",
+  "Dijkstra seleziona ripetutamente il nodo non definitivo con distanza minima e funziona con archi non negativi. Bellman-Ford rilassa tutti gli archi per un massimo ordinario di n−1 passate, potendo trattare costi negativi. Una ulteriore passata che migliora distanze raggiungibili segnala un ciclo negativo raggiungibile. La scelta dipende dai pesi e dalle garanzie richieste.",
+  " ",
+  "Quale algoritmo standard si sceglie con archi negativi e nessun ciclo negativo raggiungibile?",
+  "Bellman-Ford",
+  "Dijkstra in ogni caso",
+  "Prim",
+  "Ford-Fulkerson",
+  "Bellman-Ford ammette costi negativi."
+ ],
+ [
+  "Reti_di_attività_e_CPM_Mercatorum.pdf",
+  "Il CPM rappresenta precedenze mediante DAG e durate. Il passaggio in avanti calcola tempi minimi di inizio e fine; quello all’indietro calcola tempi massimi compatibili con la durata minima del progetto. Margine totale = inizio massimo−inizio minimo. Una attività con margine zero è critica nel modello standard; più cammini critici possono coesistere. Ritardare attività critica può aumentare durata salvo recuperi alternativi.",
+  "EF=ES+durata; ES=max EF predecessori",
+  "Due predecessori finiscono a 4 e 7; durata del successore 3. Quale fine minima?",
+  "10",
+  "7",
+  "4",
+  "14",
+  "Il successore parte al più presto a 7 e finisce a 10."
+ ],
+ [
+  "CommessViagg_Mercatorum.pdf",
+  "Il commesso viaggiatore cerca un ciclo che visita ogni nodo una volta e ritorna al punto iniziale, minimizzando costo. I vincoli di grado da soli possono produrre sottocicli, quindi si aggiungono condizioni di eliminazione sottotour. Le euristiche nearest neighbor e miglioramento 2-opt producono soluzioni senza prova automatica di ottimalità. Per costi metrici esistono proprietà andamenti e approssimazioni specifiche.",
+  " ",
+  "Perché non bastano i vincoli di grado due in un TSP non orientato?",
+  "Possono permettere più cicli disgiunti",
+  "Non consentono mai cicli",
+  "Obbligano tutti gli archi a costo zero",
+  "Rendono impossibile ogni soluzione",
+  "Occorre assicurare un unico tour connesso."
+ ],
+ [
+  "NodeCover_Mercatorum.pdf",
+  "Un vertex cover è un insieme di nodi che tocca ogni spigolo. Un insieme indipendente non contiene coppie adiacenti. Il complemento di un vertex cover è uno stable set e viceversa. Minimizzare cardinalità del cover equivale a massimizzare cardinalità dell’insieme indipendente nel grafo a nodi fissati. Per grafi bipartiti esistono proprietà speciali col matching.",
+  "τ(G)+α(G)=n",
+  "Grafo con n=10 e maximum stable set di 6 nodi. Quanto vale minimum vertex cover?",
+  "4",
+  "6",
+  "10",
+  "16",
+  "Il complemento di uno stable set massimo è un cover minimo."
+ ],
+ [
+  "ProbEdgeCover_Mercatorum.pdf",
+  "Un edge cover è un insieme di spigoli che copre ogni nodo, mentre un matching non contiene spigoli con estremi comuni. Se il grafo non ha nodi isolati, la cardinalità minima di un edge cover è n−ν, dove ν è la cardinalità del matching massimo. Un matching massimo può essere esteso coprendo i nodi rimasti; con nodi isolati non esiste edge cover completo nel senso usuale.",
+  "ρ(G)=n−ν(G)",
+  "Grafo senza isolati con 8 nodi e matching massimo 3. Edge cover minimo?",
+  "5",
+  "3",
+  "8",
+  "11",
+  "8−3=5."
+ ],
+ [
+  "OttimizazzioneGrafi_Mercatorum.pdf",
+  "I problemi su grafi si riconoscono dal tipo di decisione: cammino minimo sceglie un percorso tra terminali, MST connette tutti i nodi con minimo costo senza cicli, massimo flusso massimizza quantità, cover seleziona elementi a copertura, TSP visita tutti i nodi in ciclo. Identificare la struttura permette di scegliere algoritmi e modelli più efficienti rispetto a una formulazione generica.",
+  " ",
+  "Quale problema descrive il collegamento di tutte le sedi con minimo costo di cavi senza necessità di percorsi ciclici?",
+  "Albero ricoprente minimo",
+  "Cammino minimo tra due soli nodi",
+  "TSP obbligatoriamente",
+  "Massimo flusso sempre",
+  "Si richiede connessione globale con costo minimo e l’albero evita cicli."
+ ]
+]){
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'ro-deep-'+source,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
