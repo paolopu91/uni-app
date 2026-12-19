@@ -5565,3 +5565,675 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     }
   }
 }
+
+{
+  const subject = 'Fisica';
+  for (const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "PrincDin",
+  "Nel moto circolare uniforme il modulo della velocità è costante, ma varia la direzione e l’accelerazione punta verso il centro. La risultante radiale deve fornire mv²/r. Non bisogna aggiungere una forza centripeta alle forze reali: è il nome della risultante radiale. Nel bilancio dell’impulso la variazione della quantità di moto è l’integrale della forza nel tempo.",
+  "a centripeta = [[frac:v²|r]]",
+  "A 4 m/s su una circonferenza di raggio 2 m quale accelerazione?",
+  "8 m/s²",
+  "2 m/s²",
+  "16 m/s²",
+  "0 m/s²",
+  "16/2=8; il verso è centripeto."
+ ],
+ [
+  "LavEnerMecc",
+  "Una forza conservativa compie un lavoro pari alla diminuzione dell’energia potenziale, indipendentemente dal cammino. L’energia meccanica si conserva se il lavoro delle forze non conservative è nullo. Per la molla la forza −kx porta al potenziale ½kx². Il lavoro dell’attrito è tipicamente negativo e trasforma energia meccanica in altre forme.",
+  "K + U = costante per forze conservative",
+  "Una molla k=200 N/m viene compressa di 0,1 m. Quanto vale U?",
+  "1 J",
+  "2 J",
+  "10 J",
+  "20 J",
+  "½×200×0,01=1 J."
+ ],
+ [
+  "EquiFluido",
+  "Il principio di Archimede nasce dalla maggiore pressione sul fondo rispetto alla parte superiore dell’oggetto. La spinta è il peso del fluido spostato e agisce attraverso il centro del volume immerso. Per un corpo galleggiante in equilibrio, il rapporto tra volume immerso e totale uguaglia il rapporto delle densità, per corpo omogeneo.",
+  "Fₐ=ρ fluido g V immerso",
+  "Un corpo omogeneo di densità 750 kg/m³ galleggia in acqua. Quanta parte del volume è immersa?",
+  "75%",
+  "25%",
+  "100%",
+  "50%",
+  "Equilibrio tra peso totale e spinta, quindi 750/1000."
+ ],
+ [
+  "Calorimetria",
+  "La dilatazione lineare di un solido è proporzionale alla lunghezza iniziale e a ΔT per piccoli intervalli. In regime calorimetrico si sommano contributi m c ΔT e contributi latenti mL quando cambia fase. Durante una transizione isobara di una sostanza pura all’equilibrio la temperatura può restare costante nonostante il calore scambiato.",
+  "Δℓ = αℓ₀ΔT; Q latente = mL",
+  "Per fondere 0,2 kg di una sostanza con L=330 kJ/kg quanto calore serve alla temperatura di fusione?",
+  "66 kJ",
+  "330 kJ",
+  "1650 kJ",
+  "0,066 kJ",
+  "Si moltiplica massa per calore latente specifico."
+ ],
+ [
+  "PrimoPrincipio",
+  "Calore e lavoro sono trasferimenti di energia dipendenti dal percorso; U è funzione di stato. Per un gas ideale U dipende da T e a capacità termica molare costante ΔU=nCᵥΔT. In un recipiente rigido non c’è lavoro di espansione. In una trasformazione adiabatica Q=0, ma U può variare con il lavoro.",
+  "ΔU=nCᵥΔT per gas ideale",
+  "Un gas in recipiente rigido assorbe 400 J senza lavori ulteriori. Quanto varia U?",
+  "+400 J",
+  "0 J",
+  "−400 J",
+  "+800 J",
+  "Non c’è spostamento del confine e tutto il calore cambia U."
+ ],
+ [
+  "CampoElettrico",
+  "La dispensa affronta anche la corrente stazionaria. La densità J misura corrente per superficie normale; in regime stazionario non si accumula carica e il flusso netto di J su una superficie chiusa è nullo. Una sorgente di fem mantiene una differenza di potenziale fornendo energia per unità di carica. Nei materiali ohmici J è proporzionale a E.",
+  "I=∫ J·dA; J=σE",
+  "Una densità uniforme J=4 A/m² attraversa normalmente 0,5 m². Quanto vale I?",
+  "2 A",
+  "8 A",
+  "4 A",
+  "0,125 A",
+  "Il flusso è densità per area."
+ ],
+ [
+  "LeggiCircuiti",
+  "La seconda legge di Kirchhoff lega somme dei salti di potenziale lungo una maglia in un circuito a parametri concentrati. Si assegnano segni attraversando generatori e resistori. Nei resistori la caduta concorde al verso di corrente è RI. Per più maglie si imposta un sistema di equazioni con correnti di ramo o di maglia.",
+  "Σ ΔV = 0 lungo una maglia",
+  "Generatore ideale 12 V e resistenze 2 Ω e 4 Ω in serie: corrente?",
+  "2 A",
+  "6 A",
+  "12 A",
+  "0,5 A",
+  "La resistenza equivalente è 6 Ω."
+ ],
+ [
+  "InduzioneElettro",
+  "Una fem può nascere da campo variabile nel tempo o dal movimento del conduttore. La regola di Lenz determina il verso attraverso l’opposizione alla variazione del flusso. In un tratto rettilineo lungo ℓ in moto ortogonale a B e al tratto stesso, il modulo della fem di movimento è Bℓv.",
+  "ε movimento = B ℓ v",
+  "B=0,4 T, asta 0,5 m, v=3 m/s: fem?",
+  "0,6 V",
+  "6 V",
+  "0,15 V",
+  "1,2 V",
+  "Si moltiplicano i tre fattori."
+ ],
+ [
+  "CinePunMater",
+  "La velocità media è lo spostamento diviso il tempo; quella istantanea è la derivata del vettore posizione. La rapidità è il modulo. L’accelerazione descrive ogni variazione del vettore velocità, anche di sola direzione. In un grafico posizione-tempo la pendenza è velocità; in uno velocità-tempo l’area firmata è spostamento. Si fissano origine e verso prima di applicare le formule.",
+  "v=v₀+at",
+  "Con v₀=5 m/s e a=−2 m/s², dopo quanti secondi si arresta per la prima volta?",
+  "2,5 s",
+  "5 s",
+  "10 s",
+  "0,4 s",
+  "Si risolve 0=5−2t."
+ ],
+ [
+  "MotiArmonici",
+  "Per un pendolo semplice a piccole oscillazioni il richiamo è approssimativamente lineare nell’angolo. Il periodo dipende da lunghezza e gravità, non dalla massa ideale. La sovrapposizione di due moti coassiali con stessa pulsazione dà ancora una sinusoide a quella pulsazione, con ampiezza dipendente dalla fase reciproca.",
+  "T pendolo = 2π√(ℓ/g)",
+  "Se la lunghezza del pendolo quadruplica, come varia il periodo a piccola ampiezza?",
+  "Raddoppia",
+  "Quadruplica",
+  "Si dimezza",
+  "Invariato",
+  "La lunghezza compare sotto radice."
+ ],
+ [
+  "PotenzialeTerrestre",
+  "Il potenziale gravitazionale Φ è energia potenziale per unità di massa. Il campo è il gradiente con segno negativo. Le superfici equipotenziali sono ortogonali al campo dove esso non è nullo. La legge di Gauss gravitazionale lega il flusso uscente alla massa interna con segno negativo, perché la gravità è attrattiva.",
+  "g = −∇Φ; ∮g·dA=−4πGM interna",
+  "Una sfera chiusa contiene massa M. Qual è il segno del flusso gravitazionale uscente?",
+  "Negativo",
+  "Positivo",
+  "Sempre nullo",
+  "Dipende dalla forma della sfera",
+  "Il flusso netto è diretto entrante per sorgente di massa positiva."
+ ],
+ [
+  "ElettrCircuiti",
+  "In serie le resistenze si sommano per avere stessa corrente e cadute additive. In parallelo si sommano le conduttanze perché la tensione è comune e le correnti si sommano. Un generatore reale può essere modellato con fem e resistenza interna, così la tensione ai morsetti si riduce sotto carico. Il bilancio di potenza controlla la soluzione.",
+  "1/R equivalente = Σ 1/Rᵢ in parallelo",
+  "Due resistori da 3 Ω e 6 Ω in parallelo. Equivalente?",
+  "2 Ω",
+  "9 Ω",
+  "4,5 Ω",
+  "18 Ω",
+  "1/3+1/6=1/2."
+ ],
+ [
+  "TransitoriElettrici",
+  "Oltre all’RC, un circuito RLC può scambiare energia tra condensatore e induttore; la resistenza dissipa energia e può smorzare le oscillazioni. La corrente dell’induttore e la tensione del condensatore non saltano se gli stimoli sono finiti. Il trasformatore ideale lega le tensioni al rapporto delle spire, con corrente inversamente proporzionale per conservare la potenza.",
+  "V₂/V₁=N₂/N₁ nel trasformatore ideale",
+  "Con N₁=100, N₂=400 e V₁=12 V alternati, V₂ ideale?",
+  "48 V",
+  "3 V",
+  "12 V",
+  "400 V",
+  "Il secondario ha quattro volte le spire."
+ ],
+ [
+  "SecondoPrincipio",
+  "Un ciclo di Carnot reversibile comprende due trasformazioni isoterme e due adiabatiche. Tra sorgenti a temperature assolute T calda e T fredda, il rapporto dei moduli dei calori scambiati coincide con il rapporto delle temperature. Il rendimento è il lavoro netto diviso il calore assorbito. Un processo irreversibile produce entropia totale positiva.",
+  "η Carnot = 1−T fredda/T calda",
+  "Con 500 K e 300 K quale rendimento ideale massimo?",
+  "40%",
+  "60%",
+  "20%",
+  "100%",
+  "1−300/500=0,4."
+ ],
+ [
+  "AzioniMeccaniche",
+  "La forza di Lorentz totale somma qE e qv×B. Con velocità parallela a B il termine magnetico è zero; con componente perpendicolare nasce un’accelerazione radiale. In un selettore di velocità a campi incrociati può aversi forza totale nulla se E=vB nelle direzioni opportune. Una spira percorsa da corrente può subire una coppia in campo uniforme.",
+  "F=q(E+v×B)",
+  "In un selettore con E=2000 V/m e B=0,02 T quale velocità annulla le forze trasversali?",
+  "100000 m/s",
+  "40 m/s",
+  "20000 m/s",
+  "100 m/s",
+  "Si divide E per B."
+ ],
+ [
+  "CaloreEnergia",
+  "La convezione è modellabile con una legge di scambio proporzionale alla differenza di temperatura e a un coefficiente empirico. L’irraggiamento usa invece temperature assolute alla quarta potenza. Per un gas sotto pressione il lavoro di compressione o espansione dipende dalla pressione al confine e dal cambiamento di volume. Energia termica e meccanica hanno le stesse unità.",
+  "P conv=hAΔT",
+  "h=10 W/(m² K), A=2 m², ΔT=15 K. Potenza?",
+  "300 W",
+  "150 W",
+  "30 W",
+  "75 W",
+  "10×2×15=300."
+ ],
+ [
+  "CampoElettrostatico (1)",
+  "Per una carica puntiforme il potenziale varia come 1/r e il campo come 1/r². Per un dipolo elettrico lontano, i contributi monopolo opposti si cancellano e il potenziale principale decresce come 1/r², il campo come 1/r³. Il gradiente negativo consente di ricostruire il campo dalla funzione scalare.",
+  "V carica=kq/r",
+  "Se si raddoppia r da una carica puntiforme, come cambia il potenziale rispetto a infinito?",
+  "Si dimezza",
+  "Si riduce a un quarto",
+  "Raddoppia",
+  "Resta uguale",
+  "Il potenziale ha dipendenza inversa lineare dalla distanza."
+ ],
+ [
+  "CampoElettrostatico",
+  "In equilibrio un conduttore è equipotenziale e il campo interno è nullo. Subito all’esterno il campo ha componente tangenziale nulla; la normale è legata alla densità di carica superficiale. In un isolante le cariche non si muovono liberamente a lunga distanza. La forza elettrica su una particella libera produce accelerazione con segno della carica.",
+  "F=qE",
+  "Quale campo elettrico esiste nel volume di un conduttore ideale in equilibrio elettrostatico?",
+  "Zero",
+  "Sempre uguale a quello esterno",
+  "Infinito",
+  "Solo tangenziale",
+  "Le cariche mobili si ridistribuiscono fino ad annullare il campo nel volume."
+ ],
+ [
+  "CampoMagnetico",
+  "La legge di Ampère in magnetostatica permette di usare simmetrie per calcolare B. Per un solenoide lungo ideale il campo interno è quasi uniforme, proporzionale alle spire per unità di lunghezza e alla corrente. Per una spira singola il campo al centro dipende inversamente dal raggio. Si evita di applicare una formula di filo infinito a geometrie diverse.",
+  "B solenoide ≈ μ₀nI",
+  "Se raddoppiano le spire per metro e si dimezza I, quanto cambia B ideale?",
+  "Resta uguale",
+  "Raddoppia",
+  "Si dimezza",
+  "Quadruplica",
+  "Il prodotto nI è invariato."
+ ],
+ [
+  "CircuitiMagnetici",
+  "La forza magnetomotrice NI alimenta un flusso in un circuito ideale. Le riluttanze in serie si sommano e, in assenza di dispersione, il flusso rimane comune. Il traferro può essere dominante per la bassa permeabilità rispetto al ferro. Se il materiale satura, un modello con μ costante perde accuratezza.",
+  "Φ = NI/ℛ totale",
+  "Con NI=120 ampere-spire e riluttanza 60000 A/Wb, quale flusso?",
+  "0,002 Wb",
+  "500 Wb",
+  "0,02 Wb",
+  "7200000 Wb",
+  "Si divide 120 per 60000."
+ ],
+ [
+  "ConduttoriCarichi",
+  "In un condensatore piano ideale senza effetti di bordo C è proporzionale a permittività e area e inversa alla distanza. Inserire un dielettrico aumenta C. Se il condensatore è isolato la carica resta costante e diminuisce la tensione; se resta collegato a un generatore ideale la tensione resta fissata e aumenta la carica.",
+  "C=εA/d",
+  "Un condensatore isolato da 4 µF ha 8 µC. Quale V iniziale?",
+  "2 V",
+  "32 V",
+  "0,5 V",
+  "8 V",
+  "V=Q/C."
+ ],
+ [
+  "Conduzione",
+  "Il flusso termico è negativo rispetto al gradiente. Per più strati in serie, la resistenza termica di ciascuno è L/(kA). In regime stazionario senza sorgenti passa la stessa potenza attraverso gli strati. In regime transitorio la capacità termica introduce accumulo e il profilo non è necessariamente lineare.",
+  "R termica=L/(kA)",
+  "Due resistenze termiche in serie sono 2 e 3 K/W. Con 20 K di differenza, potenza?",
+  "4 W",
+  "10 W",
+  "6,67 W",
+  "100 W",
+  "Si divide ΔT per la somma 5."
+ ],
+ [
+  "ConduzioneMetalli",
+  "Nel modello di Drude la conducibilità cresce con la densità di portatori e il tempo medio tra urti. La corrente elettronica convenzionale è opposta alla velocità di deriva degli elettroni. Effetto Peltier e Seebeck descrivono conversioni termoelettriche reciproche; l’effetto Thomson riguarda scambi termici reversibili lungo un conduttore con corrente e gradiente di temperatura.",
+  "J=σ E; σ=nq²τ/m nel modello Drude",
+  "A parità di n e m, se il tempo medio tra urti raddoppia, come varia σ nel modello?",
+  "Raddoppia",
+  "Si dimezza",
+  "Quadruplica",
+  "Resta nulla",
+  "Il tempo τ è al numeratore."
+ ],
+ [
+  "CorrentiAlternate",
+  "Fasori consentono di sommare tensioni sinusoidali con fasi differenti. Si distinguono valori di picco ed efficaci: per una sinusoide il valore efficace è il picco diviso √2. Il fattore di potenza è cos φ e la potenza media è V efficace I efficace cos φ. Una reattanza ideale scambia energia ma non dissipa potenza media.",
+  "P media=V RMS I RMS cos φ",
+  "Con 100 V RMS, 2 A RMS e cos φ=0,8, quale potenza attiva?",
+  "160 W",
+  "200 W",
+  "80 W",
+  "250 W",
+  "100×2×0,8."
+ ],
+ [
+  "DinamMat",
+  "Per un corpo rigido attorno a un asse fisso il momento angolare assiale è Iω e la coppia risultante è Iα se I è costante. L’energia cinetica rotazionale è ½Iω². Un pendolo fisico oscilla attorno al perno con inerzia rispetto al perno e coppia gravitazionale legata alla distanza del baricentro.",
+  "K rot=½Iω²",
+  "Con I=3 kg m² e ω=2 rad/s quanta energia rotazionale?",
+  "6 J",
+  "3 J",
+  "12 J",
+  "9 J",
+  "½×3×4=6."
+ ],
+ [
+  "DiscoMagnetiche",
+  "La continuità normale di B evita sorgenti magnetiche isolate. Integrando la legge di Ampère su un piccolo rettangolo che attraversa l’interfaccia, il salto tangenziale di H è associato alla densità di corrente libera di superficie. In assenza di tale corrente la tangenziale di H è continua, mentre B tangenziale può variare se μ cambia.",
+  "n×(H₂−H₁)=K libera",
+  "Se non c’è corrente libera superficiale, quale componente di H è continua?",
+  "Tangenziale",
+  "Normale sempre",
+  "Ogni componente sempre",
+  "Nessuna",
+  "Il termine di salto tangenziale si annulla."
+ ],
+ [
+  "ElemFluido",
+  "Un fluido fermo non sostiene sforzi di taglio nel modello ideale. La forza di pressione è normale alla superficie. In una colonna a densità variabile si integra ρg lungo la profondità. Il principio di Pascal descrive la trasmissione di una variazione di pressione in un fluido confinato; una pressa idraulica compensa guadagno di forza con spostamento più piccolo.",
+  "F₂/F₁=A₂/A₁ pressa ideale",
+  "A₂ è cinque volte A₁ e F₁=20 N. Quale F₂ ideale?",
+  "100 N",
+  "4 N",
+  "20 N",
+  "500 N",
+  "Le pressioni sono uguali e F scala con A."
+ ],
+ [
+  "Elettrostatica",
+  "L’intensità del campo è definita come forza per unità di carica di prova. Il potenziale è lavoro per unità di carica e la differenza di potenziale esprime il cambiamento energetico. Il principio di sovrapposizione consente di calcolare separatamente i contributi. Per due cariche opposte uguali nel punto medio i potenziali si annullano, mentre i campi puntano nello stesso verso.",
+  "V=Σ kqᵢ/rᵢ",
+  "Al punto medio fra +q e −q uguali, quale relazione vale?",
+  "V nullo e E non nullo",
+  "E e V entrambi nulli",
+  "E nullo e V positivo",
+  "V infinito",
+  "I contributi scalari si annullano e quelli vettoriali si sommano."
+ ],
+ [
+  "Entropia",
+  "Per un gas ideale a capacità termica molare costante la variazione di entropia può essere calcolata scegliendo un cammino reversibile tra gli stati. In un’espansione libera di gas ideale isolato U e T rimangono costanti, ma l’entropia cresce. In uno scambio tra corpi a temperature diverse la produzione totale si calcola sommando le variazioni di entrambi.",
+  "ΔS isoterma gas ideale=nR ln(V₂/V₁)",
+  "Un gas ideale raddoppia il volume a temperatura costante. Quale ΔS?",
+  "nR ln 2",
+  "0",
+  "−nR ln 2",
+  "2nR",
+  "La variazione dipende dal rapporto dei volumi."
+ ],
+ [
+  "Intro",
+  "Una misura richiede un valore numerico, un’unità e una valutazione dell’incertezza. Il metodo scientifico collega ipotesi e previsioni controllabili. La notazione scientifica separa la mantissa dall’ordine dell’esponente, facilitando conversioni. Per il confronto tra stime si mantengono cifre significative coerenti con precisione dei dati.",
+  "1 km=10³ m; 1 mm=10⁻³ m",
+  "Quanto vale 2,5 mm in metri?",
+  "0,0025 m",
+  "0,025 m",
+  "2500 m",
+  "0,25 m",
+  "Si moltiplica per 10⁻³."
+ ],
+ [
+  "IntroMagnetismo",
+  "Le linee di B si chiudono e il flusso netto attraverso una superficie chiusa è nullo. Una carica ferma non subisce forza magnetica; una carica in moto può ricevere una forza trasversa. Le linee di campo illustrano direzione e densità qualitativa, mentre una misura quantitativa usa tesla e weber.",
+  "∮B·dA=0",
+  "Che cosa vale il flusso magnetico netto su una superficie chiusa?",
+  "Zero",
+  "La corrente interna sempre",
+  "−4πGM",
+  "L’area della superficie",
+  "La legge di Gauss magnetica esprime assenza di monopoli nel modello usuale."
+ ],
+ [
+  "IterAttrito",
+  "Il coefficiente statico e quello dinamico descrivono situazioni diverse. Per attrito viscoso lineare la forza è proporzionale e opposta alla velocità. In caduta con peso e resistenza lineare, la velocità limite si raggiunge quando i moduli si eguagliano. L’attrito dissipa energia meccanica e il coefficiente dipende dai materiali e dalle condizioni di contatto.",
+  "v limite=mg/b per attrito viscoso lineare",
+  "Una massa di 2 kg cade con g≈10 e b=4 N s/m. Velocità limite?",
+  "5 m/s",
+  "8 m/s",
+  "20 m/s",
+  "2 m/s",
+  "Si pone mg=bv."
+ ],
+ [
+  "IterAttritoUrto",
+  "In un urto unidimensionale elastico le quantità di moto e l’energia cinetica totali si conservano. Due masse identiche in urto centrale elastico scambiano le velocità. Il coefficiente di restituzione confronta la velocità relativa di separazione con quella di avvicinamento; vale 1 nell’urto elastico ideale e 0 nel perfettamente anelastico.",
+  "e=velocità relativa di separazione/avvicinamento",
+  "Due masse identiche, prima a 3 m/s e seconda ferma, urtano elasticamente in una dimensione. Velocità della seconda dopo?",
+  "3 m/s",
+  "0",
+  "1,5 m/s",
+  "−3 m/s",
+  "Nell’urto ideale si scambiano le velocità."
+ ],
+ [
+  "MeccanicaSist",
+  "Il momento angolare dipende dal polo scelto ed è la somma dei prodotti vettoriali posizione relativa per quantità di moto. La coppia esterna determina la variazione del momento angolare rispetto a un polo inerziale fissato. Se la coppia esterna risultante è nulla, il momento angolare si conserva. Per forza centrale la coppia rispetto al centro è nulla.",
+  "L = r×p; dL/dt=τ est",
+  "Se la forza è parallela alla posizione rispetto al centro, quale coppia genera rispetto al centro?",
+  "Nulla",
+  "Massima",
+  "Pari a rF sempre",
+  "Pari alla quantità di moto",
+  "Il prodotto vettoriale di vettori paralleli si annulla."
+ ],
+ [
+  "MotoPianeti",
+  "L’orbita di Keplero per un punto materiale in campo gravitazionale centrale è determinata da energia e momento angolare. Al perielio la velocità è maggiore perché la distanza è minore e la velocità areolare si conserva. In orbita circolare la gravità fornisce accelerazione centripeta. Il periodo dipende dal raggio e dalla massa del corpo centrale.",
+  "v circolare=√(GM/r)",
+  "Se il raggio quadruplica attorno alla stessa massa, quale velocità circolare si ha rispetto a prima?",
+  "Metà",
+  "Doppia",
+  "Quarto",
+  "Uguale",
+  "La velocità dipende da r alla potenza −1/2."
+ ],
+ [
+  "MotoRelativo",
+  "In un riferimento con origine accelerata si aggiunge una forza apparente pari a −m volte l’accelerazione del riferimento in pura traslazione. Nei riferimenti rotanti compaiono anche termini centrifugo e di Coriolis. Questi termini permettono di scrivere il bilancio usando le coordinate relative; spariscono nei casi inerziali appropriati.",
+  "F apparente = −ma riferimento",
+  "Un autobus accelera verso destra. Nel riferimento traslante dell’autobus, quale verso ha la forza apparente su un passeggero?",
+  "Sinistra",
+  "Destra",
+  "Alto",
+  "Nullo sempre",
+  "È opposta all’accelerazione del riferimento."
+ ],
+ [
+  "MutuaInduzione",
+  "Un induttore si oppone alla variazione della propria corrente mediante fem autoindotta; due circuiti accoppiati scambiano flusso tramite mutua induttanza. Il coefficiente di accoppiamento misura quanto flusso dell’uno concatena l’altro. In un induttore lineare la tensione è L di/dt secondo convenzione passiva. Una corrente continua stabilizzata dà tensione induttiva nulla.",
+  "v=L di/dt",
+  "Con L=0,2 H e variazione 3 A in 0,1 s, modulo della tensione media?",
+  "6 V",
+  "0,6 V",
+  "15 V",
+  "60 V",
+  "0,2×30=6."
+ ],
+ [
+  "OndeElettroMagn",
+  "In una onda piana sinusoidale nel vuoto E e B sono in fase, perpendicolari fra loro e alla propagazione. Il vettore S=(E×B)/μ₀ misura la densità di flusso energetico istantaneo. Per campo elettrico di picco E₀, l’intensità media è proporzionale a E₀². La frequenza e la lunghezza d’onda sono legate a c.",
+  "λ=c/f",
+  "Una onda a 100 MHz nel vuoto ha lunghezza d’onda approssimata?",
+  "3 m",
+  "0,3 m",
+  "30 m",
+  "300 m",
+  "3×10⁸/10⁸=3."
+ ],
+ [
+  "ParametriDielettrici",
+  "La suscettività elettrica lega P a E per un mezzo lineare isotropo. La permittività relativa è 1+χₑ e descrive la risposta del materiale. In presenza di una superficie con cariche libere il salto normale di D è determinato dalla loro densità; la componente tangenziale di E resta continua nel limite elettrostatico.",
+  "ε=ε₀(1+χₑ)",
+  "Con suscettività χₑ=3, quale permittività relativa?",
+  "4",
+  "3",
+  "1/3",
+  "2",
+  "Si aggiunge uno al valore di χₑ."
+ ],
+ [
+  "ParametriMagnetici",
+  "Diamagnetici e paramagnetici hanno suscettività di segno diverso nel regime lineare. I ferromagneti hanno domini, saturazione e isteresi. La permeabilità può essere una funzione del campo, e l’area del ciclo di isteresi rappresenta energia dissipata per unità di volume in un ciclo con la convenzione appropriata.",
+  "M=χₘH in mezzo lineare",
+  "Con H non nullo, quale segno ha la suscettività di un diamagnetico lineare?",
+  "Negativo",
+  "Positivo",
+  "Sempre infinito",
+  "Esattamente uno",
+  "La magnetizzazione indotta è opposta al campo applicato."
+ ],
+ [
+  "PolDielettrici",
+  "La polarizzazione volumetrica non uniforme genera densità di carica legata −div P. Alla superficie la carica legata è P·n. Il campo D incorpora il contributo di polarizzazione e semplifica il bilancio delle cariche libere. In un dielettrico uniforme polarizzato le cariche interne possono essere nulle mentre le superfici opposte hanno cariche legate opposte.",
+  "ρ legata=−∇·P; D=ε₀E+P",
+  "Con P costante nel volume, quale densità legata volumetrica?",
+  "Zero",
+  "Sempre pari al modulo di P",
+  "Infinita",
+  "Dipende solo dalla massa",
+  "La divergenza di un vettore costante si annulla."
+ ],
+ [
+  "PresenzaConduttori",
+  "Le cariche indotte si redistribuiscono per garantire la condizione di potenziale alla superficie. Il metodo delle immagini usa un sistema matematico equivalente nella regione fisica, non una seconda carica reale. Una carica davanti a un piano conduttore a terra subisce attrazione verso il piano per l’effetto delle cariche indotte.",
+  "F=kq²/(2d)², modulo per piano ideale",
+  "Se d raddoppia, come cambia la forza attrattiva?",
+  "Si riduce a un quarto",
+  "Si dimezza",
+  "Raddoppia",
+  "Resta uguale",
+  "La distanza tra carica e immagine è 2d e compare al quadrato."
+ ],
+ [
+  "PrinFluido",
+  "Bernoulli lungo una linea di corrente, nel modello di fluido ideale incomprimibile stazionario, somma pressione, energia cinetica volumetrica e termine gravitazionale. La continuità collega le velocità alle sezioni. In presenza di perdite viscose il bilancio ideale va integrato con perdite di carico. Non si può dedurre sempre la pressione dalla sola velocità se varia anche quota.",
+  "p+½ρv²+ρgz=costante",
+  "In un condotto orizzontale ideale la velocità aumenta. Cosa accade alla pressione statica?",
+  "Diminuisce",
+  "Aumenta",
+  "Resta uguale sempre",
+  "Diventa nulla per forza",
+  "Il termine cinetico aumenta a somma costante."
+ ],
+ [
+  "ProbEntropia",
+  "La termodinamica statistica collega il disordine macroscopicamente misurabile al numero di stati microscopici compatibili. Il terzo principio riguarda il comportamento dell’entropia vicino allo zero assoluto; per un cristallo perfetto con stato fondamentale unico, l’entropia tende a zero. La temperatura zero non è raggiungibile mediante un numero finito di operazioni termodinamiche ideali.",
+  "S=kᵦlnΩ",
+  "Per due sistemi indipendenti con molteplicità Ω₁ e Ω₂, quale molteplicità totale?",
+  "Ω₁Ω₂",
+  "Ω₁+Ω₂",
+  "Ω₁−Ω₂",
+  "Sempre 1",
+  "Ogni microstato del primo può combinarsi con ognuno del secondo."
+ ],
+ [
+  "Processi",
+  "Un processo quasi statico passa attraverso stati di equilibrio prossimi; per essere reversibile servono anche assenza di dissipazioni e differenze finite. I coefficienti termodinamici misurano come volume e pressione reagiscono a temperatura o carico, mantenendo altre variabili fissate. Definire cosa si mantiene costante è essenziale per confrontare derivate.",
+  "β isoterma=−(1/V)(∂V/∂p) a T costante",
+  "Quale processo è necessariamente irreversibile tra questi?",
+  "Espansione libera nel vuoto",
+  "Compressione reversibile ideale",
+  "Isoterma reversibile",
+  " adiabatica reversibile",
+  "L’espansione libera non restituisce spontaneamente sistema e ambiente allo stato iniziale."
+ ],
+ [
+  "PropLiquidi",
+  "La viscosità dinamica misura lo sforzo di taglio rispetto al gradiente di velocità in un fluido newtoniano. La tensione superficiale è energia per area e forza per lunghezza. La legge di Jurin descrive capillarità con angolo di contatto. In un moto rotatorio centrifugo, la distribuzione di pressione varia radialmente per sostenere l’accelerazione centripeta.",
+  "τ taglio=η dv/dy",
+  "Con η=0,01 Pa s e gradiente 200 s⁻¹, quale sforzo di taglio?",
+  "2 Pa",
+  "0,2 Pa",
+  "20 Pa",
+  "20000 Pa",
+  "Si moltiplica la viscosità per il gradiente."
+ ],
+ [
+  "PropMecFluidi",
+  "Densità è massa per volume; comprimibilità descrive la variazione relativa di volume al variare della pressione. Il modulo di comprimibilità è il reciproco della comprimibilità. Un liquido con modulo elevato cambia poco volume sotto pressione. Per gas ideali le variazioni dipendono anche dal percorso termico seguito.",
+  "ρ=m/V",
+  "A massa fissata il volume si riduce alla metà. Come varia la densità?",
+  "Raddoppia",
+  "Si dimezza",
+  "Resta costante",
+  "Quadruplica",
+  "La massa è costante e ρ è inversamente proporzionale a V."
+ ],
+ [
+  "ProprietaMateria",
+  "Il momento magnetico di una spira orienta la sua area secondo la regola della mano destra. La coppia tende ad allinearlo con B e l’energia potenziale è −m·B. Nei materiali i momenti atomici e il loro orientamento contribuiscono alla magnetizzazione. Una distribuzione di magnetizzazione può essere rappresentata mediante correnti legate equivalenti.",
+  "U=−m·B",
+  "Quale orientamento minimizza U in un campo uniforme per modulo m fissato?",
+  "m parallelo a B",
+  "m antiparallelo a B",
+  "m perpendicolare a B",
+  "Qualsiasi orientamento",
+  "Il prodotto scalare è massimo quando i due vettori sono concordi."
+ ],
+ [
+  "ProprietCic",
+  "Per una macchina reversibile il rapporto dei calori scambiati in modulo è il rapporto delle temperature assolute. Il ciclo inverso trasporta calore dalla sorgente fredda alla calda consumando lavoro; il coefficiente di prestazione del refrigeratore può essere maggiore di uno. La scala termodinamica delle temperature si fonda sul comportamento delle macchine reversibili.",
+  "COP frigorifero ideale=T fredda/(T calda−T fredda)",
+  "Con T fredda=270 K, T calda=300 K, quale COP ideale?",
+  "9",
+  "0,9",
+  "0,1",
+  "10",
+  "270/30=9."
+ ],
+ [
+  "RadiazioneElettromagn",
+  "Un conduttore alimentato da correnti variabili può irradiare. Nel campo lontano, il dipolo oscillante produce campi trasversali e il flusso medio di energia attraversa superfici sferiche. Il diagramma angolare dipende dall’orientamento della sorgente; l’asse del dipolo ha un nullo di radiazione. Potenza totale e intensità locale vanno distinte.",
+  "I ∝ 1/r² nel campo lontano a direzione fissa",
+  "Se la distanza triplica, come cambia l’intensità nella stessa direzione?",
+  "Un nono",
+  "Un terzo",
+  "Nove volte maggiore",
+  "Invariata",
+  "La potenza si distribuisce su area crescente come r²."
+ ],
+ [
+  "RelElettroMagn",
+  "Le quattro equazioni di Maxwell legano sorgenti e campi. Gauss elettrica lega divergenza di E alla carica; Gauss magnetica impone divergenza nulla di B; Faraday lega circuitazione di E alla variazione di B; Ampère-Maxwell lega circuitazione di B a corrente e variazione di E. Nel vuoto senza sorgenti sono compatibili con onde che si propagano alla velocità c.",
+  "c=1/√(μ₀ε₀)",
+  "Quale legge spiega il campo elettrico non conservativo indotto da B variabile?",
+  "Faraday",
+  "Gauss magnetica da sola",
+  "Legge di Coulomb statica da sola",
+  "Legge di Boyle",
+  "La circuitazione elettrica dipende dal flusso magnetico variabile."
+ ],
+ [
+  "ResistivitaElettrica",
+  "La resistività elettrica dipende da materiale e temperatura. La conducibilità è il suo reciproco. Per un mezzo isotropo la legge locale E=ρJ consente di descrivere correnti in geometrie non filiformi; nelle geometrie estese occorre risolvere la distribuzione del potenziale e la conservazione di J. Il semplice R=ρL/A vale per un percorso uniforme.",
+  "σ=1/ρ",
+  "Se ρ raddoppia, come varia la conducibilità?",
+  "Si dimezza",
+  "Raddoppia",
+  "Quadruplica",
+  "Resta costante",
+  "Conducibilità e resistività sono reciproche."
+ ],
+ [
+  "Richiami",
+  "Una coordinata dipende dalla scelta dell’origine, un vettore differenza descrive lo spostamento. Il prodotto scalare restituisce uno scalare e il prodotto vettoriale una direzione ortogonale secondo la regola della mano destra. La norma è la radice della somma dei quadrati delle coordinate in assi ortonormali. In polari si identifica anche il quadrante.",
+  "‖v‖=√(vₓ²+vᵧ²+v𝑧²)",
+  "Qual è il modulo di (2,3,6)?",
+  "7",
+  "11",
+  "49",
+  "6",
+  "La somma dei quadrati è 4+9+36=49."
+ ],
+ [
+  "RichiamiInfini",
+  "La derivata di un prodotto usa entrambi i contributi. Una derivata di ordine superiore descrive il cambiamento di una derivata precedente. Per una funzione differenziabile, piccoli incrementi si approssimano con f′(x)dx. Un flesso non coincide necessariamente con un estremo: riguarda un cambio di concavità.",
+  "df≈f′(x)dx",
+  "Per f(x)=x² in x=3 con dx=0,01 quale differenziale?",
+  "0,06",
+  "0,01",
+  "0,09",
+  "0,3",
+  "La derivata è 6 e si moltiplica per 0,01."
+ ],
+ [
+  "RichiamiInteg",
+  "L’integrale di una grandezza variabile accumula contributi infinitesimi. Per una funzione continua, derivare l’integrale con estremo superiore variabile restituisce l’integrando. Un’equazione differenziale di primo ordine può essere risolta separando le variabili quando la forma lo consente. Si applica poi la condizione iniziale per fissare la costante.",
+  "ẋ=−kx ⇒ x(t)=x₀exp(−kt)",
+  "Con x₀=10 e k=2, quanto vale x(0,5)?",
+  "10/e",
+  "10e",
+  "5",
+  "0",
+  "kt=1, quindi fattore exp(−1)."
+ ],
+ [
+  "SorgentiOnde",
+  "Un’antenna converte segnali elettrici variabili in campi elettromagnetici che si propagano. Le linee di trasmissione guidano il segnale con una velocità che dipende dal mezzo. Terminarle alla loro impedenza caratteristica riduce le riflessioni. Se un carico riflette parte dell’onda, possono formarsi variazioni spaziali di ampiezza.",
+  "Γ=(Z carico−Z₀)/(Z carico+Z₀)",
+  "Una linea da 75 Ω è chiusa su 75 Ω. Quanto vale Γ?",
+  "0",
+  "1",
+  "−1",
+  "0,5",
+  "Il numeratore è nullo."
+ ],
+ [
+  "Termologia",
+  "La temperatura assoluta si collega all’equilibrio termico. Per gas ideali il prodotto pressione-volume è proporzionale alla quantità di materia e temperatura assoluta. In un termometro a gas a volume costante la pressione consente di risalire alla temperatura dopo calibrazione. La dilatazione termica di solidi viene spesso approssimata linearmente su intervalli limitati.",
+  "pV=nRT",
+  "Un gas ideale a p costante passa da 300 a 600 K. Come varia V?",
+  "Raddoppia",
+  "Si dimezza",
+  "Quadruplica",
+  "Resta invariato",
+  "Con pressione e moli costanti V∝T."
+ ],
+ [
+  "TipologieCampoElettrostatico",
+  "Una piastra infinita isolante uniformemente carica produce un campo di modulo σ/(2ε₀) per lato. In prossimità immediata di una superficie conduttrice in equilibrio la componente normale vale σ/ε₀. Per un filo infinito si sceglie un cilindro coassiale e si ottiene un campo inverso alla distanza. Le formule richiedono le simmetrie ideali dichiarate.",
+  "E filo=λ/(2πε₀r)",
+  "Se la distanza da un filo infinito raddoppia, come varia E?",
+  "Si dimezza",
+  "Si riduce a un quarto",
+  "Raddoppia",
+  "Resta uguale",
+  "La dipendenza radiale è 1/r."
+ ],
+ [
+  "TipoMoti",
+  "Il numero di Reynolds confronta inerzia e viscosità ed è adimensionale. Nel moto in un tubo circolare, i valori di soglia si interpretano come indicazioni dipendenti dalle condizioni, non come una legge assoluta. Un tubo di Pitot permette di stimare velocità dalla differenza fra pressione totale e statica nel regime ideale. I vortici descrivono rotazione locale del fluido.",
+  "Re=ρvL/η",
+  "Se la viscosità raddoppia mantenendo ρ,v,L, come cambia Re?",
+  "Si dimezza",
+  "Raddoppia",
+  "Invariato",
+  "Quadruplica",
+  "La viscosità è al denominatore."
+ ],
+ [
+  "Trasformazioni",
+  "Per un gas ideale, in una trasformazione isocora il lavoro di espansione è nullo, in una isobara reversibile vale pΔV. Un’adiabatica reversibile di gas ideale con capacità termiche costanti soddisfa pV^γ=costante. Nell’isoterma reversibile U resta invariata e Q compensa il lavoro. Prima del calcolo si sceglie la legge del cammino.",
+  "L isobara=p(V₂−V₁)",
+  "A pressione 200 kPa un gas aumenta il volume di 0,01 m³. Lavoro uscente?",
+  "2 kJ",
+  "20 kJ",
+  "200 J",
+  "0 J",
+  "200000×0,01=2000 J."
+ ]
+]) {
+    const source=stem+'.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'phys-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
