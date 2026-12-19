@@ -7085,3 +7085,345 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'analisi-deep-'+source,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Tecniche e progettazione dei sistemi di controllo';
+  for(const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "ModelliFisici",
+  "Per ricavare un modello si identificano grandezze che accumulano energia o materia: livello, temperatura, posizione, velocità, tensione del condensatore e corrente dell’induttore. Si scrive un bilancio e si completano le relazioni costitutive. Nel sistema massa-molla-smorzatore la risultante delle forze è mẍ, con richiamo −kx e attrito viscoso −bẋ. La scelta dello stato rende esplicita la memoria del sistema.",
+  "mẍ+bẋ+kx=F",
+  "Con m=2, b=1, k=3, x=1, ẋ=2 e F=9, quanto vale ẍ?",
+  "2",
+  "4",
+  "−2",
+  "3",
+  "9−2−3=4 N e si divide per 2 kg."
+ ],
+ [
+  "LineaTempDiscr",
+  "Per un modello discreto x[k+1]=Ax[k]+Bu[k], la risposta libera è Aᵏx[0]; la risposta forzata somma ingressi passati pesati dalle potenze di A. Una dinamica scalare stabile ha modulo dell’autovalore minore di uno. Campionare un sistema continuo con mantenimento di ordine zero produce A_d=e^(AT) e una matrice B_d ottenuta integrando il contributo di B durante un intervallo.",
+  "A_d=e^(AT)",
+  "Un modo continuo ha λ=−2 e T=0,5 s. Autovalore discreto?",
+  "e⁻¹",
+  "−1",
+  "e¹",
+  "−2",
+  "e^(−2×0,5)=e⁻¹."
+ ],
+ [
+  "SchBlo",
+  "Per ridurre uno schema, si scrivono le equazioni dei nodi somma e si sostituiscono le uscite. In cascata G₁G₂, in parallelo G₁+G₂. Per la retroazione negativa con misura H, y=G(r−Hy) e quindi y/r=G/(1+GH). Spostare un nodo o un punto di prelievo richiede compensare con il blocco appropriato. La riduzione algebrica può nascondere modalità interne.",
+  "T=G/(1+GH)",
+  "G=6, H=1/3, retroazione negativa. Quanto vale T?",
+  "2",
+  "3",
+  "6",
+  "18",
+  "6/(1+2)=2."
+ ],
+ [
+  "LuoRad",
+  "Il luogo delle radici parte dai poli di anello aperto per K=0 e termina agli zeri finiti o all’infinito. Per retroazione negativa i punti del luogo soddisfano condizioni di angolo e modulo di KG(s). Sul reale, nella costruzione standard, appartengono al luogo i tratti con numero dispari di poli e zeri reali alla loro destra. Si controllano margini e vincoli dinamici scegliendo il K.",
+  "K=1/abs(G(s)) sul luogo standard",
+  "Un candidato soddisfa la condizione d’angolo e abs(G)=0,25. Quale K lo realizza?",
+  "4",
+  "0,25",
+  "2",
+  "−4",
+  "Il modulo di KG deve essere unitario."
+ ],
+ [
+  "RegolaPID",
+  "Nella forma parallela il PID somma proporzionale, integrale e derivativo. L’integrale migliora l’errore statico, il derivativo può anticipare variazioni ma amplifica rumore e va filtrato. L’anti-windup corregge l’accumulo quando l’attuatore satura. La taratura deve valutare sovraelongazione, assestamento, risposta ai disturbi e ampiezza del comando.",
+  "C(s)=Kp+Ki/s+Kd s",
+  "Con Kd=0, Kp=2 e Ki=3, quale tipo di regolatore?",
+  "PI",
+  "PD",
+  "P puro",
+  "D puro",
+  "Manca soltanto la componente derivativa."
+ ],
+ [
+  "StiBay",
+  "Nel metodo bayesiano la posterior è proporzionale a prior per likelihood. La normalizzazione è la probabilità dell’evidenza. Una stima puntuale dipende dal costo: con perdita quadratica si usa media a posteriori, con perdita assoluta mediana. La MAP sceglie la modalità della distribuzione posteriore. In misure successive si può aggiornare ricorsivamente la prior con la posterior precedente.",
+  "P(A dato B)=P(B dato A)P(A)/P(B)",
+  "Con prior 0,4 e likelihood 0,5 per A, evidenza 0,25, quale posterior?",
+  "0,8",
+  "0,2",
+  "0,4",
+  "0,5",
+  "0,5×0,4/0,25=0,8."
+ ],
+ [
+  "FilKal",
+  "Il filtro di Kalman alterna predizione e aggiornamento. La predizione propaga stato e covarianza attraverso A e aggiunge il rumore di processo Q. Nell’aggiornamento il guadagno pesa l’innovazione usando covarianza predetta e rumore di misura R. Se il modello è lineare e rumori gaussiani con ipotesi standard, produce la stima condizionale a minima varianza. Covarianze errate alterano il peso delle misure.",
+  "K=P⁻Cᵀ(CP⁻Cᵀ+R)⁻¹",
+  "Nel caso scalare C=1, P⁻=4 e R=1, quale K?",
+  "0,8",
+  "0,2",
+  "4",
+  "5",
+  "4/(4+1)=0,8."
+ ],
+ [
+  "OttStaDetVin",
+  "Un vincolo di uguaglianza restringe le direzioni ammissibili. Per condizioni regolari si annulla il gradiente della Lagrangiana rispetto a variabili e moltiplicatori. Per disuguaglianze, le condizioni KKT includono fattibilità, stazionarietà, segno dei moltiplicatori e complementarità. Un vincolo inattivo ha moltiplicatore nullo. La sufficienza richiede ulteriori proprietà come convessità.",
+  "∇f+λ∇g=0, g=0",
+  "Minimizzare x² con x≥3. Qual è x ottimo?",
+  "3",
+  "0",
+  "−3",
+  "Infinito",
+  "Il minimo non vincolato 0 è fuori dall’insieme, quindi vale il bordo."
+ ],
+ [
+  "AppEmpStim",
+  "Il metodo dei minimi quadrati minimizza il residuo y−Φθ. Se Φ ha colonne indipendenti, θ̂=(ΦᵀΦ)⁻¹Φᵀy. Nel modello lineare con errori centrati e omoschedastici incorrelati, Gauss-Markov stabilisce la minima varianza tra stimatori lineari non distorti. La stima ricorsiva aggiorna i parametri a ogni osservazione; un fattore di oblio può ridurre il peso dei dati remoti in sistemi variabili.",
+  "θ̂=(ΦᵀΦ)⁻¹Φᵀy",
+  "Se y=θu e le misure sono u=(1,2), y=(2,4), quale stima LS?",
+  "2",
+  "4",
+  "1",
+  "0",
+  "Entrambi i dati coincidono esattamente quando θ=2."
+ ],
+ [
+  "AssAuto",
+  "Con stato non misurabile si implementa u=−K x̂ usando la stima. L’errore e=x−x̂ evolve con A−LC se l’ingresso è noto e il modello corretto. In coordinate (x,e) il ciclo ha matrice triangolare a blocchi; il principio di separazione consente di scegliere K e L distintamente se valgono stabilizzabilità e rilevabilità. Un integratore dell’errore può correggere scarti statici, ma aggiunge dinamica e richiede nuova verifica.",
+  "x̂̇=A x̂+Bu+L(y−C x̂)",
+  "Con A=2,C=1,L=5 quale polo di errore dell’osservatore?",
+  "−3",
+  "3",
+  "7",
+  "−7",
+  "A−LC=2−5."
+ ],
+ [
+  "DinamLineaTempo",
+  "La matrice di transizione e^(At) risolve il sistema autonomo lineare. La risposta completa aggiunge l’integrale della transizione applicata all’ingresso. In forma diagonale ogni modo ha esponenziale separato; blocchi di Jordan introducono anche fattori polinomiali. Autovalori a parte reale negativa garantiscono decadimento esponenziale nel modello lineare autonomo.",
+  "x(t)=e^(At)x₀+∫₀ᵗ e^(A(t−τ))Bu(τ)dτ",
+  "A=diag(−1,−3), quale modo decade più rapidamente?",
+  "Quello associato a −3",
+  "Quello associato a −1",
+  "Entrambi identici",
+  "Nessuno",
+  "La parte reale più negativa riduce il modo più velocemente."
+ ],
+ [
+  "FunTra (1)",
+  "Una funzione di trasferimento razionale associa poli ai modi visibili, zeri alla struttura di trasmissione. Il grado relativo determina proprietà ad alta frequenza e realizzabilità propria. Nel caso secondo ordine standard, la pulsazione naturale e lo smorzamento ricavano la posizione dei poli. Un polo reale negativo produce esponenziale, una coppia complessa stabile oscillazione smorzata.",
+  "G(s)=ωn²/(s²+2ζωn s+ωn²)",
+  "Per ζ=1, come si classifica il modello secondo ordine standard?",
+  "Criticamente smorzato",
+  "Instabile",
+  "Non smorzato",
+  "Con due poli puramente immaginari",
+  "Il discriminante è zero e i poli coincidono a −ωn."
+ ],
+ [
+  "FunTra",
+  "Con stato iniziale nullo trasformare equazioni differenziali converte derivazioni in potenze di s. Per un modello di stato G(s)=C(sI−A)⁻¹B+D. Il passaggio D è il contributo diretto. Il trasferimento riguarda il comportamento ingresso-uscita e non mostra necessariamente tutti i modi interni dopo cancellazioni.",
+  "G=C(sI−A)⁻¹B+D",
+  "Con A=−2,B=3,C=2,D=0 quale G scalare?",
+  "6/(s+2)",
+  "3/(s−2)",
+  "2/(s+3)",
+  "6s",
+  "Si calcola C×B/(s−A)."
+ ],
+ [
+  "IntroStat",
+  "Media e covarianza caratterizzano statistiche di primo e secondo ordine. Per una somma pesata di misure indipendenti, la varianza somma i quadrati dei pesi per le singole varianze. Se le misure sono correlate entrano termini di covarianza. Rumore centrato non implica necessariamente gaussianità o indipendenza temporale.",
+  "Var(aX+bY)=a²Var(X)+b²Var(Y)+2ab cov(X,Y)",
+  "Due misure indipendenti con varianza 4 vengono mediate. Quale varianza?",
+  "2",
+  "4",
+  "8",
+  "1",
+  "I pesi 1/2 danno 1+1=2."
+ ],
+ [
+  "Intro",
+  "Un controllo automatizzato combina processo, sensore, segnale di riferimento, controllore e attuatore. La retroazione monitora lo scostamento e corregge il comando. I disturbi possono agire in punti differenti, e il rumore di misura non è lo stesso di un disturbo fisico sull’impianto. Un progetto deve rispettare limiti fisici e mantenere stabilità in presenza di incertezza.",
+  "e=r−y per retroazione unitaria negativa",
+  "Se r=5 e y=7, quale errore?",
+  "−2",
+  "2",
+  "12",
+  "−12",
+  "Il riferimento meno la misura è 5−7."
+ ],
+ [
+  "LemmaFond",
+  "Nell’ottimizzazione stocastica si distingue decisione presa prima della realizzazione dell’incertezza da quella che può dipendere dallo scenario. Il valore dell’informazione perfetta quantifica il miglioramento ottenibile osservando prima lo scenario. Nel problema del venditore si sceglie quantità affrontando costi di eccedenza e carenza; l’ottimo può essere individuato da un quantile della domanda sotto ipotesi standard.",
+  "E[min C] ≤ min E[C]",
+  "Due scenari equiprobabili: costo A=(0,8), B=(8,0). Costo atteso minimo con una sola azione fissa?",
+  "4",
+  "0",
+  "8",
+  "16",
+  "Entrambe le azioni fisse costano mediamente 4."
+ ],
+ [
+  "MetodiTaratura",
+  "I metodi empirici ricavano parametri da una risposta al gradino oppure da caratteristiche della risposta in frequenza. Una taratura produce ipotesi iniziali che vanno misurate in simulazione o sull’impianto con protezioni adeguate. Guadagno elevato migliora la prontezza ma può consumare margini e saturare l’attuatore. Derivata filtrata e anti-windup sono elementi di realizzazione importanti.",
+  " ",
+  "Quale osservazione indica che occorre controllare il windup?",
+  "Comando al limite e integratore che continua a crescere",
+  "Errore nullo e comando contenuto",
+  "Misura stabile senza saturazione",
+  "Setpoint costante e uscita esatta",
+  "L’accumulo non può più modificare l’ingresso reale."
+ ],
+ [
+  "ModelliInfluenza",
+  "Le variabili in un diagramma di influenza sono collegate da relazioni causali o dipendenze del modello. Segno e intensità devono essere distinti; un anello di rinforzo può amplificare uno scostamento, uno di bilanciamento tende a opporvisi. La dinamica effettiva dipende però da ritardi, guadagni e non linearità. Si può passare al modello quantitativo usando bilanci e relazioni costitutive.",
+  " ",
+  "Un ciclo ha due archi negativi. Quale segno complessivo?",
+  "Positivo",
+  "Negativo",
+  "Nullo",
+  "Non definito per definizione",
+  "Il prodotto di due segni negativi è positivo."
+ ],
+ [
+  "ModelliTrasferimento",
+  "Un modello di trasferimento esprime la risposta con condizioni iniziali nulle. Il guadagno statico descrive il valore finale per un ingresso costante solo se l’anello è stabile e il valore finale esiste. Il grado del denominatore e i poli descrivono i modi visibili; uno zero può modificare transitorio e risposta in frequenza senza cambiare l’ordine interno.",
+  "valore finale per gradino A = A G(0) se applicabile",
+  "Per G=2/(5s+1), costante di tempo?",
+  "5 s",
+  "2 s",
+  "0,2 s",
+  "1 s",
+  "Si confronta con K/(τs+1)."
+ ],
+ [
+  "OttimDinam",
+  "In ottimizzazione dinamica, una traiettoria ammissibile soddisfa equazioni di stato e vincoli a ogni istante. Il costo può penalizzare stato, comando e risultato terminale. Le decisioni hanno effetti intertemporali. Una formulazione quadratica lineare conduce, sotto ipotesi opportune, a leggi di retroazione e equazioni di Riccati; vincoli rigidi richiedono un’ottimizzazione adatta.",
+  "J=Σ(xᵀQx+uᵀRu)+costo terminale",
+  "Quale matrice pesa direttamente lo sforzo di comando?",
+  "R",
+  "Q soltanto",
+  "A",
+  "C",
+  "Il termine uᵀRu penalizza il comando."
+ ],
+ [
+  "OttimiDinamica",
+  "Il principio di Bellman usa il costo ottimo futuro come parte del costo corrente. Si definisce una funzione valore terminale e si procede all’indietro. Una politica ottima dipende dallo stato e dal tempo; un piano aperto può essere distinto dalla politica quando osservazioni e disturbi cambiano la traiettoria.",
+  "Vₖ(x)=minᵤ[cₖ+Vₖ₊₁(f(x,u))]",
+  "Da uno stato, costo immediato 3 e costo futuro ottimo 5. Costo totale di questa azione?",
+  "8",
+  "5",
+  "3",
+  "15",
+  "I costi additivi si sommano."
+ ],
+ [
+  "OttStaDet",
+  "Per problemi differenziabili non vincolati un punto di minimo interno ha gradiente nullo. Una Hessiana positiva definita nel punto stazionario è condizione sufficiente per un minimo locale stretto. Per funzioni convesse ogni minimo locale è globale. Nel caso quadratico si può risolvere un sistema lineare; se la Hessiana è singolare possono esistere direzioni piatte.",
+  "∇f=0; H positiva definita ⇒ minimo locale stretto",
+  "Per f(x,y)=x²+2y², quale punto minimizza?",
+  " (0,0)",
+  "(1,1)",
+  "(0,1)",
+  "(−1,0)",
+  "Entrambi i termini sono non negativi e si annullano insieme solo all’origine."
+ ],
+ [
+  "ProcessiStoca",
+  "In un processo stazionario in senso lato la media è costante e la covarianza dipende dal ritardo. Rumore bianco ha covarianza nulla per ritardi non nulli, ma indipendenza è una proprietà più forte. Una dinamica filtrante può trasformare un rumore bianco in processo correlato. La covarianza a ritardo zero è la varianza per processi centrati.",
+  "R(0)=Var(X) per processo a media zero",
+  "Una media mobile x[k]+x[k−1] alimentata da rumore bianco produce campioni adiacenti generalmente cosa?",
+  "Correlati",
+  "Sempre indipendenti",
+  "Sempre nulli",
+  "Identici in ogni istante",
+  "Condividono un termine di ingresso."
+ ],
+ [
+  "RadProb",
+  "Il luogo delle radici permette di scegliere parametri per collocare poli entro regioni che soddisfano stabilità e prestazioni. Per una coppia complessa parte reale negativa controlla inviluppo, smorzamento relativo controlla sovraelongazione nel modello standard. Si può aggiungere un compensatore per modificare il luogo: dopo la sintesi si verifica la risposta completa, anche con zeri e dinamiche aggiuntive.",
+  "ζ=−Re(p)/abs(p)",
+  "Per polo −3+j4, quale smorzamento relativo?",
+  "0,6",
+  "0,8",
+  "1,4",
+  "−0,6",
+  "Il modulo è 5 e il rapporto 3/5."
+ ],
+ [
+  "RitPian",
+  "Nel piano delle fasi si tracciano direzioni del flusso e traiettorie. Gli equilibri sono zeri del campo vettoriale. Per sistemi lineari piani, due autovalori negativi reali danno nodo attrattivo, una coppia complessa con parte reale negativa un fuoco attrattivo, segni opposti una sella. In un sistema non lineare la linearizzazione locale può non essere conclusiva se l’equilibrio non è iperbolico.",
+  " ",
+  "Autovalori −1±2j: classificazione locale lineare?",
+  "Fuoco attrattivo",
+  "Sella",
+  "Nodo repulsivo",
+  "Centro non smorzato",
+  "Parte reale negativa e parte immaginaria non nulla."
+ ],
+ [
+  "SisDinInv",
+  "Invertire un sistema ne scambia poli e zeri e può rendere il trasferimento improprio. Uno zero nel semipiano destro rende instabile l’inverso causale razionale se resta dopo semplificazione. Un ritardo puro richiederebbe anticipo nell’inverso, quindi non causalità. Anche un inverso stabile può amplificare il rumore dove il guadagno originale è piccolo.",
+  "G inverso=1/G",
+  "Per G=1/(s+1), l’inverso s+1 è quale tipo?",
+  "Improprio, richiede derivazione ideale",
+  "Un semplice passa-basso proprio",
+  "Un integratore",
+  "Un puro guadagno costante",
+  "Il numeratore ha grado maggiore del denominatore."
+ ],
+ [
+  "SisDin",
+  "Lo stato iniziale riassume la memoria. L’ingresso modifica la traiettoria e l’uscita misura una combinazione dello stato e dell’eventuale passaggio diretto. Un equilibrio per ingresso costante annulla la dinamica in tempo continuo; nel discreto soddisfa x*=f(x*,u*). Stabilità riguarda le traiettorie vicine e non si deduce soltanto dal valore dell’equilibrio.",
+  "x*=Ax*+Bu* in discreto lineare",
+  "Per x[k+1]=0,5x[k]+2 con ingresso costante incorporato, quale equilibrio?",
+  "4",
+  "2",
+  "1",
+  "0",
+  "Si risolve x=0,5x+2."
+ ],
+ [
+  "Stima",
+  "La stima misura l’accordo tra dati e modello. Identificabilità richiede che parametri diversi producano comportamenti distinguibili nell’esperimento. Nei minimi quadrati si analizza il rango dei regressori e l’effetto dell’incertezza; un forte condizionamento rende le stime sensibili al rumore. È importante separare stima da validazione e controllare i residui.",
+  "J(θ)=‖y−Φθ‖²",
+  "Se il parametro θ=2 produce le stesse uscite di θ=3 per tutti gli ingressi osservati, quale problema emerge?",
+  "Mancanza di identificabilità con quei dati",
+  "Stabilità sicuramente perfetta",
+  "Errore di arrotondamento sempre nullo",
+  "Unica stima garantita",
+  "I dati non permettono di discriminare i valori."
+ ],
+ [
+  "TecAss",
+  "La posizione degli autovalori si controlla tramite la retroazione u=−Kx e il test di raggiungibilità. Un sistema raggiungibile ammette assegnazione arbitraria di poli compatibili con coefficienti reali. Nella forma canonica controllabile i coefficienti del polinomio caratteristico sono direttamente collegati alle componenti del guadagno. Il feedforward può correggere il guadagno statico senza alterare la posizione dei poli, se configurato come ingresso esterno.",
+  "R=[B,AB,…,Aⁿ⁻¹B]",
+  "Con sistema di ordine 3 e rango R=3, quale proprietà?",
+  "Raggiungibilità completa",
+  "Osservabilità garantita da sola",
+  "Instabilità obbligatoria",
+  "Assenza di ingresso",
+  "Il rango copre tutto lo spazio di stato."
+ ],
+ [
+  "TeoriaStima",
+  "La distribuzione campionaria dello stimatore consente di valutare bias, precisione e consistenza. Uno stimatore è consistente se converge al parametro secondo le condizioni previste quando aumentano i dati. Il MSE combina bias quadratico e varianza. Uno stimatore con bias piccolo ma varianza elevata può avere MSE superiore a uno con moderata distorsione e maggiore precisione.",
+  "MSE=Var(θ̂)+bias²",
+  "Stimatore A: bias 0,varianza 4; B: bias 1,varianza 2. Chi ha MSE minore?",
+  "B",
+  "A",
+  "Uguali",
+  "Non calcolabile",
+  "A=4, B=2+1=3."
+ ]
+]){
+    const source=stem.replace(' (1)','')+'_Mercatorum'+(stem.endsWith(' (1)')?' (1)':'')+'.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a.trim()+'. '+explanation;
+    BANK.push({id:'sdc-deep-'+stem,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
+  }
+}
