@@ -31,7 +31,7 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
     def do_GET(self):
         name = self.path.split('?', 1)[0].lstrip('/') or 'index.html'
-        if name not in {'index.html','app.js','questions.js','notes.js','lezioni.js','economia.js','economia_extra.js','reti_prime.js','reti_altre.js','reti_finali.js','telecom_inizio.js','materie.js','style.css'}:
+        if name not in {'index.html','app.js','questions.js','notes.js','lezioni.js','economia.js','economia_extra.js','reti_prime.js','reti_altre.js','reti_finali.js','telecom_inizio.js','materie.js','esercizi_numerici.js','style.css'}:
             self.send_error(404); return
         raw = (ROOT / name).read_bytes()
         ctype = 'text/html' if name.endswith('.html') else 'text/css' if name.endswith('.css') else 'application/javascript'
