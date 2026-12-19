@@ -117,3 +117,333 @@ const ECON_EXTRA = [
 ['Per stimare correttamente il risultato occorre considerare:','Costi e ricavi di competenza e assestamenti','Solo gli incassi del giorno','Solo il capitale iniziale','Solo il numero di dipendenti','L’attribuzione temporale può richiedere rettifiche e integrazioni.']]]
 ];
 ECON_EXTRA.forEach(([file, approfondimento, qs],i)=>{const lesson=LESSONS.find(l=>l.subject==='Economia aziendale'&&l.file===file);if(!lesson)throw Error('Dispensa non trovata: '+file);lesson.text+='\n\nAPPROFONDIMENTO\n'+approfondimento;qs.forEach((v,j)=>{if(v.length!==6)throw Error('Domanda non valida '+file+' '+j);const [question,correct,a,b,c,explanation]=v;BANK.push({id:`economia-extra-${i}-${j}`,subject:'Economia aziendale',topic:lesson.title,question,options:[correct,a,b,c],correct:0,explanation,source:file})})});
+
+{
+  const subject='Economia aziendale';
+  for(const [source,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "IntroAzie_Mercatorum.pdf",
+  "La scarsità nasce dal confronto tra bisogni potenzialmente ampi e risorse limitate. Il costo opportunità è il valore della migliore alternativa sacrificata. L’efficienza riguarda l’uso delle risorse rispetto ai risultati, l’efficacia il raggiungimento dell’obiettivo. Una scelta aziendale può avere costi espliciti monetari e costi impliciti legati a risorse proprie. L’economia aziendale studia l’organizzazione e la gestione delle unità economiche.",
+  " ",
+  "Un imprenditore utilizza un immobile proprio rinunciando a 1000 euro di affitto mensile. Che relazione ha con la scelta?",
+  "È un costo opportunità",
+  "È sempre una passività bancaria",
+  "È un ricavo di vendita",
+  "È un incasso effettivo",
+  "L’alternativa sacrificata è l’affitto a terzi."
+ ],
+ [
+  "AziendaConcetti.pdf",
+  "L’azienda è un sistema coordinato di persone e mezzi orientato a finalità definite. Si distingue impresa orientata alla produzione per il mercato da unità con finalità differenti, pur condividendo esigenze di equilibrio. Soggetto giuridico identifica il centro di diritti e obblighi; soggetto economico riguarda il potere decisionale. Economicità richiede continuità e adeguata relazione fra risorse impiegate e risultati, non un utile isolato.",
+  " ",
+  "Quale concetto identifica chi esercita l’indirizzo economico fondamentale?",
+  "Soggetto economico",
+  "Solo soggetto giuridico per definizione",
+  "Cliente occasionale",
+  "Fornitore di cancelleria",
+  "Il controllo delle decisioni è il criterio rilevante."
+ ],
+ [
+  "TeoDellImpre_Mercatorum.pdf",
+  "La teoria neoclassica analizza produzione, costi e scelta delle quantità; la teoria dei costi di transazione spiega i confini dell’impresa confrontando mercato e gerarchia. L’incertezza e gli investimenti specifici aumentano esigenze contrattuali. L’approccio delle risorse considera competenze e conoscenze come fonti di vantaggio. Le teorie sono complementari: spiegano perché organizzare attività internamente e come utilizzare capacità distintive.",
+  " ",
+  "Una lavorazione richiede un macchinario esclusivo non riutilizzabile per altri partner. Quale variabile rende significativa la scelta make-or-buy?",
+  "Specificità dell’investimento",
+  "Solo dimensione del logo",
+  "Sola età del cliente",
+  "Eliminazione di tutti i costi",
+  "Un asset specifico accresce dipendenza e costi di rinegoziazione."
+ ],
+ [
+  "TeoDellImpreObbi_Mercatorum.pdf",
+  "La teoria dell’agenzia tratta la delega fra principale e agente con informazione asimmetrica e obiettivi potenzialmente differenti. Una retribuzione legata a indicatori può avvicinare gli incentivi ma deve considerare ciò che l’agente controlla e i rischi di comportamenti opportunistici. Gli stakeholder includono soggetti che contribuiscono o subiscono effetti. Il valore di lungo termine dipende dall’equilibrio tra risultati, rischi e relazioni.",
+  " ",
+  "Un dirigente sceglie operazioni che aumentano il bonus corrente ma peggiorano il risultato futuro. Quale problema emerge?",
+  "Disallineamento degli incentivi di agenzia",
+  "Rotazione delle scorte per definizione",
+  "Errore di somma del prezzo",
+  "Assenza di stakeholder",
+  "Il contratto premia un obiettivo temporale diverso da quello del principale."
+ ],
+ [
+  "OrgaAzie_Mercatorum.pdf",
+  "La struttura organizzativa distribuisce compiti, autorità e responsabilità. Funzionale raggruppa competenze, divisionale raggruppa risultati o mercati, matrice incrocia più dimensioni. Il coordinamento può avvenire con gerarchia, standard o collegamenti laterali. Gli obiettivi di unità devono essere compatibili con le interdipendenze del processo. Efficienza locale non equivale necessariamente a efficienza aziendale.",
+  " ",
+  "Quale schema raggruppa tipicamente produzione, marketing e amministrazione?",
+  "Funzionale",
+  "Divisionale per prodotto",
+  "Matrice per forza",
+  "Rete senza reparti",
+  "Raggruppa le attività per specializzazione."
+ ],
+ [
+  "OpGestConcBase.pdf",
+  "La gestione comprende operazioni di finanziamento, investimento, trasformazione e disinvestimento. Ogni operazione può avere effetti finanziari e/o economici di natura diversa. Un prestito aumenta liquidità e debiti senza generare ricavo; un acquisto può generare costo o immobilizzazione; una vendita genera ricavo e incasso o credito. I flussi economici sono imputati per competenza, quelli finanziari descrivono disponibilità, crediti e debiti.",
+  " ",
+  "Quale operazione aumenta cassa e debiti senza produrre un ricavo?",
+  "Ottenimento di un mutuo",
+  "Vendita in contanti di merce",
+  "Rilevazione di ammortamento",
+  "Incasso di un ricavo non registrato",
+  "Il finanziamento è un apporto di risorse da restituire."
+ ],
+ [
+  "TavoValoReddi_Mercatorum.pdf",
+  "La tavola dei valori confronta impieghi e fonti. Le attività rappresentano risorse e diritti, le passività obbligazioni, il netto differenza residuale. I valori economici di esercizio mostrano costi e ricavi di competenza; una variazione finanziaria può precedere o seguire quella economica. Per analizzare un fatto si identificano valori coinvolti, segno e natura, poi si controlla l’equilibrio della rilevazione.",
+  "A=P+PN",
+  "Attività 250 e debiti 180: patrimonio netto?",
+  "70",
+  "430",
+  "180",
+  "250",
+  "250−180=70."
+ ],
+ [
+  "CostiFina_Mercatorum.pdf",
+  "Alla costituzione i soci apportano capitale di rischio; per finanziarsi la società può inoltre assumere debiti. Il capitale proprio non ha uno schema di rimborso assimilabile a un mutuo e assorbe rischio residuale. Un finanziamento esterno genera passività e costi finanziari secondo contratto. Si distingue apporto sottoscritto, versato e liquidità effettiva; i costi di impianto richiedono trattamento contabile coerente con le regole applicabili.",
+  " ",
+  "Se un socio sottoscrive 100 ma versa solo 60, quale differenza resta da considerare?",
+  "40 da versare secondo il rapporto di conferimento",
+  "40 di ricavi di vendita",
+  "40 di interessi passivi",
+  "40 di ammortamento",
+  "La sottoscrizione determina l’impegno e il versamento la liquidità effettiva."
+ ],
+ [
+  "FinaOpeRile_Mercatorum.pdf",
+  "Per un finanziamento si distinguono capitale, interessi e commissioni. All’erogazione crescono disponibilità e debito. Nella rata la quota capitale riduce il debito, la quota interessi è componente economica secondo competenza. Un pagamento di rata non è quindi integralmente costo. L’analisi delle scadenze aiuta a comprendere equilibrio finanziario e servizio del debito.",
+  "rata=quota capitale+quota interessi",
+  "Si paga rata 1200, quota capitale 1000. Quale costo per interessi nella rata?",
+  "200",
+  "1200",
+  "1000",
+  "0",
+  "1200−1000=200."
+ ],
+ [
+  "LeggeBil_Mercatorum.pdf",
+  "Durante la lettura del bilancio si distinguono stato patrimoniale, conto economico e movimenti di liquidità. Una vendita a credito aumenta credito e ricavo, mentre l’incasso successivo sostituisce credito con cassa senza creare un nuovo ricavo. Acquisti e pagamenti si analizzano con la stessa distinzione. Si verifica sempre la doppia rilevazione e l’effetto netto sul patrimonio.",
+  " ",
+  "Incassare un credito già rilevato produce quale effetto immediato?",
+  "Aumenta banca e diminuisce crediti",
+  "Aumenta ricavi una seconda volta",
+  "Riduce debiti verso fornitori sempre",
+  "Genera ammortamento",
+  "È una permutazione fra voci dell’attivo."
+ ],
+ [
+  "ComLegBil_Mercatorum.pdf",
+  "Il risultato economico spiega variazioni del patrimonio netto dovute alla gestione, mentre apporti e distribuzioni seguono una causalità diversa. Investimenti pluriennali sono attività e contribuiscono al reddito tramite ammortamento, svalutazione o dismissione. Le rettifiche di fine esercizio collegano le manifestazioni finanziarie al periodo di competenza. Si controlla che il risultato di conto economico confluisca nel netto patrimoniale.",
+  " ",
+  "Acquistare un macchinario pagato immediatamente produce in prima istanza quale effetto patrimoniale?",
+  "Aumenta immobilizzazioni e diminuisce liquidità",
+  "Diminuisce subito integralmente il netto per ogni euro",
+  "Aumenta il debito bancario sempre",
+  "Genera ricavo",
+  "Si sostituisce una risorsa finanziaria con un’attività durevole."
+ ],
+ [
+  "AcquiFattoPro_Mercatorum.pdf",
+  "Si distingue acquisto di fattori a utilità immediata e beni a utilità pluriennale. Il prezzo e gli oneri accessori direttamente imputabili possono formare il costo del bene durevole secondo disciplina. I debiti verso fornitori nascono quando l’obbligazione è rilevata, il pagamento la estingue. IVA detraibile è distinta dal costo quando sussistono i requisiti. Sconti e resi rettificano valori iniziali.",
+  " ",
+  "Fattura di acquisto merci 1000 più IVA detraibile 220. Quale debito lordo verso il fornitore?",
+  "1220",
+  "1000",
+  "220",
+  "780",
+  "Il debito comprende imponibile e imposta."
+ ],
+ [
+  "AcquisizFattoriProduttivi_Mercatorum.pdf",
+  "La manutenzione ordinaria conserva efficienza e viene trattata come costo di periodo secondo competenza. Quella di natura incrementativa può essere capitalizzata se soddisfa i requisiti e aumenta i benefici economici futuri del bene. Il pagamento non determina da solo il trattamento. Occorre distinguere ripristino di condizioni originarie, incremento di capacità e sostituzione di componenti.",
+  " ",
+  "Quale intervento è tipicamente manutenzione ordinaria?",
+  "Sostituire periodicamente filtri usurati per mantenere il funzionamento",
+  "Aumentare strutturalmente la capacità con modifica qualificabile come incremento",
+  "Acquistare un nuovo stabilimento",
+  "Vendere un macchinario",
+  "Il ripristino dell’efficienza normale è un costo operativo."
+ ],
+ [
+  "VendiOpeGene_Mercatorum.pdf",
+  "Il ricavo si rileva secondo i presupposti di competenza e non necessariamente all’incasso. La vendita a credito crea un credito verso il cliente. IVA a debito non costituisce ricavo dell’impresa quando opera come imposta da riversare. Resi e abbuoni modificano il corrispettivo e il credito. Si distingue imponibile, imposta e totale della fattura.",
+  " ",
+  "Vendita di 2000 più IVA 440 a credito. Quale ricavo imponibile?",
+  "2000",
+  "2440",
+  "440",
+  "1560",
+  "L’IVA a debito è distinta dal ricavo."
+ ],
+ [
+  "AccoResi_Mercatorum.pdf",
+  "Un acconto ricevuto anticipa una manifestazione finanziaria prima che tutta la prestazione sia maturata; la rilevazione distingue obbligazioni verso il cliente e regole IVA applicabili. Un reso rettifica il valore dell’operazione attraverso documenti idonei. Quando si emette la fattura finale si considera l’acconto precedente senza contabilizzare due volte il ricavo o il credito.",
+  " ",
+  "Merce venduta per 1000, reso per 200 senza altri effetti. Quale valore netto della vendita?",
+  "800",
+  "1200",
+  "1000",
+  "200",
+  "La rettifica riduce il ricavo di 200."
+ ],
+ [
+  "CessiCrediFac_Mercatorum.pdf",
+  "Nel factoring si distinguono funzione di anticipazione, gestione crediti e eventuale trasferimento del rischio. Pro solvendo può lasciare al cedente il rischio di insolvenza; pro soluto può trasferirlo secondo contratto. La contabilizzazione dipende dalla sostanza, dal trasferimento dei rischi e dalle norme applicabili. Interessi e commissioni sono distinti dall’importo nominale del credito.",
+  " ",
+  "Se una cessione lascia al cedente il rischio principale di insolvenza, quale elemento va controllato?",
+  "La permanenza del credito o del rischio in bilancio secondo i criteri applicabili",
+  "Il marchio del cliente",
+  "Il numero degli azionisti del factor",
+  "La sola forma della fattura",
+  "Il trasferimento giuridico non coincide automaticamente con eliminazione contabile."
+ ],
+ [
+  "AlieImmoRite_Mercatorum.pdf",
+  "Alla dismissione di un’immobilizzazione si elimina il costo storico e il fondo accumulato, confrontando il corrispettivo netto con il valore contabile. Una differenza positiva è plusvalenza, negativa minusvalenza. Il flusso di cassa dell’alienazione non coincide con la plusvalenza. Ritenute e imposte vanno distinte da ricavo e regolamento.",
+  "plusvalenza=prezzo netto−valore contabile",
+  "Costo 10000, fondo 7000, vendita a 3500. Quale plusvalenza?",
+  "500",
+  "3500",
+  "−500",
+  "6500",
+  "Il valore netto è 3000 e 3500−3000=500."
+ ],
+ [
+  "PrestiObbli_Mercatorum.pdf",
+  "Un prestito obbligazionario genera debito da rimborsare e interessi periodici. Emissione alla pari significa prezzo pari al valore nominale; sotto la pari comporta disaggio o differenza da trattare secondo criterio contabile applicabile, sopra la pari aggio. Il costo effettivo dipende da flussi, commissioni, valore di rimborso e durata. Si distingue cedola dal costo finanziario complessivo.",
+  " ",
+  "Nominale 100000, emissione 98000. Quale differenza sotto la pari?",
+  "2000",
+  "98000",
+  "102000",
+  "0",
+  "100000−98000=2000."
+ ],
+ [
+  "PriCompeEco_Mercatorum.pdf",
+  "La competenza attribuisce costi e ricavi all’esercizio in cui maturano economicamente. Rettifiche integrative aggiungono componenti maturati con manifestazione futura; rettifiche di stornamento rinviano quote anticipate. Ratei e risconti sono esempi tipici e presuppongono prestazioni che riguardano più periodi con maturazione temporale. Si identifica prima se il pagamento è prima o dopo la chiusura.",
+  " ",
+  "Servizio consumato nell’anno e fatturato l’anno successivo. Quale principio richiede di considerarlo nel reddito corrente?",
+  "Competenza economica",
+  "Principio puramente di cassa",
+  "Solo criterio nominale del capitale",
+  "Divieto di scritture di assestamento",
+  "Il servizio è già maturato economicamente."
+ ],
+ [
+  "RettiRateiPassi_Mercatorum.pdf",
+  "Il rateo passivo integra una quota di costo già maturata ma con manifestazione finanziaria successiva. Si calcola considerando durata complessiva, intervallo di competenza e convenzione temporale. Non è risconto: non esiste ancora pagamento anticipato da stornare. All’esercizio seguente la rilevazione definitiva deve evitare duplicazione della quota già imputata.",
+  "quota maturata=importo×tempo maturato/tempo totale",
+  "Interessi semestrali 600 maturano per 2 mesi entro dicembre e sono pagati dopo. Rateo passivo?",
+  "200",
+  "600",
+  "400",
+  "100",
+  "Due sesti di 600 sono 200."
+ ],
+ [
+  "RettiRateiPassiServi_Mercatorum.pdf",
+  "Per servizi continuativi si distingue maturazione economica e incasso/pagamento. Il rateo attivo integra un ricavo maturato con incasso futuro, quello passivo un costo maturato con pagamento futuro. La natura del servizio stabilisce il segno e conto economico di contropartita. La proporzione temporale vale se la prestazione matura uniformemente.",
+  " ",
+  "Canone attivo annuale 2400 da incassare a fine contratto: 3 mesi maturati al 31 dicembre. Rateo attivo?",
+  "600",
+  "1800",
+  "2400",
+  "200",
+  "Tre dodicesimi di 2400 sono 600."
+ ],
+ [
+  "RettiRiscoAtti_Mercatorum.pdf",
+  "Il risconto attivo rinvia al futuro una quota di costo registrato anticipatamente. La rettifica riduce il costo di competenza corrente e iscrive un’attività relativa alla prestazione futura. All’esercizio successivo la quota viene reimputata secondo competenza. Non si presume che ogni pagamento anticipato sia un risconto: occorre la natura temporale del servizio.",
+  " ",
+  "Assicurazione annuale pagata 1200 il 1 ottobre, chiusura 31 dicembre. Risconto attivo?",
+  "900",
+  "300",
+  "1200",
+  "100",
+  "Nove mesi appartengono all’esercizio futuro."
+ ],
+ [
+  "RettiRiscoPassi_Mercatorum.pdf",
+  "Un risconto passivo rinvia la quota di ricavo già rilevata o incassata relativa a prestazioni future. La rettifica riduce il ricavo corrente e iscrive una passività economica per la parte non ancora maturata. A differenza del rateo, è già avvenuta la manifestazione finanziaria o rilevazione anticipata. Si controllano periodo e natura della prestazione.",
+  " ",
+  "Canone annuale attivo 3600 incassato il 1 novembre. A chiusura 31 dicembre, quale risconto passivo?",
+  "3000",
+  "600",
+  "3600",
+  "1200",
+  "Dieci mesi di dodici sono futuri."
+ ],
+ [
+  "RettiRimaMate_Mercatorum.pdf",
+  "Le rimanenze finali rappresentano fattori acquisiti ma non ancora consumati o venduti. La variazione di rimanenze adegua il costo di competenza; si distinguono costo d’acquisto, consumi e valore finale. La valutazione richiede confrontare costo e valore di realizzazione secondo classificazione e regole applicabili. Metodi FIFO e costo medio gestiscono acquisti a prezzi differenti.",
+  "consumi=rimanenze iniziali+acquisti−rimanenze finali",
+  "Iniziali 2000, acquisti 7000, finali 1600. Consumi?",
+  "7400",
+  "10600",
+  "5400",
+  "9000",
+  "2000+7000−1600=7400."
+ ],
+ [
+  "RettiSvaluCredi_Mercatorum.pdf",
+  "L’ammortamento ripartisce il valore ammortizzabile di un bene sulla vita utile; la svalutazione crediti adegua valore nominale al valore stimato recuperabile. Nel primo caso si rileva consumo economico di utilità, nel secondo rischio di mancato incasso. La svalutazione non equivale necessariamente a cancellazione definitiva di un credito. I fondi rettificativi riducono la corrispondente attività netta.",
+  "quota lineare=(costo−valore residuo)/vita utile",
+  "Bene 12000, residuo 2000, vita 5 anni. Quota annua lineare?",
+  "2000",
+  "2400",
+  "2800",
+  "10000",
+  "Il valore ammortizzabile è 10000, diviso 5."
+ ],
+ [
+  "StiRed_Mercatorum.pdf",
+  "Il reddito d’esercizio nasce da ricavi e costi di competenza determinati con rettifiche e integrazioni. Lo stato patrimoniale presenta attività, debiti e netto alla data; il conto economico rappresenta flussi economici del periodo. Si collega utile/perdita al netto tenendo separati apporti e distribuzioni. Il bilancio di verifica aiuta a controllare uguaglianza contabile prima delle scritture di chiusura.",
+  "risultato=ricavi−costi",
+  "Ricavi di competenza 10000, costi 7800. Utile?",
+  "2200",
+  "17800",
+  "7800",
+  "−2200",
+  "Si sottraggono i costi."
+ ],
+ [
+  "StiRedSec_Mercatorum.pdf",
+  "Gli assestamenti comprendono quote di ammortamento, svalutazioni crediti e altre rettifiche necessarie alla competenza. Prima di chiudere si verifica il periodo di utilità, la recuperabilità delle attività e le obbligazioni maturate. Una svalutazione può ridurre l’attivo e il risultato senza uscita di cassa immediata. Le registrazioni devono permettere di ricostruire valore lordo, fondi e valore netto.",
+  "valore netto crediti=nominale−fondo svalutazione",
+  "Crediti 20000, fondo svalutazione 1200. Valore netto?",
+  "18800",
+  "21200",
+  "1200",
+  "20000",
+  "20000−1200=18800."
+ ],
+ [
+  "Stima3_Mercatorum.pdf",
+  "Ratei e risconti allocano costi e ricavi a periodi differenti da quelli di regolamento. La rimanenza di prodotti finiti riflette beni prodotti e non venduti e concorre alla determinazione del risultato secondo la struttura contabile adottata. Si distingue variazione di scorte da incasso e fatturato. Il controllo finale ricostruisce fatti e rettifiche senza duplicazioni.",
+  " ",
+  "Prodotti finiti aumentano a fine anno ma non sono venduti. Che cosa occorre distinguere?",
+  "Valorizzazione delle scorte e ricavo effettivo di vendita",
+  "Ogni incremento è ricavo monetario immediato",
+  "Tutta la scorta è un debito bancario",
+  "La quantità è sempre irrilevante",
+  "La variazione patrimoniale non prova una vendita a terzi."
+ ],
+ [
+  "UtileEser_Mercatorum.pdf",
+  "Le scritture di chiusura determinano il saldo dei conti economici e il risultato, poi aggiornano il patrimonio netto. La destinazione dell’utile è una decisione distinta dalla sua determinazione: può riguardare riserve, distribuzioni o copertura di perdite secondo disciplina. Un dividendo deliberato può creare debito verso soci e il pagamento successivo diminuisce liquidità. Distribuire utile non è un costo operativo di vendita.",
+  " ",
+  "Utile 10000 destinato 3000 a riserva e 7000 a distribuzione. Quale parte resta come riserva?",
+  "3000",
+  "7000",
+  "10000",
+  "0",
+  "La deliberazione assegna esplicitamente 3000 alla riserva."
+ ]
+]){
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'eco-deep-'+source,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
