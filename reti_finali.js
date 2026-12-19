@@ -21,3 +21,345 @@ const reteFinali=[
 ['ServiziMeccanismiSicurezza','Servizi e meccanismi di sicurezza',`I servizi di sicurezza descrivono gli obiettivi: autenticazione di entità e origine dei dati, controllo degli accessi, riservatezza, integrità e non ripudio. Il non ripudio riguarda la possibilità di fornire evidenze contro la negazione di un’azione; non coincide semplicemente con la cifratura. La disponibilità richiede ulteriori misure per garantire la fruibilità del servizio.\n\nI meccanismi sono strumenti per realizzare i servizi: cifratura, firme, controlli di integrità, scambio di autenticazione, controllo accessi e registrazione. Un servizio può richiedere più meccanismi e uno stesso meccanismo può contribuire a diversi obiettivi. Esempio: cifrare un messaggio tutela la riservatezza, ma per rilevarne alterazioni e autenticarne l’origine serve un’appropriata verifica di integrità e autenticazione.`,[['Quale è un servizio di sicurezza?','Integrità','Cavo Ethernet','Indirizzo IP','Dimensione dello schermo','L’integrità è un obiettivo di protezione.'],['Quale è un meccanismo che può supportare autenticità e integrità?','Firma digitale','Spegnimento del monitor','Riduzione della luminosità','Nome del file','Una firma verificabile può supportare questi obiettivi.'],['Il non ripudio riguarda','Evidenze contro la negazione di un’azione','Solo la velocità della rete','La compressione del testo','La lunghezza di una chiave AES','Serve a sostenere l’attribuzione e le prove delle azioni.']]]
 ];
 for(const [stem,title,text,qs] of reteFinali){const file=stem+'_Mercatorum.pdf'; LESSONS.push({subject:reteSubject,file,title,text});qs.forEach((v,i)=>BANK.push({id:'rete-terzo-'+stem+'-'+i,subject:reteSubject,topic:title,question:v[0],options:v.slice(1,5),correct:0,explanation:v[5],source:file}));}
+
+{
+  const subject='Sicurezza delle reti e cybersecurity';
+  for(const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "AlgoritmoRSA",
+  "RSA usa aritmetica modulare: si scelgono primi distinti p,q, si calcola n=pq e φ=(p−1)(q−1), poi si trova d inverso di e modulo φ. Per cifrare si calcola c=mᵉ mod n e per recuperare m si applica d. Lo schema elementare è deterministico e non è una costruzione sicura per dati reali: si usano schemi di padding e protocolli standardizzati. Nella verifica di firma non si confonde la chiave pubblica con un segreto condiviso.",
+  "ed≡1 (mod φ(n))",
+  "Con p=5, q=11, e=3, quale d positivo minimo soddisfa la relazione?",
+  "27",
+  "13",
+  "7",
+  "40",
+  "φ=40 e 3×27=81≡1."
+ ],
+ [
+  "CifraturaAES",
+  "AES opera su uno stato di 16 byte. Ogni round combina sostituzione non lineare, permutazione delle righe, mescolamento lineare delle colonne e XOR con la sottochiave. Il round finale omette MixColumns. L’espansione della chiave produce sottochiavi e dipende dalla dimensione della chiave; la dimensione del blocco resta 128 bit per tutte le varianti.",
+  " ",
+  "Quanti round ha AES-192?",
+  "12",
+  "10",
+  "14",
+  "192",
+  "Le varianti da 128,192,256 bit usano rispettivamente 10,12,14 round."
+ ],
+ [
+  "ConcettiBase",
+  "Riservatezza, integrità e disponibilità sono obiettivi distinti. Una minaccia è una possibile causa di danno, la vulnerabilità è una debolezza sfruttabile e il rischio dipende da probabilità e impatto. Gli attacchi passivi osservano informazioni senza modificarle; quelli attivi possono alterare comunicazioni o disponibilità. Il controllo scelto deve essere proporzionato all’obiettivo e al contesto.",
+  " ",
+  "Una copia non autorizzata di dati riservati, senza modifica o interruzione, viola direttamente quale proprietà?",
+  "Riservatezza",
+  "Disponibilità",
+  "Solo integrità",
+  "Ridondanza",
+  "La lettura a soggetti non autorizzati è perdita di confidenzialità."
+ ],
+ [
+  "I_firewall",
+  "Un filtro stateless decide sui singoli pacchetti; quello stateful mantiene stato delle connessioni e può riconoscere traffico di risposta coerente. Un proxy applicativo comprende protocollo e contenuto autorizzato. La segmentazione e una DMZ limitano la portata di una compromissione. Regole devono avere ordine, criterio predefinito e logging appropriato; la cifratura del traffico può limitare la visibilità ai livelli non terminati.",
+  " ",
+  "Quale informazione distingue tipicamente un firewall stateful da uno stateless?",
+  "Lo stato di una connessione osservata",
+  "La sola lunghezza del pacchetto",
+  "Il solo indirizzo di destinazione",
+  "Il nome del produttore",
+  "Lo stateful considera il contesto dei pacchetti precedenti."
+ ],
+ [
+  "FirmeDigitali",
+  "La firma digitale associa integrità e autenticità a un messaggio mediante una chiave privata, verificata con la corrispondente pubblica. Di norma si applica un algoritmo di firma su una rappresentazione del messaggio che comprende hashing e codifica previsti dallo schema. Il certificato collega identità e chiave pubblica; la verifica include fiducia nel certificato, validità e contesto. La firma non rende segreto il contenuto.",
+  " ",
+  "Un destinatario verifica una firma generata da Alice. Quale chiave usa?",
+  "Chiave pubblica di Alice",
+  "Chiave privata di Alice",
+  "Chiave privata del destinatario",
+  "Una chiave AES casuale",
+  "La chiave pubblica è distribuita per la verifica."
+ ],
+ [
+  "gestchiav",
+  "Il problema della distribuzione è assicurare che chiavi e identità siano associate correttamente. Diffie-Hellman consente di calcolare un segreto comune su un canale osservabile usando esponenti privati e parametri pubblici. Senza autenticazione è vulnerabile alla sostituzione dei messaggi da parte di un intermediario. Certificati o credenziali precondivise possono autenticare lo scambio; le chiavi derivate vanno gestite e ruotate secondo il protocollo.",
+  "K=g^(ab) mod p",
+  "Quale protezione manca nello scambio DH elementare non autenticato?",
+  "Identità dell’interlocutore",
+  "Compresenza di parametri pubblici",
+  "Possibilità di calcolo del segreto comune",
+  "Uso di esponenti privati",
+  "Un intermediario può negoziare segreti distinti con le due parti."
+ ],
+ [
+  "ModFunzCifrBlocchi",
+  "ECB cifra blocchi uguali nello stesso modo a chiave fissata e rivela schemi. CBC combina il blocco corrente con il precedente cifrato e usa un vettore iniziale secondo i requisiti della modalità. CTR genera un flusso tramite contatore e permette elaborazioni parallele; la ripetizione del nonce/contatore con stessa chiave compromette riservatezza. Le modalità autenticate combinano cifratura e verifica di integrità.",
+  "Cᵢ=Pᵢ XOR Eₖ(contatoreᵢ) per CTR",
+  "Perché non bisogna riutilizzare uno stesso flusso CTR per due messaggi?",
+  "Lo XOR dei due cifrati rivela lo XOR dei due testi",
+  "La chiave pubblica diventa privata",
+  "Il blocco AES cambia dimensione",
+  "Le firme assumono sempre lo stesso valore",
+  "Lo XOR dei due keystream identici si annulla."
+ ],
+ [
+  "ProtTLSHTT",
+  "TLS negozia parametri e stabilisce chiavi di sessione mediante handshake; il record protegge traffico applicativo con algoritmi negoziati. HTTPS aggiunge TLS alla comunicazione HTTP. La verifica del server richiede controllare la catena di fiducia e l’identità del nome richiesto; la sola presenza del lucchetto non dimostra l’affidabilità commerciale del sito. La cifratura termina agli endpoint del canale.",
+  " ",
+  "Quale verifica collega il certificato TLS al sito richiesto?",
+  "Verifica del nome host nel certificato",
+  "Confronto della lunghezza del download con la password",
+  "Sola presenza di HTTPS nell’URL",
+  "Conoscenza della chiave privata del server",
+  "La validità della catena deve essere accompagnata dall’identità corretta."
+ ],
+ [
+  "ipsc",
+  "IPsec opera al livello IP. AH protegge integrità e autenticità delle parti non mutabili e non offre confidenzialità. Una Security Association definisce unidirezionalmente parametri, chiavi e algoritmi. Il modo trasporto protegge il contenuto del pacchetto a seconda del protocollo; il modo tunnel incapsula un pacchetto IP interno. Numeri di sequenza e finestra anti-replay aiutano a respingere ripetizioni.",
+  " ",
+  "Quale servizio manca ad AH?",
+  "Cifratura del contenuto",
+  "Integrità",
+  "Autenticazione di origine nel contesto della SA",
+  "Protezione anti-replay se attivata",
+  "AH non cifra i dati."
+ ],
+ [
+  "Tipi_di_malware_e_DDoS",
+  "Un virus dipende da un ospite, un worm si propaga autonomamente, un trojan si presenta come programma desiderabile. Ransomware compromette accesso ai dati, spesso tramite cifratura. DDoS sfrutta molte sorgenti per saturare risorse; la mitigazione può richiedere capacità a monte, filtraggio e limitazione del tasso. Difesa in profondità comprende aggiornamenti, backup verificati e segmentazione.",
+  " ",
+  "Quale controllo aiuta direttamente a recuperare dati cifrati da ransomware?",
+  "Backup isolati e verificati",
+  "Aumento delle porte aperte",
+  "Riutilizzo delle password",
+  "Disabilitazione del logging",
+  "Una copia recuperabile riduce la dipendenza dal dato colpito."
+ ],
+ [
+  "algrtm",
+  "HMAC costruisce un MAC a chiave segreta da una funzione hash usando trasformazioni interne ed esterne. CMAC usa invece un cifrario a blocchi, con trattamento dell’ultimo blocco e sottochiavi. Verificare un tag significa ricomputarlo con la chiave e confrontarlo in modo appropriato. Il MAC autentica fra soggetti che conoscono la chiave e non fornisce da solo riservatezza o prova verso terzi.",
+  " ",
+  "Quale meccanismo usa tipicamente AES anziché una funzione hash come base?",
+  "CMAC",
+  "HMAC",
+  "SHA-512",
+  "Cifratura RSA",
+  "CMAC è un MAC basato su cifrario a blocchi."
+ ],
+ [
+  "algSHA",
+  "SHA-512 usa una funzione di compressione iterata su blocchi con padding e codifica della lunghezza. L’output è di 512 bit anche se l’ingresso è arbitrariamente lungo entro i limiti specificati. La resistenza alla preimmagine è diversa da quella alle collisioni. Una funzione hash non è una cifratura reversibile e non usa di per sé una chiave. Effetto valanga significa che piccole modifiche dell’ingresso alterano diffusamente l’output.",
+  " ",
+  "Quale lunghezza in byte ha il digest SHA-512?",
+  "64",
+  "512",
+  "32",
+  "128",
+  "Si dividono 512 bit per otto."
+ ],
+ [
+  "AutenticazMessaggi",
+  "Autenticare un messaggio richiede distinguere origine, integrità e freschezza. Un hash non autenticato può essere ricalcolato da chi altera il messaggio. Un MAC protegge integrità e origine rispetto a chi non conosce la chiave. La freschezza richiede elementi come nonce, timestamp o numeri di sequenza verificati nel contesto. Un messaggio autentico può comunque essere replay se non esiste controllo di freschezza.",
+  " ",
+  "Quale meccanismo aiuta a rilevare la ritrasmissione di un messaggio valido già usato?",
+  "Numero di sequenza controllato",
+  "Sola compressione del testo",
+  "Aumento della lunghezza del file",
+  "Codifica Base64",
+  "Il ricevitore può riconoscere un numero già accettato."
+ ],
+ [
+  "Blockledgdis",
+  "Un registro distribuito replica informazioni e usa regole condivise per validare transazioni. Si distingue la validazione della singola transazione (firme, condizioni di spesa) dall’accordo sulla storia. Un nodo può mantenere una copia verificabile senza essere autorizzato a spendere fondi altrui. La finalità dipende dal protocollo di consenso; un registro replicato non è automaticamente immutabile in ogni situazione.",
+  " ",
+  "Quale proprietà dimostra una firma valida su una transazione?",
+  "Controllo della chiave richiesta secondo le regole",
+  "Conferma finale automatica della transazione",
+  "Disponibilità di tutti i nodi",
+  "Prezzo di mercato futuro",
+  "La firma autentica l’autorizzazione, separata dalla conferma nel consenso."
+ ],
+ [
+  "Blockproof",
+  "Un blocco contiene dati e un collegamento crittografico al precedente. La proof-of-work richiede trovare un hash che rispetti una soglia di difficoltà variando dati ammessi del blocco. Verificare il risultato è relativamente economico; produrlo richiede in media tentativi. Alterare un vecchio blocco cambia il suo hash e rompe i collegamenti successivi. La sicurezza dipende da regole, consenso e distribuzione delle risorse.",
+  " ",
+  "Se la soglia del target viene ridotta, come cambia il numero medio di tentativi PoW?",
+  "Aumenta",
+  "Diminuisce",
+  "Resta sempre uno",
+  "Diventa zero",
+  "Meno risultati casuali soddisfano la soglia."
+ ],
+ [
+  "CifraturaBlocchi",
+  "Un cifrario a blocchi realizza una permutazione dipendente dalla chiave. La struttura Feistel divide il blocco in due metà e aggiorna una metà combinando con XOR il risultato di una funzione di round. La rete si decifra invertendo l’ordine delle sottochiavi anche se la funzione di round non è invertibile in sé. Confusione e diffusione sono obiettivi distinti della trasformazione.",
+  "Lᵢ=Rᵢ₋₁; Rᵢ=Lᵢ₋₁ XOR F(Rᵢ₋₁,Kᵢ)",
+  "Una rete Feistel richiede che F sia invertibile?",
+  "No",
+  "Sì sempre",
+  "Solo per blocchi di 128 bit",
+  "Solo alla prima iterazione",
+  "La struttura permette di recuperare le metà con XOR."
+ ],
+ [
+  "CifraturaDES",
+  "DES è un cifrario a blocchi da 64 bit con chiave effettiva da 56 bit e 16 round Feistel. La funzione di round espande la metà, la combina con sottochiave, applica S-box e permutazione. I bit di parità non aumentano la chiave effettiva. Si studia DES per comprendere i cifrari storici: la sua dimensione della chiave è insufficiente per i contesti moderni.",
+  " ",
+  "Quale operazione introduce non linearità in DES?",
+  "S-box",
+  "Sola permutazione dei bit",
+  "Scambio delle metà da solo",
+  "XOR con costante da solo",
+  "Le sostituzioni non lineari impediscono che l’intera trasformazione sia lineare."
+ ],
+ [
+  "CifraturaMultipla",
+  "Comporre due cifrature non implica automaticamente raddoppiare la sicurezza in bit. Nella doppia cifratura un attacco meet-in-the-middle confronta valori intermedi calcolati a partire da testo in chiaro e cifrato noti. 3DES usa tre passaggi con schema EDE e può impiegare diverse chiavi; resta una tecnologia storica. La valutazione considera anche dimensione del blocco e sicurezza effettiva.",
+  " ",
+  "Quale punto confronta l’attacco meet-in-the-middle su doppia cifratura?",
+  "Il valore dopo il primo passo con quello ottenuto invertendo il secondo",
+  "Solo gli indirizzi IP",
+  "Solo il risultato di un hash pubblico",
+  "La durata della sessione",
+  "Due calcoli indipendenti possono incontrarsi allo stato intermedio."
+ ],
+ [
+  "codmac",
+  "Una collisione di hash è una coppia di ingressi diversi con lo stesso digest. Per un hash ideale a n bit, la ricerca di una collisione richiede ordine di 2^(n/2) tentativi, mentre cercare una preimmagine per un digest fissato richiede ordine 2ⁿ. Un MAC richiede invece una chiave e l’avversario deve produrre un tag valido senza conoscerla. Collisione e falsificazione non sono automaticamente la stessa cosa.",
+  " ",
+  "Per un digest ideale da 128 bit, quale ordine di lavoro per una collisione generica?",
+  "2⁶⁴",
+  "2¹²⁸",
+  "128",
+  "2³²",
+  "L’effetto compleanno dimezza l’esponente nella stima generica."
+ ],
+ [
+  "ComAnoDeWeb",
+  "Tor instrada traffico in circuiti a più nodi usando protezioni stratificate. Ogni nodo conosce soltanto alcune informazioni sul percorso e i servizi onion evitano il normale nodo di uscita verso la rete pubblica. Un osservatore globale, correlazioni di traffico o dati rivelati dall’applicazione possono minacciare l’anonimato. Deep web indica contenuto non indicizzato dai motori comuni; non implica di per sé illegittimità.",
+  " ",
+  "Quale informazione volontariamente inviata dall’utente può compromettere l’anonimato anche usando Tor?",
+  "Il proprio account nominativo",
+  "Il numero di livelli crittografici in astratto",
+  "Il solo nome del protocollo",
+  "La frequenza di clock del processore remoto",
+  "Rivelare direttamente l’identità all’applicazione supera la protezione del percorso."
+ ],
+ [
+  "Comuncrowmix",
+  "Crowds mira a rendere meno evidente quale membro abbia originato una richiesta mediante inoltro fra partecipanti. Le reti mix raccolgono, trasformano e riordinano messaggi per ostacolare il collegamento tra input e output. Anonimato e riservatezza sono distinti: un contenuto può essere cifrato mentre i metadati rendono riconoscibile un rapporto di comunicazione. Ritardi e traffico di copertura possono entrare nei compromessi.",
+  " ",
+  "Quale proprietà di un mix rende più difficile correlare ingressi e uscite?",
+  "Riordino dei messaggi in uscita",
+  "Cifratura sempre disabilitata",
+  "Identità del mittente resa pubblica",
+  "Inoltro immediato in ordine fisso sempre",
+  "Il riordino spezza la corrispondenza temporale diretta."
+ ],
+ [
+  "CrittoAsimm",
+  "Le chiavi pubblica e privata hanno ruoli diversi a seconda dell’algoritmo: la cifratura a chiave pubblica protegge un destinatario, la firma usa il segreto del firmatario, lo scambio di chiavi stabilisce segreti di sessione. Nelle costruzioni ibride l’asimmetria autentica o stabilisce chiavi, la simmetrica protegge grandi quantità di dati. Non si presume la cifratura e la firma siano lo stesso primitivo.",
+  " ",
+  "Quale approccio usa normalmente un protocollo ibrido per grandi quantità di dati?",
+  "Cifratura simmetrica dopo l’instaurazione sicura delle chiavi",
+  "RSA elementare per ogni singolo byte sempre",
+  "Hash senza chiave come cifratura",
+  "Chiave privata inviata in chiaro",
+  "La simmetrica è più efficiente per proteggere il flusso."
+ ],
+ [
+  "CrittografiaSimmetrica",
+  "La crittografia simmetrica usa una chiave condivisa e richiede un canale o protocollo adeguato per distribuirla. Le cifrature storiche come Cesare operano su un alfabeto e sono soggette a ricerca esaustiva e analisi di frequenza. Un sistema moderno si valuta assumendo conosciuto l’algoritmo. La sicurezza dipende da chiave, modalità, parametri e implementazione.",
+  " ",
+  "Con Cesare su alfabeto di 26 lettere, spostamento 3, quale cifrato per C?",
+  "F",
+  "Z",
+  "E",
+  "C",
+  "Si avanza di tre posizioni: C→D→E→F."
+ ],
+ [
+  "CrittoSimmTecSost",
+  "La sostituzione cambia i simboli mantenendo le posizioni, la trasposizione cambia le posizioni mantenendo i simboli. La sostituzione monoalfabetica conserva le frequenze a meno della rinominazione. Il one-time pad è perfettamente segreto nel modello ideale se la chiave è uniforme, indipendente, lunga quanto il messaggio e usata una sola volta. Il riuso della chiave annulla tale garanzia.",
+  "C=P XOR K",
+  "Cifrando due testi con lo stesso pad quale relazione si ottiene?",
+  "C₁ XOR C₂=P₁ XOR P₂",
+  "C₁=C₂ sempre",
+  "K diventa automaticamente pubblico per intero",
+  "I due testi risultano indipendenti per definizione",
+  "Il pad compare due volte nello XOR e si annulla."
+ ],
+ [
+  "IntrusioniSoftwareDoloso",
+  "Un sistema di rilevazione delle intrusioni può usare firme note o modelli di anomalie. Le firme hanno difficoltà con attacchi inediti; le anomalie possono generare falsi allarmi. La prevenzione può bloccare traffico o attività, mentre il monitoraggio registra eventi per analisi. Si distinguono falsi positivi, eventi legittimi segnalati, e falsi negativi, eventi malevoli non rilevati.",
+  " ",
+  "Un IDS non segnala una vera intrusione. Che errore è?",
+  "Falso negativo",
+  "Falso positivo",
+  "Vero negativo",
+  "Vero positivo",
+  "L’evento malevolo è mancato al rilevatore."
+ ],
+ [
+  "ipsprot",
+  "ESP protegge riservatezza quando configurato con cifratura e può fornire integrità/autenticazione secondo la suite. In modalità tunnel protegge il pacchetto interno incapsulato, utile tra gateway. IKE negozia e autentica parametri delle associazioni e deriva chiavi. Le associazioni sono direzionali, quindi una comunicazione bidirezionale richiede parametri per entrambi i versi.",
+  " ",
+  "Quale elemento negozia tipicamente le associazioni e il materiale chiave di IPsec?",
+  "IKE",
+  "FTP",
+  "ARP",
+  "DNS in chiaro da solo",
+  "IKE è il protocollo di gestione e negoziazione delle chiavi."
+ ],
+ [
+  "protocssl",
+  "SSL è la famiglia storica da cui si è evoluto TLS. L’handshake negozia parametri e autentica secondo il protocollo, mentre il record incapsula e protegge i dati della connessione. Alert e messaggi di cambio stato nelle versioni storiche coordinano gli endpoint. La distinzione tra componenti è utile per comprendere il funzionamento, anche quando si studiano versioni obsolete per il corso.",
+  " ",
+  "Quale componente si occupa della protezione dei dati applicativi dopo la negoziazione?",
+  "Record protocol",
+  "DNS",
+  "ARP",
+  "Sola gestione delle porte TCP",
+  "Il record usa i parametri e le chiavi instaurati."
+ ],
+ [
+  "SecureElectronicTransaction",
+  "SET è un protocollo storico per pagamenti elettronici con ruoli di titolare, commerciante e gateway di pagamento. La doppia firma lega informazioni d’ordine e di pagamento tramite digest correlati, permettendo a soggetti diversi di accedere alla parte necessaria. Certificati e chiavi sostengono l’autenticazione. È importante distinguere ciò che il commerciante deve verificare dai dettagli finanziari riservati al pagamento.",
+  " ",
+  "Perché SET separa informazioni d’ordine e pagamento?",
+  "Per limitare a ciascun soggetto i dati necessari e collegarli crittograficamente",
+  "Per rendere pubblici i dati della carta",
+  "Per evitare qualunque autenticazione",
+  "Per annullare il legame con la transazione",
+  "La doppia firma permette di verificare la relazione preservando separazione informativa."
+ ],
+ [
+  "SegretezzaCrittografiaSimm",
+  "La cifratura di canale protegge ogni tratta e può decifrare presso nodi intermedi, mentre end-to-end mantiene il contenuto protetto fino al destinatario. Con chiavi simmetriche occorre distribuirle in modo autentico e confidenziale. Un centro di distribuzione può gestire chiavi di sessione con chiavi di lungo periodo; la compromissione del centro ha ampia portata. Si valuta anche quali metadati restano visibili.",
+  " ",
+  "Quale modello protegge il contenuto anche da intermediari che inoltrano pacchetti senza essere endpoint autorizzati?",
+  "Cifratura end-to-end",
+  "Cifratura del solo collegamento locale",
+  "Hash pubblico da solo",
+  "Base64",
+  "La chiave per decifrare il contenuto è detenuta dagli endpoint previsti."
+ ],
+ [
+  "ServiziMeccanismiSicurezza",
+  "I servizi descrivono gli obiettivi di protezione; i meccanismi sono strumenti per realizzarli. Cifratura offre riservatezza, firma e MAC integrità/autenticazione secondo chiavi e contesto, controllo accessi limita operazioni autorizzate. La disponibilità richiede anche ridondanza e recupero. Nessun meccanismo singolo garantisce tutti i servizi e la combinazione va verificata in funzione delle minacce.",
+  " ",
+  "Quale coppia obiettivo-meccanismo è coerente?",
+  "Disponibilità — ridondanza e ripristino",
+  "Riservatezza — sola checksum pubblica",
+  "Autenticazione — sola compressione",
+  "Integrità — spegnimento del logging",
+  "Risorse ridondanti e ripristino riducono le interruzioni."
+ ]
+]){
+    const source=stem+'_Mercatorum.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'rete-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
