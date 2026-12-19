@@ -6237,3 +6237,510 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'phys-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Architetture e reti dei calcolatori';
+  for(const [stem,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "NotCompl2",
+  "La decodifica in complemento a due con n bit assegna al bit più significativo peso −2^(n−1), mentre gli altri hanno pesi positivi. Per estendere il formato si replica il segno; per ridurre la larghezza si deve verificare che il numero resti rappresentabile. La somma modulo 2ⁿ è comune agli interi unsigned, ma l’interpretazione cambia.",
+  "intervallo=−2ⁿ⁻¹ … 2ⁿ⁻¹−1",
+  "Quale rappresentazione a 8 bit si ottiene estendendo il segno di 1011 su 4 bit?",
+  "11111011",
+  "00001011",
+  "10110000",
+  "00000101",
+  "Il bit alto uno si replica per preservare −5."
+ ],
+ [
+  "AluOverflow",
+  "Per l’addizione con segno l’overflow equivale alla differenza tra riporto entrante e uscente dal bit di segno. Con addendi concordi si controlla se il risultato ha segno opposto. Per unsigned si usa invece il riporto uscente. Nel sottrarre, la rappresentazione modulare usa l’opposto dell’operando e occorre rispettare la specifica dell’istruzione.",
+  " ",
+  "Su 4 bit con segno, 1000+1111 dà 0111. Quale interpretazione?",
+  "Overflow, −8−1 non è rappresentabile",
+  "Somma matematica +7 senza overflow",
+  "Riporto finale sempre nullo",
+  "Errore di conversione esadecimale",
+  "Gli operandi sono negativi ma il risultato codificato è positivo."
+ ],
+ [
+  "Multiplexer",
+  "La selezione binaria identifica una linea tra 2ⁿ ingressi. Per un mux 2:1, l’uscita è il prodotto del dato zero con selezione negata, sommato logicamente al prodotto del dato uno con selezione diretta. Si possono costruire mux più grandi a livelli. Il demultiplexer compie l’operazione opposta, distribuendo un dato verso una sola uscita selezionata.",
+  "Y=(¬S∧D₀)∨(S∧D₁)",
+  "Quanti mux 2:1 servono per costruire un mux 4:1 ad albero senza altri blocchi?",
+  "3",
+  "2",
+  "4",
+  "1",
+  "Due al primo livello e uno al secondo."
+ ],
+ [
+  "FlipFlop",
+  "Un latch trasparente segue il dato durante un livello di abilitazione, mentre un flip-flop edge-triggered campiona al fronte. Dopo il fronte il valore memorizzato compare con ritardo clock-to-Q. Violare setup o hold può causare metastabilità, quindi si sincronizzano opportunamente segnali asincroni. Una rete sincrona deve rispettare anche il ritardo combinatorio tra registri.",
+  " ",
+  "Quale situazione può produrre metastabilità in un flip-flop?",
+  "Ingresso che cambia vicino al fronte attivo",
+  "Ingresso stabile molto prima e dopo il fronte",
+  "Clock fermo a livello stabile sempre",
+  "Scrittura su memoria non collegata",
+  "La violazione della finestra temporale può rendere incerto il campionamento."
+ ],
+ [
+  "IstruzioniLwSw",
+  "Una word MIPS tipica ha quattro byte e l’indirizzo efficace si calcola sommando base e immediato con segno. LW usa l’indirizzo per leggere memoria e scrive rt; SW legge rt e scrive in memoria. Nell’implementazione classica occorre allineare l’indirizzo. I valori nei registri possono essere dati o indirizzi secondo l’istruzione.",
+  " ",
+  "Con $s0=1000, lw $t0,−4($s0) legge quale indirizzo?",
+  "996",
+  "1004",
+  "250",
+  "−4",
+  "L’offset con segno si somma alla base."
+ ],
+ [
+  "GerarcMemorie",
+  "La gerarchia usa memoria piccola e veloce vicino al processore e memoria più grande e lenta ai livelli inferiori. La cache trasferisce blocchi e identifica indirizzi con tag, indice e offset. Il rate di hit dipende da accessi e configurazione. Il tempo medio si calcola includendo il costo dei miss; con più livelli si distinguono rate locali e globali. Write-through e write-back differiscono nel momento in cui aggiornano il livello inferiore.",
+  "AMAT = hit time + miss rate × miss penalty",
+  "Hit time 1 ns, miss rate 0,1, penalità 50 ns. Quale AMAT?",
+  "6 ns",
+  "5 ns",
+  "51 ns",
+  "1,1 ns",
+  "1+0,1×50=6."
+ ],
+ [
+  "RitCommPacchetto",
+  "Serializzazione è il tempo per immettere L bit sul link, propagazione è il tempo fisico del segnale, elaborazione serve a controllare intestazioni e code dipendono dal traffico. Una rete store-and-forward introduce serializzazione per ogni tratta. Il ritardo di andata e ritorno è distinto dal ritardo di sola andata e influenza protocolli con conferma.",
+  "d prop=lunghezza/velocità",
+  "Un link lungo 200 km ha velocità 2×10⁸ m/s. Propagazione?",
+  "1 ms",
+  "10 ms",
+  "0,1 ms",
+  "100 ms",
+  "200000/200000000=0,001 s."
+ ],
+ [
+  "ThroughputRetiCal",
+  "In un percorso in serie il throughput è limitato dal link più lento, ma il goodput utile è ulteriormente ridotto da header e ritrasmissioni. La finestra del protocollo può limitare il tasso quando è inferiore al prodotto banda-ritardo. Latenza e capacità sono indipendenti: aumentare il bitrate non riduce necessariamente il tempo di volo.",
+  "goodput=bit utili/tempo",
+  "Su un link a 20 Mbit/s, il 10% del traffico è overhead. Quale goodput massimo ideale?",
+  "18 Mbit/s",
+  "20 Mbit/s",
+  "2 Mbit/s",
+  "22 Mbit/s",
+  "Il payload occupa il 90% della capacità."
+ ],
+ [
+  "AlgebraBoole",
+  "Le leggi di assorbimento e idempotenza semplificano le reti: A∨(A∧B)=A, A∧A=A. De Morgan consente di trasformare reti con porte AND e OR in implementazioni NAND o NOR. Si può verificare un’equivalenza con una tabella di verità su tutte le combinazioni degli ingressi, non con un solo caso.",
+  "A∨(A∧B)=A",
+  "Semplifica (A∧B)∨(A∧¬B).",
+  "A",
+  "B",
+  "¬A",
+  "A XOR B",
+  "Si raccoglie A e B∨¬B vale uno."
+ ],
+ [
+  "Alu32Bit",
+  "Un sommatore a 32 bit può essere costruito con celle che propagano il riporto, ma questo percorso limita il ritardo. Tecniche di carry lookahead calcolano gruppi di riporti da segnali di generazione e propagazione. La sottrazione usa il complemento a due. Le istruzioni definiscono come segnalare o ignorare overflow.",
+  " ",
+  "Quale segnale genera un riporto indipendentemente da quello entrante in una coppia di bit?",
+  "A∧B",
+  "A XOR B",
+  "¬A∧¬B",
+  "A∧¬B",
+  "Se entrambi gli operandi valgono uno, il riporto è sicuramente uno."
+ ],
+ [
+  "InteriUnsigned",
+  "Il significato unsigned considera tutti i bit con pesi positivi. Il risultato di operazioni in un registro di n bit è ridotto modulo 2ⁿ. Per confrontare valori unsigned si usa una logica coerente con questa interpretazione, distinta dal confronto con segno. Estendere un numero unsigned aggiunge zeri in testa.",
+  " ",
+  "Quanto vale 11110000 su 8 bit unsigned?",
+  "240",
+  "−16",
+  "15",
+  "−240",
+  "128+64+32+16=240."
+ ],
+ [
+  "OttaleEsadecimale",
+  "Per interi binari si raggruppano i bit da destra in terne per ottale e in quartetti per esadecimale. Per frazioni, i gruppi partono dal separatore e aggiungono zeri verso destra. Queste basi sono compatte perché sono potenze di due. In assembly il prefisso 0x identifica comunemente valori esadecimali.",
+  " ",
+  "Quale valore binario rappresenta 0x2F?",
+  "00101111",
+  "00111110",
+  "01011111",
+  "00101110",
+  "2=0010 e F=1111."
+ ],
+ [
+  "NotPosPesata",
+  "Per convertire un intero decimale a base b si dividono ripetutamente i quozienti per b e si leggono i resti dal fondo. Per la parte frazionaria si moltiplica ripetutamente per b e si leggono le parti intere nell’ordine prodotto. Una frazione decimale semplice può avere sviluppo binario infinito.",
+  " ",
+  "Quale valore binario rappresenta il decimale 13?",
+  "1101",
+  "1011",
+  "1110",
+  "1001",
+  "13=8+4+1."
+ ],
+ [
+  "ProprietaNotCompl",
+  "In complemento a due il minimo negativo non ha opposto positivo rappresentabile su stessa larghezza. Un’estensione corretta replica anche più volte il segno. Per convertire un negativo nel suo modulo, l’inversione dei bit più uno restituisce i bit dell’opposto modulo 2ⁿ, ma il caso minimo richiede un tipo più largo per il valore positivo.",
+  " ",
+  "Su 8 bit, cosa si ottiene negando 00000110?",
+  "11111010",
+  "11111001",
+  "00000111",
+  "10000110",
+  "Si inverte 00000110 ottenendo 11111001 e si aggiunge uno."
+ ],
+ [
+  "StandardIEEE",
+  "IEEE 754 distingue valori normali, subnormali, zeri con segno, infiniti e NaN. Con esponente tutto zero, la cifra implicita dei subnormali è zero; con esponente tutto uno il significando distingue infinito da NaN. L’arrotondamento introduce errori perché molte frazioni reali non hanno rappresentazione finita. Le operazioni floating point non sono sempre associative in pratica.",
+  " ",
+  "Esponente tutto uno e frazione nulla nel formato binary32 rappresentano cosa?",
+  "Infinito con il segno codificato",
+  "Un normale massimo finito",
+  "Un subnormale",
+  "NaN in ogni caso",
+  "Il pattern è riservato agli infiniti se la frazione è zero."
+ ],
+ [
+  "VirgFissaMobile",
+  "Una rappresentazione a virgola fissa sceglie in anticipo il numero di bit frazionari, quindi passo e intervallo sono vincolati. Nel floating point il significando determina precisione relativa e l’esponente il fattore di scala. Aggiungere bit di frazione a larghezza fissa riduce il passo ma riduce lo spazio per la parte intera. Si devono considerare overflow e arrotondamento.",
+  "passo=2⁻ᶠ",
+  "Con 4 bit frazionari quale passo binario si ottiene?",
+  "1/16",
+  "1/4",
+  "4",
+  "16",
+  "Il bit frazionario meno significativo ha peso 2⁻⁴."
+ ],
+ [
+  "HalfWord",
+  "LH legge 16 bit ed estende il segno, LHU estende con zeri. SH memorizza la parte bassa di 16 bit nel mezzo di parola indicato. L’endianness determina la disposizione dei byte in memoria, non il valore matematico della halfword caricata correttamente. L’indirizzo allineato deve rispettare due byte.",
+  " ",
+  "Quale valore a 32 bit produce LHU se la halfword è 0x8001?",
+  "0x00008001",
+  "0xFFFF8001",
+  "0x80010000",
+  "0x00000001",
+  "L’estensione senza segno inserisce zeri."
+ ],
+ [
+  "Dispensa_Sessa_Arch_L3",
+  "La codifica richiede definire il dominio, il numero di simboli e le configurazioni assegnate. Il bit rappresenta due stati; il byte raggruppa tipicamente otto bit e 256 configurazioni. Una codifica può riservare pattern per errori o controlli. La differenza fra unità di memoria e valore numerico rappresentato è fondamentale: una parola può contenere un intero, caratteri o istruzioni a seconda dell’interpretazione.",
+  " ",
+  "Quali combinazioni distinte rappresentano tre byte indipendenti?",
+  "16777216",
+  "256",
+  "24",
+  "768",
+  "Tre byte sono 24 bit e 2²⁴=16777216."
+ ],
+ [
+  "LogicheShift",
+  "Lo shift logico destro realizza divisione intera unsigned per potenze di due. Lo shift aritmetico destro preserva il segno e per negativi arrotonda verso il basso nel comune complemento a due. Lo shift a sinistra conserva solo i bit disponibili, quindi la moltiplicazione può produrre overflow. In MIPS si distingue spostamento immediato da variabile.",
+  " ",
+  "Quanto vale 1010 dopo shift logico destro di un bit?",
+  "0101",
+  "1101",
+  "0100",
+  "1011",
+  "Si inserisce zero in testa e si elimina il bit basso."
+ ],
+ [
+  "IstrLogicheR",
+  "AND azzera i bit esclusi dalla maschera, OR forza alcune posizioni a uno e XOR inverte le posizioni selezionate. NOT si può realizzare con NOR nel repertorio MIPS. Per estrarre un campo, prima si maschera e poi si sposta verso la posizione bassa. La composizione deve preservare i bit che non appartengono al campo.",
+  " ",
+  "Quale operazione inverte solo il bit 2 usando maschera 0100?",
+  "XOR 0100",
+  "AND 0100",
+  "OR 0100",
+  "Shift sinistro 2",
+  "XOR con 1 inverte e con 0 conserva."
+ ],
+ [
+  "CarattereStringa",
+  "ASCII codifica caratteri base in sette bit, spesso memorizzati in un byte. UTF-8 usa un numero variabile di byte per un punto di codice. In un modello di stringa terminata a zero, byte utilizzati e numero di caratteri possono differire. Un array di caratteri deve avere spazio sufficiente per contenuto e terminatore. Un confronto per carattere segue le regole della codifica adottata.",
+  " ",
+  "In una stringa C ASCII di 5 lettere, quanti byte includendo il terminatore?",
+  "6",
+  "5",
+  "4",
+  "40",
+  "Si aggiunge un byte nullo ai cinque caratteri."
+ ],
+ [
+  "DatoArray",
+  "L’indirizzo si ottiene dalla base più indice scalato. Per leggere un array non si confonde il contenuto all’indice i con l’indirizzo dell’elemento. Il limite valido per n elementi con indice iniziale zero è n−1. In assembly il controllo dei limiti deve essere realizzato esplicitamente se non garantito dall’ambiente.",
+  " ",
+  "Qual è l’ultimo indice valido di un array da 12 elementi indicizzato da zero?",
+  "11",
+  "12",
+  "13",
+  "0",
+  "Gli indici sono 0…11."
+ ],
+ [
+  "CicliForWhile",
+  "Il costrutto for riunisce inizializzazione, condizione e aggiornamento; il while esprime lo stesso schema separatamente. L’assembly usa confronti e salti, con etichetta all’inizio e all’uscita. Il controllo manuale degli indici evita accessi oltre il buffer. Una condizione che non cambia mai può produrre un ciclo infinito; si verifica l’invariante e il progresso.",
+  " ",
+  "Per for(i=1;i<=5;i++), quante iterazioni?",
+  "5",
+  "4",
+  "6",
+  "1",
+  "Si eseguono i valori 1,2,3,4,5."
+ ],
+ [
+  "FormatiTipoR",
+  "Nel formato R MIPS i campi classici sono opcode (6), rs (5), rt (5), rd (5), shamt (5) e funct (6). Il campo funct identifica l’operazione quando l’opcode è quello comune. Gli shift immediati usano shamt. Cinque bit identificano 32 registri distinti.",
+  " ",
+  "Quanti registri può indicare il campo rd da cinque bit?",
+  "32",
+  "16",
+  "5",
+  "64",
+  "2⁵=32."
+ ],
+ [
+  "ImmediatiCostanti",
+  "L’immediato a 16 bit viene esteso a 32 bit diversamente secondo l’istruzione. ADDI usa il segno; ORI e ANDI usano zeri. LUI colloca un valore nei 16 bit alti. Una costante arbitraria da 32 bit si può costruire con LUI seguito da ORI. Gli offset con segno hanno intervallo limitato.",
+  " ",
+  "Quale coppia costruisce tipicamente 0x12345678 in un registro?",
+  "lui 0x1234, ori 0x5678",
+  "lui 0x5678, ori 0x1234",
+  "ori 0x1234 da solo",
+  "lw 0x5678 da solo",
+  "LUI posiziona la metà alta, ORI aggiunge la metà bassa."
+ ],
+ [
+  "IndImmediato",
+  "L’immediato è contenuto nell’istruzione, l’indirizzamento a registro usa una parola del banco e l’indirizzamento base-offset calcola un indirizzo. I tre procedimenti possono usare lo stesso bit pattern ma con significati diversi. In MIPS le operazioni aritmetiche non leggono normalmente direttamente operandi dalla memoria dati.",
+  " ",
+  "Quale istruzione usa direttamente la costante 7 come addendo?",
+  "addi $t0,$t1,7",
+  "lw $t0,7($t1)",
+  "sw $t0,7($t1)",
+  "jr $t1",
+  "ADDI interpreta l’immediato come dato aritmetico."
+ ],
+ [
+  "IstruzioniJal",
+  "Una chiamata di funzione salva un indirizzo di ritorno; nel MIPS classico JAL scrive $ra. Una funzione non foglia deve salvare il proprio indirizzo prima di chiamare un’altra funzione. Lo stack memorizza temporanei, registri da preservare e frame secondo la convenzione. JR $ra effettua il ritorno. Il valore esatto del link dipende dal modello con o senza delay slot.",
+  " ",
+  "Perché una funzione non foglia salva $ra prima di un altro JAL?",
+  "Il nuovo JAL sovrascrive il registro link",
+  "JR aggiorna sempre $zero",
+  "Lo stack vieta qualunque chiamata",
+  "Il PC è sempre immutabile",
+  "Salvare $ra conserva l’indirizzo del chiamante."
+ ],
+ [
+  "SaltoCondBeq",
+  "Il branch confronta registri e, se condizione vera, usa un offset relativo al PC sequenziale in unità di parole. L’offset è con segno per raggiungere anche istruzioni precedenti. In un’implementazione didattica senza pipeline l’esito decide il prossimo PC. Nei modelli con delay slot occorre trattare le regole specifiche del repertorio.",
+  "target=PC+4+4×offset",
+  "Con PC=100 e offset −3 quale target?",
+  "92",
+  "88",
+  "112",
+  "97",
+  "100+4−12=92."
+ ],
+ [
+  "SaltoIncond",
+  "Il salto J usa un campo target allineato a parola e combina la regione alta con il PC secondo il modello classico. JR prende l’indirizzo completo da un registro e può ritornare da una funzione. JAL salva inoltre il link. La distinzione fra indirizzo immediato codificato e indirizzo calcolato è importante per chiamate indirette e ritorni.",
+  " ",
+  "Quale istruzione è adatta a un indirizzo di salto già presente in $t0?",
+  "jr $t0",
+  "j $t0 come formato J immediato standard",
+  "lw $t0,0($t0)",
+  "addi $t0,$t0,4",
+  "JR usa come target il valore del registro."
+ ],
+ [
+  "JavaVirtualMachine",
+  "La JVM esegue bytecode con struttura di frame, stack operandi e variabili locali. Il class loader carica classi e la verifica controlla la forma del bytecode secondo le regole. Il JIT può compilare metodi frequentemente eseguiti in nativo. Il garbage collector gestisce memoria degli oggetti non più raggiungibili secondo la sua strategia. La prestazione dipende dall’implementazione e dal comportamento del programma.",
+  " ",
+  "Quale struttura contiene tipicamente valori intermedi del bytecode JVM?",
+  "Stack operandi del frame",
+  "Registro MAC della scheda di rete",
+  "Tabella ARP",
+  "Un array di istruzioni MIPS obbligatorio",
+  "La JVM è una macchina a stack per molte operazioni."
+ ],
+ [
+  "IncapsulamentoSuite",
+  "Ogni livello aggiunge intestazioni che i pari livello interpretano. TCP tratta un flusso affidabile, IP inoltra datagrammi e il livello collegamento trasporta trame su una tratta. A ogni salto il router può sostituire l’incapsulamento di collegamento. Un indirizzo MAC è tipicamente locale al collegamento, mentre IP identifica un endpoint nel percorso logico, salvo meccanismi come NAT.",
+  " ",
+  "Quale intestazione cambia tipicamente a ogni salto instradato?",
+  "Quella di collegamento dati",
+  "Il payload applicativo sempre",
+  "La porta TCP necessariamente",
+  "Il contenuto del file",
+  "Il router costruisce una nuova trama per il prossimo link."
+ ],
+ [
+  "SicurInternet",
+  "Le proprietà richieste a un protocollo sicuro comprendono confidenzialità, autenticità e integrità; disponibilità richiede anche misure infrastrutturali. Una firma o MAC verifica dati ma non li cifra necessariamente. TLS protegge il trasporto tra endpoint, mentre protezione delle credenziali e degli host resta essenziale. La sicurezza dipende dalla configurazione completa, non da una singola funzione crittografica.",
+  " ",
+  "Quale misura protegge meglio da un account rubato tramite sola password?",
+  "Autenticazione multifattore resistente al phishing",
+  "Aumentare la velocità di rete",
+  "Sostituire IP con MAC",
+  "Disattivare controlli",
+  "Un fattore indipendente riduce il valore di una sola credenziale compromessa."
+ ],
+ [
+  "ReteCombFunzione",
+  "Una rete combinatoria associa a ogni ingresso una funzione booleana deterministica, nel modello senza memoria. L’uscita reale cambia dopo il ritardo di propagazione. Cammini con ritardi diversi possono provocare hazard temporanei. Si può sintetizzare la funzione mediante porte elementari, minimizzando il numero di letterali o tenendo conto del ritardo.",
+  " ",
+  "Una rete combinatoria ideale con stessi ingressi correnti ha quale uscita?",
+  "La stessa, indipendentemente dal passato",
+  "Dipendente dallo stato precedente obbligatoriamente",
+  "Sempre zero",
+  "Casuale",
+  "Non possiede memoria interna."
+ ],
+ [
+  "SintesiReteComb",
+  "La somma di prodotti rappresenta unione dei mintermini con uscita uno. Il prodotto di somme rappresenta invece vincoli legati alle righe con uscita zero. Le mappe di Karnaugh raggruppano celle adiacenti in potenze di due, sfruttando codice Gray. Si possono usare condizioni don’t care per semplificare quando il comportamento non è specificato.",
+  " ",
+  "Raggruppando due mintermini che differiscono solo in B, quale letterale si elimina?",
+  "B",
+  "Tutti",
+  "Il letterale comune",
+  "Nessuno",
+  "B∨¬B annulla la dipendenza da B."
+ ],
+ [
+  "FunzioniBooleane",
+  "Una funzione booleana a n ingressi ha una tabella da 2ⁿ righe. Le diverse possibili assegnazioni di uscita costituiscono 2^(2ⁿ) funzioni. NAND e NOR sono porte funzionalmente complete; con una sola famiglia si possono costruire NOT, AND e OR. XOR rappresenta parità e compare nei sommatori.",
+  " ",
+  "Quante distinte funzioni booleane a due ingressi e una uscita esistono?",
+  "16",
+  "4",
+  "8",
+  "2",
+  "Quattro righe, ciascuna con due possibili uscite: 2⁴."
+ ],
+ [
+  "SommatoreALU",
+  "Il full adder calcola somma come XOR dei tre ingressi. Il riporto uscente vale uno se almeno due ingressi valgono uno, oppure se una coppia genera o propaga un riporto precedente. L’ALU usa segnali di selezione per scegliere anche operazioni logiche e confronti; il flag zero deriva dall’uguaglianza a zero dell’intera parola.",
+  " ",
+  "Con A=1,B=0,Cin=1, quali somma e riporto?",
+  "0 e 1",
+  "1 e 0",
+  "1 e 1",
+  "0 e 0",
+  "Il valore aritmetico è 2, rappresentato come 10."
+ ],
+ [
+  "ReteSeqTemp",
+  "La risposta di una rete sequenziale dipende dalla memoria. Una macchina a stati finiti ha funzione di transizione e funzione di uscita. Nelle macchine Moore l’uscita dipende dallo stato; nelle Mealy anche dall’ingresso. La temporizzazione sincrona impone un periodo che copra clock-to-Q, percorso combinatorio massimo e setup del registro successivo.",
+  "T clock ≥ tCQ+tcomb+tsetup idealmente",
+  "Con ritardi 1 ns, 4 ns e 1 ns, quale periodo minimo ideale?",
+  "6 ns",
+  "4 ns",
+  "5 ns",
+  "1 ns",
+  "I ritardi lungo il cammino si sommano."
+ ],
+ [
+  "ImplRegProc",
+  "Un banco registri con due porte di lettura può fornire due sorgenti nello stesso ciclo. Una porta di scrittura usa indirizzo, dato e abilitazione. Nel MIPS $zero viene letto come valore zero e le scritture non lo modificano. I mux permettono di scegliere la destinazione tra rd e rt secondo il formato dell’istruzione.",
+  " ",
+  "Quale segnale abilita il cambiamento del banco registri?",
+  "RegWrite",
+  "MemRead da solo",
+  "Branch sempre",
+  "Zero ALU da solo",
+  "La scrittura richiede un controllo dedicato."
+ ],
+ [
+  "ImplCPUMips",
+  "Il datapath a ciclo singolo collega PC, memoria istruzioni, banco registri, ALU e memoria dati. Le istruzioni R selezionano due sorgenti e scrivono rd, lw usa immediato per indirizzo e scrive il dato di memoria in rt, sw non scrive un registro. La logica di controllo configura sorgenti, destinazioni e memorie in base all’opcode/funct.",
+  " ",
+  "Quale sorgente deve alimentare il dato scritto nel registro durante lw?",
+  "Uscita della memoria dati",
+  "Il solo risultato ALU dell’indirizzo",
+  "La memoria istruzioni grezza",
+  "Il PC incrementato",
+  "LW restituisce il contenuto letto dall’indirizzo."
+ ],
+ [
+  "MipsCicloSing",
+  "Nel ciclo singolo ogni istruzione impiega un clock ma il periodo deve rispettare la più lenta. Il CPI vale uno nel modello ideale, senza contare eventi fuori modello. Un datapath multiciclo può suddividere il percorso in passi e usare clock più corto con CPI variabile. La prestazione complessiva dipende dalla relazione istruzioni × CPI × periodo.",
+  "T CPU=numero istruzioni × CPI × T clock",
+  "1000 istruzioni, CPI=1, periodo 5 ns. Tempo CPU?",
+  "5 µs",
+  "5 ns",
+  "5000 µs",
+  "200 ns",
+  "1000×5 ns=5000 ns=5 µs."
+ ],
+ [
+  "MipsPrelievoIstr",
+  "Il fetch legge l’istruzione all’indirizzo PC e calcola l’indirizzo sequenziale. In assenza di salti si aggiorna PC+4 per istruzioni da quattro byte. Il controllo può selezionare un target branch o jump. L’unità memoria istruzioni è distinta dalla memoria dati in alcune implementazioni per permettere accessi nello stesso ciclo.",
+  " ",
+  "Con PC=0x1000 senza branch o jump, quale PC successivo?",
+  "0x1004",
+  "0x1001",
+  "0x1008",
+  "0x1000",
+  "L’istruzione occupa quattro byte."
+ ],
+ [
+  "TrasfDatiLWSW",
+  "Load/store separa calcolo sui registri e accesso alla memoria. Per word allineate l’indirizzo è un multiplo di quattro. In lw il dato fluisce da memoria a registro; in sw da registro a memoria. L’immediato può essere negativo per accedere a un elemento precedente. L’endianness riguarda ordine dei byte, non il significato di un indirizzo base+offset.",
+  " ",
+  "Quale istruzione scrive $t1 all’indirizzo $s0+8?",
+  "sw $t1,8($s0)",
+  "lw $t1,8($s0)",
+  "addi $t1,$s0,8",
+  "jr $s0",
+  "Store word copia il dato dal registro alla memoria."
+ ],
+ [
+  "StringheAssembly",
+  "Per copiare una stringa si legge il carattere, lo si scrive nel buffer destinazione, quindi si controlla il terminatore e si incrementano i puntatori. Occorre copiare anche il byte zero quando la destinazione è una stringa C. Un confronto lessicografico legge fino al primo carattere diverso o a fine stringa. Il controllo dei limiti impedisce sovrascrittura oltre il buffer.",
+  " ",
+  "Quale istruzione MIPS carica un byte senza estensione di segno?",
+  "lbu",
+  "lw",
+  "lh",
+  "sw",
+  "Load byte unsigned inserisce zeri nei bit alti."
+ ],
+ [
+  "ArrayVariabile",
+  "L’offset di un array a elementi da 4 byte è indice moltiplicato per quattro; uno shift sinistro di 2 può calcolarlo se non c’è overflow. Per array multidimensionali in row-major l’indice lineare avanza prima sulla colonna. Il programmatore deve rispettare dimensione e allineamento degli elementi per non interpretare byte di campi diversi come una word.",
+  " ",
+  "In un array row-major con 5 colonne, quale indice lineare ha la cella (2,3) da zero?",
+  "13",
+  "10",
+  "8",
+  "15",
+  "2×5+3=13."
+ ],
+ [
+  "IstruzioniSalto",
+  "Un branch condizionato permette di implementare scelte e cicli combinando test e salti. Un jump incondizionato può saltare il ramo else dopo l’esecuzione del ramo then. Le chiamate distinguono il trasferimento di controllo dalla conservazione del ritorno. Per confronti di grandezza si può generare un predicato e usarlo in un branch.",
+  " ",
+  "Quale struttura assembly evita di eseguire anche l’else dopo il then?",
+  "Un salto incondizionato verso il punto successivo all’else",
+  "Una seconda istruzione di carattere sempre",
+  "Un caricamento della stessa parola",
+  "Un’altra somma senza salto",
+  "Dopo il ramo vero occorre oltrepassare il ramo alternativo."
+ ]
+]){
+    const source=stem+'_Mercatorum.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'arch-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
