@@ -7934,3 +7934,315 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'auto-deep-'+stem,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Organizzazione e risorse umane';
+  for(const [stem,body,question,a,b,c,d,explanation] of [
+ [
+  "Matrice",
+  "Il conflitto tipico della matrice nasce dall’assegnazione simultanea delle stesse risorse a obiettivi funzionali e di progetto. Una matrice debole lascia più autorità al responsabile funzionale, una forte attribuisce maggiore autorità al project manager. In entrambi i casi servono priorità condivise, regole di escalation e indicatori compatibili. Il vantaggio è utilizzare competenze specialistiche in più progetti, il costo è il carico di coordinamento.",
+  "Un responsabile funzionale cura competenze e un project manager assegna priorità del progetto. Quale rischio va gestito?",
+  "Conflitto tra priorità e responsabilità",
+  "Assenza completa di specializzazione",
+  "Eliminazione delle interdipendenze",
+  "Impossibilità di lavorare a progetti",
+  "Le due dimensioni possono esercitare richieste concorrenti sullo stesso lavoratore."
+ ],
+ [
+  "StruttOrgDiv",
+  "Le divisioni si organizzano per prodotto, area o cliente e possono avere responsabilità economiche proprie. Il centro mantiene funzioni comuni, strategia, allocazione di capitale e controllo. Il confronto con la struttura funzionale riguarda autonomia locale e duplicazione di risorse specialistiche. Una divisione necessita di indicatori coerenti con risorse e decisioni effettivamente controllabili.",
+  "Quale indicatore si presta a valutare una divisione responsabile di ricavi e costi?",
+  "Risultato economico controllabile della divisione",
+  "Numero di telefoni in tutta l’impresa",
+  "Costo storico di ogni edificio centrale",
+  "Età del direttore",
+  "La responsabilità economica richiede misure legate alle decisioni assegnate."
+ ],
+ [
+  "PianificazioneRisorse",
+  "Si distingue fabbisogno quantitativo da fabbisogno qualitativo di competenze. Si proietta la disponibilità interna considerando uscite, promozioni, mobilità e sviluppo, poi si confrontano domanda e offerta. Un divario può essere risolto con reclutamento, formazione o riprogettazione del lavoro. Gli scenari consentono di aggiornare le ipotesi al cambiare dei volumi e della tecnologia.",
+  "Un’azienda ha 50 tecnici, prevede 5 uscite e necessita di 52 unità. Fabbisogno netto in assenza di altri flussi?",
+  "7",
+  "2",
+  "5",
+  "12",
+  "La disponibilità prevista è 45 e la domanda 52."
+ ],
+ [
+  "Reclutamento",
+  "Il reclutamento interno facilita valorizzazione e conoscenza del candidato ma riduce il bacino; quello esterno amplia alternative ma richiede maggiori risorse e valutazione. Una job description chiarisce attività, mentre il profilo specifica competenze richieste. Una selezione strutturata usa criteri comuni e prove pertinenti al ruolo, evitando decisioni basate soltanto su impressioni generiche. Si misura anche il tasso di conversione lungo le fasi.",
+  "Quale scelta aumenta comparabilità tra candidati?",
+  "Stessa griglia di valutazione su competenze pertinenti",
+  "Domande casuali completamente diverse",
+  "Giudizio basato sul solo nome",
+  "Nessuna registrazione dei criteri",
+  "Un criterio comune riduce differenze procedurali arbitrarie."
+ ],
+ [
+  "ProcessoFormazione",
+  "La formazione parte dall’analisi dei bisogni a livello organizzativo, di ruolo e individuale. Gli obiettivi devono indicare comportamenti o competenze verificabili. Si scelgono metodi coerenti, come simulazioni, affiancamento o esercizi. La valutazione può riguardare reazione, apprendimento, trasferimento e risultati; i risultati organizzativi possono dipendere anche da fattori esterni.",
+  "Quale indicatore valuta l’apprendimento più direttamente?",
+  "Differenza di competenza tra test pre e post formazione",
+  "Numero di richieste di ferie",
+  "Costo della sala soltanto",
+  "Età media del gruppo",
+  "Una prova comparabile prima e dopo rileva cambiamenti negli obiettivi formativi."
+ ],
+ [
+  "ValutazionePrestazioni",
+  "La valutazione di prestazione considera risultati e comportamenti in un periodo definito. Obiettivi e indicatori devono essere comunicati prima e riferiti a elementi influenzabili dalla persona. Recenza, effetto alone e indulgenza sistematica possono distorcere il giudizio. Il colloquio finale collega esempi osservabili, scostamenti, cause e azioni di sviluppo, preservando la distinzione tra prestazione e potenziale.",
+  "Un valutatore assegna giudizi altissimi in ogni dimensione senza distinguere risultati. Quale distorsione si sospetta?",
+  "Indulgenza sistematica",
+  "Delega funzionale",
+  "Turnover fisiologico",
+  "Rotazione delle mansioni",
+  "La tendenza generale ad attribuire giudizi favorevoli riduce capacità discriminante."
+ ],
+ [
+  "CulturaOrg",
+  "La cultura comprende artefatti visibili, valori dichiarati e assunti impliciti. I simboli acquistano significato mediante pratiche, storie e interazioni. Le sottoculture possono coesistere nelle diverse unità. Una cultura può facilitare coordinamento informale ma anche rendere difficile il cambiamento se premia abitudini incompatibili con i nuovi obiettivi. Si valuta osservando comportamenti effettivi e sistemi di premio.",
+  "Quale evidenza riguarda un assunto culturale implicito?",
+  "La convinzione condivisa che segnalare errori sia pericoloso",
+  "Un elenco di scrivanie",
+  "Il colore ufficiale del logo da solo",
+  "Il prezzo unitario dei materiali",
+  "L’assunto orienta il comportamento anche se non è formalizzato."
+ ],
+ [
+  "TeoriaCosti",
+  "I costi di transazione includono ricerca, negoziazione, controllo e adattamento. La frequenza, l’incertezza e la specificità degli asset influenzano la scelta di governance. Il mercato favorisce scambi standardizzati; gerarchia e accordi ibridi possono proteggere investimenti specifici riducendo alcuni rischi, ma introducono burocrazia. Il confronto va fatto sui costi complessivi, inclusi quelli di produzione.",
+  "Quale situazione aumenta il rischio di opportunismo dopo un investimento specifico?",
+  "Pochissime alternative di riutilizzo dell’investimento",
+  "Mercato con prodotti perfettamente sostituibili",
+  "Assenza di costi di conversione",
+  "Molti partner equivalenti già disponibili",
+  "La dipendenza aumenta il potere contrattuale dell’altra parte."
+ ],
+ [
+  "AnalisiProgetto",
+  "L’analisi delle mansioni identifica attività, responsabilità, autonomia e relazioni di coordinamento. Rotazione cambia il compito assegnato nel tempo, allargamento aggiunge compiti allo stesso livello, arricchimento aggiunge autonomia e responsabilità. La progettazione bilancia varietà, apprendimento, coordinamento e sicurezza delle operazioni. Si verifica l’effetto reale con indicatori di qualità e carico.",
+  "Un operatore alterna settimanalmente due mansioni equivalenti. Quale tecnica?",
+  "Rotazione",
+  "Arricchimento verticale",
+  "Centralizzazione",
+  "Riduzione della varietà",
+  "La persona cambia periodicamente mansione."
+ ],
+ [
+  "CambiamOrganiz",
+  "La gestione del cambiamento distingue diagnosi, transizione e consolidamento degli assetti. Le resistenze possono derivare da incertezza, perdita di potere, carenze di competenze o problemi autentici del progetto. Il coinvolgimento non sostituisce la verifica tecnica; prove pilota, feedback e misure dei risultati aiutano ad adattare la soluzione. Le nuove routine vanno sostenute con responsabilità e incentivi coerenti.",
+  "Quale misura verifica il consolidamento di un nuovo processo?",
+  "Uso regolare della procedura e risultati mantenuti nel tempo",
+  "Solo annuncio iniziale",
+  "Numero di presentazioni del progetto",
+  "Costo del logo",
+  "Consolidare significa stabilizzare comportamento e risultati."
+ ],
+ [
+  "Dipendenza",
+  "La teoria delle dipendenze considera l’organizzazione come sistema che deve ottenere risorse critiche dall’ambiente. Potere e autonomia cambiano con scarsità e sostituibilità. Un’alleanza può ridurre incertezza, ma crea a sua volta impegni e nuove interdipendenze. La cooptazione include attori esterni in processi decisionali per gestire relazioni e legittimità. L’analisi individua risorsa, controllore e alternative.",
+  "Quale intervento riduce rischio da un solo cliente dominante?",
+  "Diversificare i clienti",
+  "Aumentare l’esclusiva con il cliente senza tutele",
+  "Eliminare le informazioni di mercato",
+  "Rinunciare a tutti i clienti alternativi",
+  "Più controparti riducono la dipendenza da una sola."
+ ],
+ [
+  "ElementiProgetOrganiz",
+  "La struttura formale definisce chi decide, chi esegue e chi controlla. Il sistema informativo fornisce dati necessari alle responsabilità assegnate. Il controllo può avvenire con regole, risultati o coordinamento reciproco. Un indicatore locale può ottimizzare un reparto a scapito del processo complessivo, quindi occorre esplicitare le interdipendenze e allineare incentivi.",
+  "Quale indicatore coglie meglio la qualità del processo ordine-consegna?",
+  "Tempo e affidabilità complessivi per il cliente",
+  "Solo numero di pratiche aperte dal primo reparto",
+  "Solo ore di una singola funzione",
+  "Solo costo della cancelleria",
+  "La misura segue il risultato da un’estremità all’altra."
+ ],
+ [
+  "ElementiProgettOrganiz",
+  "Formalizzazione, centralizzazione, specializzazione e gerarchia sono dimensioni distinte. Tecnologia, ambiente e strategia influenzano la loro combinazione. La formalizzazione può coesistere con autonomia se procedure definiscono confini e criteri lasciando decisioni operative locali. La struttura va valutata rispetto alle esigenze, non assumendo un assetto universalmente ottimo.",
+  "Questa situazione mostra decentramento:",
+  "Le filiali decidono su problemi operativi entro limiti assegnati",
+  "Ogni scelta deve essere approvata dal vertice",
+  "Non esiste alcuna responsabilità locale",
+  "Tutte le informazioni restano al direttore",
+  "L’autorità operativa è distribuita."
+ ],
+ [
+  "EvoluzioneFunzione",
+  "L’amministrazione del personale presidia aspetti contrattuali, adempimenti e retribuzione. La funzione gestionale integra reclutamento, formazione, valutazione, sviluppo e relazioni. Il ruolo strategico collega compiti HR alle capacità richieste dall’impresa. La qualità della funzione si misura sia con efficienza dei processi sia con contributi agli obiettivi e alla continuità delle competenze.",
+  "Quale dato è più pertinente per valutare preparedness di una nuova linea tecnologica?",
+  "Quota dei ruoli critici coperta da competenze adeguate",
+  "Numero di cedolini stampati",
+  "Costo del solo arredamento",
+  "Numero di email ricevute",
+  "Misura la disponibilità delle competenze necessarie."
+ ],
+ [
+  "EvoluzioneTeoriaMod",
+  "Fayol distingue funzioni di direzione e principi organizzativi, con attenzione a pianificazione, coordinamento e controllo. Le prospettive istituzionali aggiungono regole e aspettative sociali; pressioni coercitive, mimetiche e normative possono produrre forme simili tra imprese. Una pratica adottata per reputazione può differire dalla reale pratica operativa; si distingue adozione formale da applicazione.",
+  "Un’impresa imita la struttura di un concorrente prestigioso in un ambiente incerto. Quale pressione istituzionale?",
+  "Mimetica",
+  "Solo coercitiva",
+  "Solo fisica",
+  "Puramente contabile",
+  "L’imitazione è una risposta all’incertezza."
+ ],
+ [
+  "Importanza",
+  "Le organizzazioni coordinano risorse e persone per realizzare fini comuni. Efficacia riguarda il raggiungimento degli obiettivi ed efficienza il rapporto tra risultati e risorse. Le finalità degli enti non profit possono includere valore sociale, con vincoli economici necessari a mantenere la missione. Una misura di attività non coincide necessariamente con un risultato per il beneficiario.",
+  "Un corso costa meno ma gli studenti imparano molto meno. Quale distinzione è necessaria?",
+  "Efficienza ed efficacia",
+  "Divisione e fusione",
+  "Capitale e debito",
+  "Frequenza e varianza soltanto",
+  "Il minor costo non dimostra raggiungimento del risultato."
+ ],
+ [
+  "OrganizaAziendale",
+  "Gli stakeholder possono contribuire risorse, ricevere risultati o subire esternalità. L’analisi valuta interessi, potere e urgenza delle questioni. Le esigenze possono essere incompatibili: ad esempio costi bassi per clienti e retribuzioni più elevate. La gestione richiede esplicitare compromessi e indicatori, non ridurre tutti gli interessi a una singola categoria.",
+  "Quale gruppo è stakeholder anche senza essere azionista?",
+  "I lavoratori",
+  "Solo consiglieri proprietari",
+  "Solo soci fondatori",
+  "Nessun soggetto esterno alla proprietà",
+  "I lavoratori contribuiscono e sono influenzati dalle decisioni."
+ ],
+ [
+  "SistemiApe (1)",
+  "La complessità ambientale riguarda varietà e interdipendenze degli elementi, il dinamismo la rapidità di cambiamento. Per rispondere all’incertezza si usano unità di confine, sistemi informativi e coordinamento flessibile. Una tecnologia che cambia rapidamente richiede apprendimento e adattamento; una struttura rigida può essere efficiente in condizioni molto stabili ma meno se le eccezioni sono frequenti.",
+  "Quale scelta aumenta capacità di adattamento a cambiamenti frequenti?",
+  "Canali informativi rapidi tra funzioni e decisioni decentrate pertinenti",
+  "Divieto di condividere informazioni",
+  "Approvazione centrale di ogni microdecisione",
+  "Ridurre tutti i contatti con clienti",
+  "Riduce ritardi nel riconoscere e gestire le eccezioni."
+ ],
+ [
+  "SistemiApe",
+  "La prospettiva razionale vede l’organizzazione orientata a fini con struttura formalizzata. La naturale considera interessi dei membri e norme informali; quella aperta osserva scambi di risorse e adattamento all’ambiente. I modelli enfatizzano aspetti diversi e possono essere combinati per interpretare un caso. La sopravvivenza organizzativa richiede feedback e risorse dall’esterno.",
+  "Quale prospettiva enfatizza soprattutto scambi con fornitori e clienti?",
+  "Sistema aperto",
+  "Sistema chiuso per definizione",
+  "Solo struttura razionale interna",
+  "Modello esclusivamente contabile",
+  "Considera le interdipendenze con l’ambiente."
+ ],
+ [
+  "StrutOrganizModelMintzberg",
+  "Mintzberg distingue vertice strategico, linea intermedia, nucleo operativo, tecnostruttura e staff di supporto. I meccanismi di coordinamento includono adattamento reciproco, supervisione diretta, standardizzazione dei processi, dei risultati e delle competenze. La configurazione varia secondo il meccanismo prevalente, senza imporre che tutte le unità debbano coordinarsi nello stesso modo.",
+  "Un ospedale coordina specialisti soprattutto tramite formazione professionale comune. Quale meccanismo?",
+  "Standardizzazione delle competenze",
+  "Solo supervisione diretta",
+  "Eliminazione del coordinamento",
+  "Solo standardizzazione prezzi",
+  "La preparazione professionale condivisa rende prevedibili capacità e comportamenti."
+ ],
+ [
+  "StrutOrg",
+  "La struttura semplice usa supervisione diretta e pochi livelli gerarchici. Il vertice concentra l’autorità e il nucleo operativo può avere poca formalizzazione. Crescita e complessità aumentano il carico decisionale sul centro. L’evoluzione può richiedere delega, procedure o funzioni specializzate. L’adeguatezza va valutata in relazione a dimensione e varietà del lavoro.",
+  "Quale limite emerge quando aumenta il numero di decisioni non delegabili?",
+  "Collo di bottiglia presso il vertice",
+  "Duplicazione obbligatoria di tutte le divisioni",
+  "Totale indipendenza dei reparti",
+  "Assenza completa di autorità",
+  "La capacità informativa e decisionale del vertice è finita."
+ ],
+ [
+  "StruttOrg",
+  "La struttura funzionale raggruppa attività per competenza: acquisti, produzione, marketing e ricerca. Favorisce economie di scala e percorsi professionali specialistici. L’interdipendenza tra funzioni può generare conflitti sugli obiettivi locali. Ruoli di collegamento, team trasversali e indicatori di processo integrano responsabilità senza duplicare tutte le risorse.",
+  "Quale vantaggio tipico offre la struttura funzionale?",
+  "Concentrazione di competenze specialistiche",
+  "Responsabilità autonoma completa per ogni prodotto",
+  "Eliminazione di ogni interdipendenza",
+  "Assenza di procedure",
+  "Raggruppando competenze simili si sfruttano apprendimento ed economie di scala."
+ ],
+ [
+  "StrutturaIbrida",
+  "Un modello ibrido centralizza alcune funzioni per economie di scala e decentralizza attività orientate a mercati o processi. La configurazione va progettata in base alla variabilità dei bisogni. I servizi comuni necessitano di accordi sul livello di servizio e regole di ripartizione dei costi. La presenza di componenti diverse non implica necessariamente doppia autorità su ogni lavoratore.",
+  "Quale requisito sostiene un servizio condiviso tra divisioni?",
+  "Regole chiare di allocazione e qualità del servizio",
+  "Nessuna responsabilità del servizio",
+  "Prezzi arbitrari non documentati",
+  "Eliminazione della comunicazione",
+  "Le unità dipendono da prestazioni di risorse comuni."
+ ],
+ [
+  "StrutturaOrganizzativa",
+  "Il processo attraversa confini funzionali per produrre un risultato al cliente. Il responsabile di processo coordina interdipendenze, tempi e qualità end-to-end. Disegnare il flusso permette di individuare attese, duplicazioni e passaggi senza valore. La trasformazione radicale ridisegna ruoli; quella moderata può integrare responsabilità di processo alla struttura attuale.",
+  "Quale misura rivela attese tra reparti?",
+  "Lead time complessivo",
+  "Solo tempo attivo di un singolo reparto",
+  "Numero di titoli gerarchici",
+  "Costo del marchio",
+  "Il tempo totale comprende code e passaggi."
+ ],
+ [
+  "StrutturaRete",
+  "Nella struttura a rete più attori autonomi coordinano attività tramite accordi, standard e infrastrutture condivise. L’esternalizzazione permette accesso a capacità specialistiche ma crea rischi di dipendenza e perdita di competenze di controllo. La scelta make-or-buy considera costi di transazione, qualità e continuità oltre al prezzo. Si definiscono responsabilità e meccanismi di verifica dell’output.",
+  "Quale rischio cresce se un servizio critico dipende da un solo fornitore senza alternativa?",
+  "Dipendenza e minore potere contrattuale",
+  "Indipendenza garantita",
+  "Azzeramento di costi di transazione",
+  "Eliminazione di ogni bisogno di controllo",
+  "La sostituibilità ridotta aumenta la vulnerabilità."
+ ],
+ [
+  "TeoriaModernista",
+  "L’approccio modernista cerca descrizioni sistematiche delle strutture e delle relazioni tra variabili. Specializzazione e formalizzazione possono aumentare prevedibilità, ma introducono costi di coordinamento. L’organizzazione deve procurarsi risorse, trasformarle e monitorare i risultati. La teoria si valuta tramite evidenze osservabili sul legame tra configurazione e performance, considerando il contesto.",
+  "Quale evidenza si presta a verificare una relazione modernista?",
+  "Confronto misurabile tra procedure e tempi di lavorazione",
+  "Solo opinione senza osservazioni",
+  "Nome del reparto da solo",
+  "Età del manuale",
+  "L’ipotesi collega due variabili osservabili."
+ ],
+ [
+  "TeoriaNeoModernista",
+  "La scuola delle relazioni umane evidenzia motivazione, dinamiche informali e influenza del gruppo. La prestazione dipende anche da riconoscimento, aspettative e relazioni sociali. La progettazione del lavoro può modificare varietà, autonomia e feedback. Gli studi non implicano che relazioni favorevoli garantiscano sempre produttività: competenze, strumenti e obiettivi rimangono rilevanti.",
+  "Quale intervento riflette attenzione alle relazioni umane?",
+  "Coinvolgere il gruppo nell’analisi di un problema di lavoro",
+  "Ignorare norme informali e motivazione",
+  "Misurare solo il costo macchina",
+  "Eliminare ogni feedback",
+  "Considera il contesto sociale del comportamento."
+ ],
+ [
+  "TeoriaPostModerna",
+  "La prospettiva postmoderna mette in discussione la neutralità delle categorie organizzative e studia narrazioni, discorsi e potere. Il concetto di merito può assumere significati diversi per soggetti con posizioni diverse. L’analisi cerca voci escluse, tensioni e costruzione dei significati. Ciò integra lo studio degli aspetti materiali e dei rapporti effettivi senza ridurre ogni problema a una singola misura.",
+  "Quale analisi è coerente con questa prospettiva?",
+  "Confrontare i significati attribuiti a una riforma da gruppi diversi",
+  "Assumere che ogni formula contabile esaurisca i significati",
+  "Ignorare linguaggio e potere",
+  "Usare solo il numero dei reparti",
+  "I discorsi riflettono e influenzano le posizioni degli attori."
+ ],
+ [
+  "Teoria",
+  "Burns e Stalker distinguono forme meccaniche e organiche in relazione alla stabilità dell’ambiente. Lawrence e Lorsch osservano differenziazione tra unità esposte a sottoambienti diversi e necessità di integrazione. Tecnologia, strategia e dimensione concorrono a definire la configurazione adeguata. La teoria contingente esclude una struttura migliore in assoluto e richiede valutazione congiunta del contesto.",
+  "Quale forma è tipicamente più adatta a un ambiente molto mutevole?",
+  "Organica con coordinamento laterale",
+  "Meccanica rigida in ogni caso",
+  "Assenza di comunicazione",
+  "Solo centralizzazione massima",
+  "Flessibilità e informazione laterale aiutano a rispondere alle eccezioni."
+ ],
+ [
+  "Valutare",
+  "La valutazione della posizione riguarda responsabilità e complessità del ruolo, la prestazione riguarda risultati effettivi, il potenziale riguarda capacità per incarichi futuri. Criteri e strumenti devono essere coerenti con l’oggetto; usare la simpatia personale per valutare una posizione confonde ruolo e persona. La valutazione deve integrare osservazioni concrete e colloquio di sviluppo.",
+  "Quale valutazione orienta meglio un percorso per un ruolo futuro più complesso?",
+  "Potenziale",
+  "Solo posizione attuale",
+  "Solo presenze storiche",
+  "Numero di sedi",
+  "Il potenziale riguarda capacità sviluppabili per incarichi futuri."
+ ]
+]){
+    const source=stem.replace(' (1)','')+'_Mercatorum'+(stem.endsWith(' (1)')?' (1)':'')+'.pdf';
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+'\n\nCaso ragionato\n'+question+'\n'+a+'. '+explanation;
+    BANK.push({id:'org-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
+  }
+}
