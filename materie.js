@@ -6744,3 +6744,344 @@ for(const [stem,title,body,formula,question,a,b,c,d,explanation] of [["StimaMedi
     BANK.push({id:'arch-deep-'+stem,subject,topic:lesson.title,source,question,options:[a,b,c,d],correct:0,explanation});
   }
 }
+
+{
+  const subject='Analisi matematica 2';
+  for(const [source,body,formula,question,a,b,c,d,explanation] of [
+ [
+  "Deter_Matr.pdf",
+  "Per matrici di ordine maggiore si può usare lo sviluppo di Laplace rispetto a una riga o colonna con molti zeri. Scambiare due righe inverte il segno, moltiplicarne una per λ moltiplica il determinante per λ, aggiungere un multiplo di una riga a un’altra lo conserva. Una matrice triangolare ha determinante uguale al prodotto della diagonale; la riduzione per righe permette quindi calcoli più rapidi.",
+  "det(AB)=det(A)det(B)",
+  "Una triangolare ha diagonale 2,−3,4. Determinante?",
+  "−24",
+  "24",
+  "3",
+  "−3",
+  "Si moltiplicano i termini diagonali."
+ ],
+ [
+  "Sis_Lin.pdf",
+  "La riduzione di Gauss trasforma il sistema mediante operazioni elementari reversibili. Un pivot individua una variabile vincolata; una riga nulla con termine noto diverso da zero rende il sistema incompatibile. Per sistemi omogenei esiste sempre la soluzione nulla, e se il rango è minore delle incognite esistono anche soluzioni non nulle. L’insieme delle soluzioni di un sistema compatibile è un punto particolare più il nucleo.",
+  "Ax=b ⇒ x=xₚ+z, Az=0",
+  "Sistema omogeneo con 4 incognite e rango 3: dimensione soluzioni?",
+  "1",
+  "3",
+  "4",
+  "0",
+  "La nullità vale 4−3."
+ ],
+ [
+  "Formula_Taylor.pdf",
+  "Taylor di ordine n usa le derivate fino a n nel punto a. Il resto di Peano è o((x−a)ⁿ), mentre nella forma di Lagrange sotto ipotesi opportune è una derivata di ordine n+1 valutata tra a e x per (x−a)^(n+1)/(n+1)!. Un polinomio di Taylor locale non equivale a una serie convergente per qualunque funzione infinitamente derivabile.",
+  "Pₙ(x)=Σ per k=0…n f⁽ᵏ⁾(a)(x−a)ᵏ/k!",
+  "Taylor di cos x in zero fino al secondo ordine?",
+  "1−x²/2",
+  "x−x²/2",
+  "1+x²/2",
+  "cos(0)+x",
+  "La prima derivata è zero e la seconda vale −1."
+ ],
+ [
+  "IntegraliDefiniti_Mercatorum.pdf",
+  "L’integrale di Riemann si approssima con somme sui sottointervalli. Per funzione continua la funzione integrale è derivabile e la sua derivata è l’integrando. Additività intervallare, linearità e monotonia sono proprietà fondamentali. Se il segno cambia, l’area geometrica richiede integrare il modulo su parti separate.",
+  "∫ₐᶜ f=∫ₐᵇ f+∫ᵦᶜ f",
+  "Quanto vale ∫ da −2 a 2 di abs(x) dx?",
+  "4",
+  "0",
+  "8",
+  "2",
+  "Per simmetria è due volte l’integrale di x fra 0 e 2."
+ ],
+ [
+  "Integrali_Multipli.pdf",
+  "Per un dominio normale rispetto a x si integra y tra due funzioni di x e poi x nell’intervallo. Invertire l’ordine richiede riscrivere il dominio. Cambiare coordinate introduce il valore assoluto del determinante jacobiano. In polari l’elemento d’area contiene r; in coordinate cilindriche il volume contiene r dr dθ dz. Si distinguono integrale di una densità e area o volume, ottenuti con integrando uno.",
+  "dV=r dr dθ dz in coordinate cilindriche",
+  "Volume del cilindro di raggio 2 e altezza 3?",
+  "12π",
+  "6π",
+  "4π",
+  "18π",
+  "Area di base 4π moltiplicata per 3."
+ ],
+ [
+  "Serie_Numeriche.pdf",
+  "Prima di scegliere un criterio si verifica che il termine tenda a zero. Il confronto e il confronto asintotico sono utili per termini non negativi. La radice e il rapporto funzionano quando il limite è strettamente minore o maggiore di uno; con limite uno il test è inconcludente. Per serie alternate si distingue convergenza condizionata da assoluta. La serie armonica generalizzata converge per p>1.",
+  "Σ 1/nᵖ converge se p>1",
+  "Quale serie converge?",
+  "Σ1/n²",
+  "Σ1/n",
+  "Σ1/√n",
+  "Σ1",
+  "È una p-serie con p=2>1."
+ ],
+ [
+  "Curve.pdf",
+  "Una parametrizzazione regolare ha derivata non nulla e la tangente ha direzione della derivata. La lunghezza si ottiene integrando la norma della velocità; non dipende da una riparametrizzazione regolare monotona. La curvatura misura la variazione della tangente unitaria per unità di arco; nel cerchio di raggio R è 1/R. Un integrale di linea scalare usa ds, mentre quello di una forma usa gli spostamenti orientati.",
+  "ds=‖γ′(t)‖dt",
+  "Quale curvatura ha una circonferenza di raggio 4?",
+  "1/4",
+  "4",
+  "16",
+  "0",
+  "La curvatura è l’inverso del raggio."
+ ],
+ [
+  "Forme_Differenziali.pdf",
+  "Una forma P dx+Q dy è chiusa se le derivate incrociate coincidono; su un aperto semplicemente connesso regolare questo implica esattezza. Su domini con buchi, una forma chiusa può non essere esatta. Per trovare un potenziale si integra P rispetto a x lasciando una funzione di y, poi si usa Q per determinarla. Il teorema fondamentale evita la parametrizzazione del cammino quando esiste il potenziale.",
+  "P=Fₓ, Q=Fᵧ",
+  "È esatta su R² la forma (2xy)dx+x²dy?",
+  "Sì, potenziale x²y",
+  "No, perché P≠Q",
+  "Sì, potenziale x+y",
+  "Solo per y=0",
+  "Le derivate di x²y sono 2xy e x²."
+ ],
+ [
+  "ApplicazioneDerivate.pdf",
+  "Per monotonia si studia il segno della derivata nell’intervallo di definizione. Un punto con derivata nulla può essere minimo, massimo oppure flesso stazionario. La derivata seconda misura concavità, ma la sua sola annullazione non basta a dimostrare un flesso. Nei problemi di ottimizzazione si definisce prima l’insieme ammissibile e si esaminano anche i bordi.",
+  "f′(x₀)=0 per estremi interni differenziabili",
+  "Per f=x⁴, x=0 è cosa?",
+  "Minimo assoluto",
+  "Massimo",
+  "Flesso con cambio concavità",
+  "Non derivabile",
+  "x⁴≥0 e si annulla soltanto in zero."
+ ],
+ [
+  "Applicazione_Integrali.pdf",
+  "Oltre all’area piana, un integrale può determinare volumi di solidi di rotazione. Per sezioni circolari ortogonali all’asse si integra πr², oppure π(R²−r²) quando esiste un foro. Occorre distinguere raggio da diametro e mantenere la variabile coerente con le sezioni. Se si utilizzano gusci cilindrici, il volume si ottiene dall’integrale di 2πr per altezza.",
+  "V=π∫(R²−r²)dx",
+  "Ruotando y=x fra 0 e 2 intorno all’asse x, quale volume?",
+  "8π/3",
+  "2π",
+  "4π",
+  "8π",
+  "Si integra πx² da 0 a 2."
+ ],
+ [
+  "Coniche.pdf",
+  "L’ellisse canonica ha equazione x²/a²+y²/b²=1 con a≥b>0, fuochi a distanza √(a²−b²) dal centro lungo l’asse maggiore. L’iperbole canonica con ramo orizzontale usa sottrazione e semidistanza focale √(a²+b²). La parabola è il luogo dei punti equidistanti da fuoco e direttrice. Traslazione e completamento del quadrato rendono leggibili i parametri.",
+  "c²=a²−b² nell’ellisse",
+  "Per x²/25+y²/9=1, quali fuochi?",
+  "(+4,0),(−4,0)",
+  "(+5,0),(−5,0)",
+  "(0,+3),(0,−3)",
+  "(+3,0),(−3,0)",
+  "c=√(25−9)=4."
+ ],
+ [
+  "Derivate.pdf",
+  "La derivabilità implica continuità, ma la continuità non implica derivabilità. La derivata di una composizione usa la catena; il quoziente usa la derivata del numeratore per il denominatore meno il numeratore per quella del denominatore, diviso il quadrato del denominatore. Si rispettano i domini. Le derivate elementari si verificano tramite limiti notevoli e regole.",
+  "(f/g)′=(f′g−fg′)/g²",
+  "Derivata di ln(1+x²)?",
+  "2x/(1+x²)",
+  "1/(1+x²)",
+  "2ln(x)",
+  "1/x",
+  "La derivata interna è 2x."
+ ],
+ [
+  "Differenziali.pdf",
+  "Il differenziale è l’applicazione lineare che approssima l’incremento. Per un piccolo errore nella misura x, il differenziale stima la propagazione dell’errore nella grandezza f(x). L’errore esatto include termini di ordine superiore. Se la derivata prima si annulla, il primo ordine può essere poco informativo e conviene considerare Taylor al secondo ordine.",
+  "Δf=f′(x)Δx+o(Δx)",
+  "Per f(x)=x³, x=2, dx=0,01 quale df?",
+  "0,12",
+  "0,06",
+  "0,08",
+  "0,01",
+  "f′(2)=12 e 12×0,01=0,12."
+ ],
+ [
+  "DifferenzialiII.pdf",
+  "Le derivate parziali misurano cambiamenti lungo direzioni coordinate; esistere singolarmente non garantisce differenziabilità. La continuità delle parziali in un intorno è una condizione sufficiente. Il gradiente dà la direzione di massima crescita locale e la derivata direzionale si calcola usando un versore. La matrice Hessiana descrive il secondo ordine.",
+  "Dᵤf=∇f·u, con ‖u‖=1",
+  "Per f=x²+y² al punto (1,2), derivata lungo (0,1)?",
+  "4",
+  "2",
+  "5",
+  "0",
+  "Il gradiente (2,4) ha prodotto scalare 4 con il versore."
+ ],
+ [
+  "EsempiDerivate.pdf",
+  "La strategia consiste nell’identificare prima la struttura esterna della funzione: prodotto, quoziente o composizione. Si procede dall’operatore esterno verso i fattori interni. Per derivare potenze con esponente variabile può aiutare la derivazione logaritmica se la base è positiva. Controllare dimensione e punti particolari aiuta a individuare errori.",
+  "d(eᵍ)/dx=eᵍ g′",
+  "Derivata di x² sin x?",
+  "2x sin x+x² cos x",
+  "2x cos x",
+  "x² cos x",
+  "2x sin x",
+  "Entrambi i fattori contribuiscono."
+ ],
+ [
+  "Esercizi_Integrali.pdf",
+  "Nella sostituzione si cambia completamente la variabile, compresi limiti se definiti. Una primitiva si verifica derivandola. Nei casi con radici o quozienti bisogna mantenere le restrizioni di dominio. Se la derivata interna differisce solo per un fattore costante, si compensa il fattore fuori dall’integrale.",
+  "∫ g′(x)f(g(x))dx=F(g(x))+C",
+  "Quanto vale ∫ da 0 a 1 di 2x e^(x²) dx?",
+  "e−1",
+  "e",
+  "2e−2",
+  "1",
+  "Con u=x² i limiti sono 0 e 1, quindi ∫eᵘ du=e−1."
+ ],
+ [
+  "EsIntegrali_Mercatorum.pdf",
+  "L’integrazione per parti si applica ripetutamente quando derivare una potenza ne riduce il grado. Per prodotti di esponenziali e seno/coseno, due applicazioni possono riportare all’integrale iniziale, che si isola algebricamente. Per funzioni razionali una scomposizione in fratti semplici permette di integrare termini elementari. La scelta dipende dalla struttura, non da una regola universale.",
+  "∫u dv=uv−∫v du",
+  "Una primitiva di ln x per x>0?",
+  "x ln x−x+C",
+  "1/x+C",
+  "ln²x/2+C",
+  "x ln x+C",
+  "Si usa u=ln x e dv=dx."
+ ],
+ [
+  "Es_1.pdf",
+  "Negli esercizi di sistemi lineari si controlla prima la compatibilità con i ranghi, poi si determina la soluzione. Cramer si può usare solo se la matrice quadrata dei coefficienti ha determinante non nullo. Con Gauss si eseguono operazioni sulle equazioni complete e si riconoscono le variabili libere. La verifica finale sostituisce la soluzione nelle equazioni originarie.",
+  "xᵢ=det(Aᵢ)/det(A) se det(A)≠0",
+  "Il sistema x+y=2, 2x+2y=5 è compatibile?",
+  "No",
+  "Sì, soluzione unica",
+  "Sì, tutte le coppie",
+  "Sì, x=1,y=1",
+  "La seconda equazione dovrebbe avere termine noto 4."
+ ],
+ [
+  "Es_3.pdf",
+  "Per esercizi sulle coniche si procede con completamento del quadrato, normalizzazione e determinazione degli elementi geometrici. Una circonferenza è identificata da centro e raggio; ellisse e iperbole da semiassi e fuochi; parabola da vertice, fuoco e direttrice. Il segno del termine noto dopo normalizzazione può rivelare insieme vuoto o caso degenere.",
+  "(x−h)²+(y−k)²=R²",
+  "Quale raggio ha x²+y²−6x+4y−12=0?",
+  "5",
+  "3",
+  "2",
+  "25",
+  "Completando i quadrati si ottiene (x−3)²+(y+2)²=25."
+ ],
+ [
+  "Es_4.pdf",
+  "Per una retta si usano punto e vettore direttore. Per un piano, un punto e una normale non nulla. Due piani con normali indipendenti si intersecano secondo una retta con direzione data dal prodotto vettoriale delle normali. L’intersezione retta-piano si ricava sostituendo la forma parametrica nell’equazione del piano; può avere uno, zero o infiniti punti.",
+  "d retta=n₁×n₂",
+  "Quale direzione ha l’intersezione dei piani x=0 e y=0?",
+  "Parallela all’asse z",
+  "Parallela all’asse x",
+  "Parallela all’asse y",
+  "Nessuna intersezione",
+  "Restano liberi solo i valori di z."
+ ],
+ [
+  "Funzioni.pdf",
+  "Il dominio contiene tutti gli ingressi per cui l’espressione ha significato. L’immagine è l’insieme dei valori effettivamente ottenuti. Una funzione invertibile deve essere iniettiva e suriettiva rispetto al codominio indicato; per x² si può restringere il dominio ai non negativi per ottenere l’inversa radice. Pari e dispari richiedono dominio simmetrico e proprietà rispetto a −x.",
+  "f⁻¹(f(x))=x sul dominio invertibile",
+  "Su quale dominio x² è iniettiva?",
+  "[0,+∞)",
+  "R intero",
+  "[−2,2]",
+  "{−1,1}",
+  "Su valori non negativi è strettamente crescente."
+ ],
+ [
+  "GeoAna.pdf",
+  "Parallelismo fra rette non verticali equivale a pendenze uguali; perpendicolarità, se entrambe hanno pendenza finita e non nulla, equivale a prodotto −1. Nella forma ax+by+c=0 la normale è (a,b). La distanza punto-retta si calcola dividendo il valore assoluto dell’espressione per √(a²+b²). Le rette verticali vanno trattate senza pendenza finita.",
+  "d=abs(ax₀+by₀+c)/√(a²+b²)",
+  "Distanza dell’origine dalla retta 3x+4y−10=0?",
+  "2",
+  "10",
+  "5",
+  "1",
+  "Il numeratore è 10 e la norma della normale è 5."
+ ],
+ [
+  "Geo_Spazio.pdf",
+  "Una retta nello spazio può essere descritta da parametri oppure come intersezione di due piani. Due rette possono essere incidenti, parallele o sghembe. La distanza punto-piano si ottiene proiettando lungo la normale. Per stabilire relazione tra piani, si confrontano le normali e i termini noti.",
+  "d=abs(ax₀+by₀+cz₀+d₀)/√(a²+b²+c²)",
+  "Qual è la distanza di (0,0,0) dal piano 2z−6=0?",
+  "3",
+  "6",
+  "2",
+  "0",
+  "6/2=3."
+ ],
+ [
+  "IntegraliIndefiniti_Mercatorum.pdf",
+  "Per una funzione razionale si verifica se il grado del numeratore è almeno quello del denominatore: in tal caso si usa prima la divisione polinomiale. Scomporre il denominatore in fattori aiuta a individuare primitive elementari. Per 1/x compare ln abs(x) su intervalli che non includono zero. L’integrale indefinito descrive una famiglia di funzioni.",
+  "∫1/x dx=ln abs(x)+C",
+  "Quale primitiva ha 3/x per x>0?",
+  "3 ln x+C",
+  "3x+C",
+  "−3/x²+C",
+  "ln(3x)+C",
+  "La derivata del logaritmo è 1/x e il coefficiente rimane."
+ ],
+ [
+  "Intro_Matr.pdf",
+  "Una matrice rappresenta un’applicazione lineare rispetto a basi assegnate. Il prodotto rappresenta composizione nell’ordine appropriato. La trasposta scambia righe e colonne e inverte l’ordine del prodotto. L’inversa esiste per matrice quadrata non singolare; in tal caso risolve Ax=b mediante x=A⁻¹b. Il rango è la dimensione dello spazio delle colonne.",
+  "(AB)ᵀ=BᵀAᵀ",
+  "Che dimensione ha Aᵀ per A 3×5?",
+  "5×3",
+  "3×5",
+  "3×3",
+  "5×5",
+  "Righe e colonne vengono scambiate."
+ ],
+ [
+  "Intro_Vettori.pdf",
+  "La combinazione lineare di vettori genera uno spazio. Un insieme è indipendente se l’unica combinazione nulla usa tutti coefficienti nulli. Il prodotto scalare consente di calcolare proiezioni, il prodotto vettoriale in R³ fornisce normale e area del parallelogramma. Una base ortonormale facilita il calcolo delle coordinate mediante proiezioni.",
+  "projᵤ v=(v·u)/(u·u) u",
+  "Proiezione di (3,4) sull’asse x?",
+  " (3,0)",
+  "(0,4)",
+  "(4,0)",
+  "(3,4)",
+  "Si conserva la componente in direzione (1,0)."
+ ],
+ [
+  "Sis_Coord.pdf",
+  "Le coordinate polari parametrizzano il piano mediante r≥0 e angolo θ. La trasformazione è multipla nell’angolo modulo 2π e singolare all’origine. In coordinate cilindriche si aggiunge z; in sferiche si descrivono distanza e due angoli con convenzione esplicita. Per integrali si usa il jacobiano perché celle uguali nello spazio dei parametri non hanno aree uguali nello spazio fisico.",
+  "dA=r dr dθ",
+  "Con x=−3,y=0 e r≥0, quale θ in [0,2π)?",
+  "π",
+  "0",
+  "π/2",
+  "3π/2",
+  "Il punto è sull’asse x negativo."
+ ],
+ [
+  "Sp_Eucl.pdf",
+  "Il prodotto scalare induce norma e distanza e permette di definire ortogonalità. Gram-Schmidt costruisce una base ortonormale sottraendo proiezioni sulle direzioni già ottenute. La disuguaglianza di Cauchy-Schwarz garantisce che il modulo del prodotto scalare non superi il prodotto delle norme. La proiezione ortogonale produce la migliore approssimazione nel sottospazio.",
+  "abs(u·v)≤‖u‖‖v‖",
+  "Due vettori unitari hanno prodotto scalare 0. Quale angolo?",
+  "90°",
+  "0°",
+  "180°",
+  "45°",
+  "Il prodotto scalare è il coseno dell’angolo."
+ ],
+ [
+  "StudioGrafico.pdf",
+  "Una tabella dei segni separa il dominio in intervalli tramite zeri e discontinuità. Un asintoto verticale richiede divergenza almeno da un lato. Un eventuale asintoto obliquo si ottiene con m=lim f(x)/x e q=lim(f(x)−mx), se finiti e m non nullo. Gli estremi e la concavità vengono poi letti dalle derivate. Il grafico deve essere coerente con tutti i risultati.",
+  "m=lim f(x)/x; q=lim(f(x)−mx)",
+  "Asintoto obliquo di f(x)=x+2+1/x a infinito?",
+  "y=x+2",
+  "y=x",
+  "y=2",
+  "x=0",
+  "La differenza da x+2 tende a zero."
+ ],
+ [
+  "Superfici.pdf",
+  "In una superficie parametrica regolare il prodotto vettoriale rᵤ×rᵥ determina area infinitesima e normale orientata. L’integrale di superficie scalare usa la norma del prodotto, il flusso vettoriale usa il prodotto con orientazione. Per grafico z=f(x,y), l’elemento d’area è √(1+fₓ²+fᵧ²)dxdy. Le singolarità della parametrizzazione richiedono attenzione.",
+  "dS=‖rᵤ×rᵥ‖ dudv",
+  "Per z=2x+3y, quale fattore d’area rispetto a dxdy?",
+  "√14",
+  "√13",
+  "6",
+  "1",
+  "√(1+4+9)=√14."
+ ]
+]){
+    const lesson=LESSONS.find(l=>l.subject===subject&&l.file===source);
+    if(!lesson)throw Error(source);
+    lesson.text+='\n\nApprofondimento\n'+body+(formula.trim()?'\n\n$$'+formula+'$$':'')+'\n\nEsercizio ragionato\n'+question+'\n'+a.trim()+'. '+explanation;
+    BANK.push({id:'analisi-deep-'+source,subject,topic:lesson.title,source,question,options:[a.trim(),b,c,d],correct:0,explanation});
+  }
+}
